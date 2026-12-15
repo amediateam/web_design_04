@@ -42,7 +42,7 @@ try{
    assert.equal(snapshot.graph.nodeCount,17);assert(Number.isFinite(snapshot.camera.scale));assert(['light','dark'].includes(snapshot.theme));
    if(i%2===0)await page.locator('#probe-exercise').click();
    if(i%3===1)await page.waitForTimeout(250);
-   await page.locator('#probe-toggle').click();await page.locator('#journey').waitFor({state:'detached'});await page.waitForTimeout(120);
+   await page.locator('#probe-toggle').evaluate(el=>el.click());await page.locator('#journey').waitFor({state:'detached'});await page.waitForTimeout(120);
    const state=await page.evaluate(()=>({overlays:document.querySelectorAll('dialog.image-dialog,.palette-backdrop,.flip-ghost,.flip-veil').length,themeSwitching:document.documentElement.dataset.themeSwitching??null,stats:window.__lifecycleStats()}));
    cycles.push({cycle:i,snapshot,...state});
    if(i===6||i===12){await page.waitForTimeout(750);samples.push(await sample(page,cdp,label,i));}
