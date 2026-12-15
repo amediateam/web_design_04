@@ -1,0 +1,489 @@
+{
+  "method": "three mobile branch observations, actual pixel coordinates and RGB deltas, live original versus frozen V3 and React",
+  "rows": [
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "home",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "home",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "detail",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "detail",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "branch",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "branch",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "palette",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "palette",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "dark",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "dark",
+      "repeat": 0,
+      "width": 1440,
+      "height": 900,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "home",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "home",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "detail",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "detail",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 2,
+      "over8": 0,
+      "maxDelta": 1,
+      "points": [
+        {
+          "x": 76,
+          "y": 726,
+          "original": [
+            244,
+            244,
+            244
+          ],
+          "compared": [
+            245,
+            245,
+            245
+          ],
+          "maxDelta": 1
+        },
+        {
+          "x": 77,
+          "y": 727,
+          "original": [
+            248,
+            248,
+            248
+          ],
+          "compared": [
+            249,
+            249,
+            249
+          ],
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "palette",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "palette",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "dark",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "dark",
+      "repeat": 0,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 1,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 2,
+      "over8": 0,
+      "maxDelta": 1,
+      "points": [
+        {
+          "x": 76,
+          "y": 726,
+          "original": [
+            245,
+            245,
+            245
+          ],
+          "compared": [
+            244,
+            244,
+            244
+          ],
+          "maxDelta": 1
+        },
+        {
+          "x": 77,
+          "y": 727,
+          "original": [
+            249,
+            249,
+            249
+          ],
+          "compared": [
+            248,
+            248,
+            248
+          ],
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 1,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 2,
+      "over8": 0,
+      "maxDelta": 1,
+      "points": [
+        {
+          "x": 76,
+          "y": 726,
+          "original": [
+            245,
+            245,
+            245
+          ],
+          "compared": [
+            244,
+            244,
+            244
+          ],
+          "maxDelta": 1
+        },
+        {
+          "x": 77,
+          "y": 727,
+          "original": [
+            249,
+            249,
+            249
+          ],
+          "compared": [
+            248,
+            248,
+            248
+          ],
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 2,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 2,
+      "over8": 0,
+      "maxDelta": 1,
+      "points": [
+        {
+          "x": 76,
+          "y": 726,
+          "original": [
+            244,
+            244,
+            244
+          ],
+          "compared": [
+            245,
+            245,
+            245
+          ],
+          "maxDelta": 1
+        },
+        {
+          "x": 77,
+          "y": 727,
+          "original": [
+            248,
+            248,
+            248
+          ],
+          "compared": [
+            249,
+            249,
+            249
+          ],
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 2,
+      "width": 390,
+      "height": 844,
+      "exactDifferent": 0,
+      "over8": 0,
+      "maxDelta": 0,
+      "points": []
+    }
+  ]
+}
