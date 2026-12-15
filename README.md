@@ -1,0 +1,18 @@
+# UI Journey — Next.js recovery
+
+Source: https://ui-journey.bymona.dev/
+
+Recovered upstream JS and CSS from BIAsia/ui-journey-review, commit 522a5a8006d6dcfe9707a9bf5523d845c16cbc79. The original files reproduce both production SHA-256 digests. MIT attribution in LICENSE.upstream; Mona Sans SIL OFL in LICENSE.mona-sans.
+
+## Local development
+
+```sh
+npm ci
+npm run dev
+```
+
+Production: `npm run build` then `npm start`. Tests: `npm test`, `npm run typecheck`. Browser comparison: start production locally on port 3000, install Google Chrome, and run `npm run test:browser`.
+
+Next.js App Router hosts the recovered runtime through a React component with lifecycle cleanup. Original data, images and CSS are local. No proxy to the original website, no invented backend. Three independent functions extracted; the remaining coupled runtime is preserved in a single module for behavioral fidelity. Full React decomposition and pixel parity remain HOLD.
+
+Evidence: RECOVERY_V1.md, RECOVERY_V2.md, recovery/v2/*.json, recovery/upstream/PROVENANCE.md. CI run 49474571514 passed build, persistence and browser smoke. No public deployment.
