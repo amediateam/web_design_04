@@ -43,7 +43,7 @@ function bindingDecl(d){
 }
 function isReference(n){
  const p=n.parent;
- if((ts.isPropertyAccessExpression(p)&&p.name===n)||(ts.isPropertyAssignment(p)&&p.name===n)||(ts.isBindingElement(p)&&(p.name===n||p.propertyName===n))||(ts.isVariableDeclaration(p)&&p.name===n)||(ts.isParameter(p)&&p.name===n)||(ts.isFunctionDeclaration(p)&&p.name===n)||(ts.isFunctionExpression(p)&&p.name===n)||ts.isLabelledStatement(p)&&p.label===n)return false;
+ if((ts.isPropertyAccessExpression(p)&&p.name===n)||(ts.isPropertyAssignment(p)&&p.name===n)||(ts.isBindingElement(p)&&(p.name===n||p.propertyName===n))||(ts.isVariableDeclaration(p)&&p.name===n)||(ts.isParameter(p)&&p.name===n)||(ts.isFunctionDeclaration(p)&&p.name===n)||(ts.isFunctionExpression(p)&&p.name===n)||ts.isLabeledStatement(p)&&p.label===n)return false;
  return true;
 }
 function writeAccess(n){
