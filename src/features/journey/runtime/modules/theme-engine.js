@@ -81,6 +81,17 @@ export function create_switchBindingToTheme(__journeyScope) {
 
 export function create_themeSwitch(__journeyScope) {
   return function themeSwitch() {
+    const shell = __journeyScope.options.shell;
+    if (shell) {
+      for (const [value,button] of [['light',shell.lightButton],['dark',shell.darkButton]]) {
+        button.setAttribute('aria-pressed',String(__journeyScope.theme === value));
+        button.addEventListener('click',event=>{if(__journeyScope.theme!==value)(0,__journeyScope.setTheme)(value,{animate:true,originEvent:event});},{signal:__journeyScope.ac.signal});
+        __journeyScope.themeButtons.push({button,value});
+      }
+      const escalate=()=> (0,__journeyScope.escalateOppositeThemeWarmup)();
+      for(const event of ['pointerenter','focusin'])shell.themeGroup.addEventListener(event,escalate,{passive:true,signal:__journeyScope.ac.signal});
+      return shell.themeGroup;
+    }
     const option = (value, label, iconName) => {
       const button = (0, __journeyScope.make)('button', {
         class: 'control theme-option',

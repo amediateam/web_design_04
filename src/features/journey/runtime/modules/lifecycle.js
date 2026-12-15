@@ -16,9 +16,14 @@ export function create_destroy(__journeyScope) {
     for (const obs of __journeyScope.observers) obs.disconnect();
     __journeyScope.observers.length = 0;
     if (__journeyScope.dialog.open) __journeyScope.dialog.close();
-    __journeyScope.dialog.remove();
-    __journeyScope.paletteOverlay.remove();
-    __journeyScope.root.replaceChildren();
+    if (!__journeyScope.options.shell?.overlays) {
+      __journeyScope.dialog.remove();
+      __journeyScope.paletteOverlay.remove();
+    }
+    if (__journeyScope.options.shell) {
+      clearTimeout(__journeyScope.installButton?.timer);
+      __journeyScope.themeSwitchSeq++;
+    } else __journeyScope.root.replaceChildren();
     __journeyScope.root.classList.remove('ujr-root', 'is-embedded', 'is-loading');
   };
 }

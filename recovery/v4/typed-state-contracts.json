@@ -1,0 +1,16 @@
+{
+  "source": "src/features/journey/react/state-contracts.ts",
+  "contracts": [
+    "CameraState",
+    "GraphState",
+    "JourneySnapshot",
+    "GraphRenderRequest",
+    "GraphRenderBridge",
+    "OverlayRefs",
+    "JourneyShellRefs",
+    "ReactSurface",
+    "DetailSequenceEntry"
+  ],
+  "snapshot": "on demand, read-only view of original lexical state, not a new store",
+  "dynamicState": "HOLD full typing of internal gestures, cache, physics and timers"
+}

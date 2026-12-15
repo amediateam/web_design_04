@@ -1,0 +1,107 @@
+[
+  {
+    "component": "JourneyHeader",
+    "stage": "shell",
+    "owner": "React header/title/install/repo structure",
+    "delegated": "runtime copy status and native click",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "CanvasControls",
+    "stage": "shell",
+    "owner": "React buttons and icons",
+    "delegated": "runtime zoom label, disabled, native events",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "JourneyViewport",
+    "stage": "shell",
+    "owner": "React viewport/canvas elements",
+    "delegated": "runtime camera transform, gesture listeners; graph root owns canvas children in full",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "Minimap",
+    "stage": "shell",
+    "owner": "React container/canvas",
+    "delegated": "runtime bitmap, geometry, visibility, gestures",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "ThemeSwitch",
+    "stage": "shell",
+    "owner": "React buttons/icons",
+    "delegated": "runtime pressed state, theme transition and warmup",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "InitialLoader",
+    "stage": "shell",
+    "owner": "React structure and removal",
+    "delegated": "runtime progress, animation; callback removes React subtree",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "DetailViewer",
+    "stage": "full",
+    "owner": "React portal static skeleton",
+    "delegated": "runtime dialog API, image, caption, action children",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "DetailOutline",
+    "stage": "full",
+    "owner": "React entries and buttons",
+    "delegated": "runtime wheel styles, selected state and native handlers",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "CommandPalette",
+    "stage": "full",
+    "owner": "React portal skeleton",
+    "delegated": "runtime result list children, focus, visibility",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "GraphRenderer",
+    "stage": "full",
+    "owner": "React independent root on canvas",
+    "delegated": "runtime structural request, geometry, image binding",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "SVGConnections",
+    "stage": "full",
+    "owner": "React SVG paths/markers",
+    "delegated": "runtime tracing attributes and animation",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "ScreenNode",
+    "stage": "full",
+    "owner": "React card structure",
+    "delegated": "runtime image-layer button contents, LQIP, retry",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "DecisionNode",
+    "stage": "full",
+    "owner": "React decision markup",
+    "delegated": "runtime wrapper geometry and tracing",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "TextNode",
+    "stage": "full",
+    "owner": "React text markup",
+    "delegated": "runtime wrapper geometry and tracing",
+    "status": "IMPLEMENTED_PENDING_CI"
+  },
+  {
+    "component": "BranchRegion",
+    "stage": "full",
+    "owner": "React region and collapse button",
+    "delegated": "runtime measured region geometry and animation",
+    "status": "IMPLEMENTED_PENDING_CI"
+  }
+]

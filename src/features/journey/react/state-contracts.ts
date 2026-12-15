@@ -1,0 +1,11 @@
+import type {JourneyData,JourneyNode,JourneyBranch,Theme} from '../types';
+export interface CameraState { readonly x:number;readonly y:number;readonly scale:number }
+export interface GraphState {readonly width:number;readonly height:number;readonly nodeCount:number;readonly edgeCount:number;readonly expandedBranchIds:readonly string[]}
+export interface JourneySnapshot {readonly theme:Theme;readonly camera:CameraState;readonly graph:GraphState;readonly detailNodeId:string|null;readonly paletteOpen:boolean;readonly loading:boolean}
+export interface GraphRenderRequest {data:JourneyData;view:JourneyData['graph'];expanded:ReadonlySet<string>;platformFor:(node:JourneyNode)=>string;onToggle:(branch:JourneyBranch,show?:boolean)=>void}
+export interface GraphRenderBridge {render(request:GraphRenderRequest):void}
+export interface OverlayRefs {dialog:HTMLDialogElement;dialogTitle:HTMLElement;dialogStatus:HTMLElement;detailVeil:HTMLElement;caption:HTMLElement;fullImage:HTMLImageElement;imageFrame:HTMLElement;dialogActions:HTMLElement;outlineEntries:HTMLLIElement[];outlineList:HTMLOListElement;outline:HTMLElement;previous:HTMLButtonElement;next:HTMLButtonElement;detailStage:HTMLElement;bar:HTMLElement;paletteInput:HTMLInputElement;paletteList:HTMLUListElement;paletteCard:HTMLElement;paletteOverlay:HTMLElement}
+export interface JourneyShellRefs {header:HTMLElement;headerActions:HTMLElement;installButton:HTMLButtonElement|null;installStatus:HTMLElement|null;themeGroup:HTMLElement;lightButton:HTMLButtonElement;darkButton:HTMLButtonElement;viewport:HTMLElement;canvas:HTMLDivElement;canvasRegion:HTMLElement;zoomValue:HTMLElement;zoomOut:HTMLButtonElement;zoomIn:HTMLButtonElement;fit:HTMLButtonElement;announcement:HTMLElement;minimap:HTMLElement;minimapCanvas:HTMLCanvasElement;overlays?:OverlayRefs;graph?:GraphRenderBridge;removeLoader():void}
+export interface ReactSurface {refs:JourneyShellRefs;dispose():void}
+export interface DetailSequenceEntry {node:JourneyNode;depth:0|1}
+export function detailSequence(data:JourneyData):DetailSequenceEntry[]{const result:DetailSequenceEntry[]=[];for(const node of data.graph.nodes){if(node.kind==='screen')result.push({node,depth:0});for(const b of data.branches.filter(b=>b.from===node.id))for(const item of b.nodes)if(item.kind==='screen')result.push({node:item,depth:1});}return result}

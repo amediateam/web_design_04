@@ -1,0 +1,2 @@
+# UI JOURNEY — FULL SOURCE RECOVERY V4.0
+Baseline 910fc0518d293c3e10ab393aafd3ca9fe90b03bc, V3 CI 49475460008 PASS, upstream 522a5a8. Retain original CSS, data and assets. Stage A React shell; Stage B portal overlays and graph root. React owns structure; engine owns explicitly delegated image layers, canvas transforms, native dialog state, palette items, measured branch geometry and high-frequency state. Typed contracts expose snapshot on demand. No claim of complete declarative React state. CI pending. No deployment.

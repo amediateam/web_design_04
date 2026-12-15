@@ -364,6 +364,7 @@ export function mountJourney(root, data, options = {}) {
   const destroy = create_destroy(__journeyScope);
 
   if (!root) throw new Error('mountJourney requires a mount container element');
+  const shell = options.shell;
   const standalone = options.standalone === true;
   const syncUrl = options.syncUrl ?? standalone;
   const persistTheme = options.persistTheme ?? standalone;
@@ -431,6 +432,7 @@ export function mountJourney(root, data, options = {}) {
     for (const edge of [...data.graph.edges, ...branches.flatMap(branch => branch.edges)]) if (!ids.has(edge.from) || !ids.has(edge.to) || edge.points.length < 2) throw new Error('Unknown edge');
   } catch {
     root.classList.remove('is-loading');
+    if (shell) throw new Error('Journey unavailable');
     root.replaceChildren(make('p', {class:'journey-failure'}, 'Journey unavailable'));
     return { destroy() { ac.abort(); } };
   }
@@ -445,14 +447,14 @@ export function mountJourney(root, data, options = {}) {
 
   if (manageTitle) document.title = data.title;
   // The pill shows only "Zoom"; the current scale stays available to assistive technology.
-  const zoomValue = make('span', {class:'sr-only zoom-value', id:'zoom-value'}, '100%');
-  const zoomOut = make('button', {class:'zoom-step', type:'button', 'aria-label':'Zoom out', title:'Zoom out', 'aria-describedby':'zoom-value'}, icon('minus'));
-  const zoomIn = make('button', {class:'zoom-step', type:'button', 'aria-label':'Zoom in', title:'Zoom in', 'aria-describedby':'zoom-value'}, icon('plus'));
-  const fit = make('button', {class:'fit-control', type:'button', 'aria-label':'Fit to screen', title:'Fit to screen'}, icon('expand'));
-  const viewport = make('section', {class:'journey-viewport', tabindex:'0', 'aria-label':'User journey canvas. Drag, scroll, or use arrow keys to explore.'});
-  const canvas = make('div', {class:'journey-canvas'});
-  viewport.append(canvas);
-  const announcement = make('span', {class:'sr-only', 'aria-live':'polite'});
+  const zoomValue = shell?.zoomValue || make('span', {class:'sr-only zoom-value', id:'zoom-value'}, '100%');
+  const zoomOut = shell?.zoomOut || make('button', {class:'zoom-step', type:'button', 'aria-label':'Zoom out', title:'Zoom out', 'aria-describedby':'zoom-value'}, icon('minus'));
+  const zoomIn = shell?.zoomIn || make('button', {class:'zoom-step', type:'button', 'aria-label':'Zoom in', title:'Zoom in', 'aria-describedby':'zoom-value'}, icon('plus'));
+  const fit = shell?.fit || make('button', {class:'fit-control', type:'button', 'aria-label':'Fit to screen', title:'Fit to screen'}, icon('expand'));
+  const viewport = shell?.viewport || make('section', {class:'journey-viewport', tabindex:'0', 'aria-label':'User journey canvas. Drag, scroll, or use arrow keys to explore.'});
+  const canvas = shell?.canvas || make('div', {class:'journey-canvas'});
+  if (!shell) viewport.append(canvas);
+  const announcement = shell?.announcement || make('span', {class:'sr-only', 'aria-live':'polite'});
   let theme = options.theme === 'dark' ? 'dark' : options.theme === 'light' ? 'light' : 'light';
   if (!options.theme && persistTheme) {
     try { theme = localStorage.getItem('journey-theme') === 'dark' ? 'dark' : 'light'; } catch {}
@@ -492,34 +494,37 @@ export function mountJourney(root, data, options = {}) {
   // skipActiveThemeTransition moved to modules/theme-engine.js
   // animateThemeIcon moved to modules/theme-engine.js
   // setTheme moved to modules/theme-engine.js
-  const headerActions = make('div', {class:'header-actions'});
+  const headerActions = shell?.headerActions || make('div', {class:'header-actions'});
   const installButton = data.install ? (() => {
-    const status = make('span', {class:'header-install-status'}, 'Copy');
+    const status = shell?.installStatus || make('span', {class:'header-install-status'}, 'Copy');
     const swapLabel = text => {
       if (reducedMotion.matches) { status.textContent = text; return; }
       status.classList.add('is-swapping');
       status.textContent = text;
       requestAnimationFrame(() => status.classList.remove('is-swapping'));
     };
-    const button = make('button', {class:'control header-install', type:'button', 'aria-label':`Copy install command: ${data.install}`, title:data.install, onClick:async () => {
+    const onCopy = async () => {
       clearTimeout(button.timer);
       let label = 'Copied';
       try { await navigator.clipboard.writeText(data.install); }
       catch { label = 'Copy failed'; }
       swapLabel(label);
       announcement.textContent = `${label} install command`;
-      button.timer = setTimeout(() => swapLabel('Copy'), 1600);
-    }}, make('span', {class:'header-install-cmd'}, data.install), status);
+      if (!signal.aborted) button.timer = setTimeout(() => swapLabel('Copy'), 1600);
+    };
+    const button = shell?.installButton || make('button', {class:'control header-install', type:'button', 'aria-label':`Copy install command: ${data.install}`, title:data.install, onClick:onCopy}, make('span', {class:'header-install-cmd'}, data.install), status);
+    if (shell?.installButton) button.addEventListener('click', onCopy, {signal});
     return button;
   })() : null;
   const repoLink = data.repo && /^https:\/\/\S+$/.test(data.repo)
     ? make('a', {class:'control header-repo', href:data.repo, target:'_blank', rel:'noopener noreferrer'}, 'GitHub ↗')
     : null;
-  headerActions.append(...[installButton, repoLink, themeSwitch()].filter(Boolean));
-  const header = make('header', {class:'journey-header'}, make('div', {class:'journey-title'}, make('h1', {}, data.title), data.subtitle ? make('span', {}, data.subtitle) : null), headerActions);
-  const minimapCanvas = make('canvas', {'aria-hidden':'true'});
-  const minimap = make('div', {class:'canvas-minimap is-hidden', role:'region', 'aria-label':'Canvas minimap. Click or drag to navigate.'}, minimapCanvas);
-  const canvasRegion = make('div', {class:'canvas-region'}, viewport, minimap,
+  if (shell) themeSwitch();
+  else headerActions.append(...[installButton, repoLink, themeSwitch()].filter(Boolean));
+  const header = shell?.header || make('header', {class:'journey-header'}, make('div', {class:'journey-title'}, make('h1', {}, data.title), data.subtitle ? make('span', {}, data.subtitle) : null), headerActions);
+  const minimapCanvas = shell?.minimapCanvas || make('canvas', {'aria-hidden':'true'});
+  const minimap = shell?.minimap || make('div', {class:'canvas-minimap is-hidden', role:'region', 'aria-label':'Canvas minimap. Click or drag to navigate.'}, minimapCanvas);
+  const canvasRegion = shell?.canvasRegion || make('div', {class:'canvas-region'}, viewport, minimap,
     make('div', {class:'canvas-controls'},
       make('div', {class:'zoom-controls', role:'group', 'aria-label':'Canvas zoom'}, zoomOut, make('span', {class:'zoom-label', 'aria-hidden':'true'}, 'Zoom'), zoomValue, zoomIn), fit));
   const existingLoader = root.querySelector('.journey-loader');
@@ -533,7 +538,7 @@ export function mountJourney(root, data, options = {}) {
   let initialLoadCapTimer = 0;
   // finishInitialLoader moved to modules/loader-engine.js
   // trackInitialLoad moved to modules/loader-engine.js
-  root.replaceChildren(header, canvasRegion, announcement, loaderEl);
+  if (!shell) root.replaceChildren(header, canvasRegion, announcement, loaderEl);
 
   // ---------------------------------------------------------------------------
   // Full-Window Detail Viewer & Tactile 3D Focus Wheel
@@ -541,14 +546,14 @@ export function mountJourney(root, data, options = {}) {
   // The detail is a full-window viewer: a rotary focus wheel of every screen,
   // the enlarged screenshot (morphed via Shared-Element Spring FLIP), and
   // Prev / branch actions / Next below it.
-  const dialogTitle = make('h2', {id:'screen-dialog-title', class:'sr-only'});
-  const dialogStatus = make('p', {class:'sr-only', id:'detail-status'});
-  const detailVeil = make('div', {class:'detail-veil', 'aria-hidden':'true'});
+  const dialogTitle = shell?.overlays?.dialogTitle || make('h2', {id:'screen-dialog-title', class:'sr-only'});
+  const dialogStatus = shell?.overlays?.dialogStatus || make('p', {class:'sr-only', id:'detail-status'});
+  const detailVeil = shell?.overlays?.detailVeil || make('div', {class:'detail-veil', 'aria-hidden':'true'});
   // Narrow windows hide the outline; this caption repeats the open screen's title and state there.
-  const caption = make('p', {class:'detail-caption', 'aria-hidden':'true'});
-  const fullImage = make('img', {draggable:'false'});
-  const imageFrame = make('div', {class:'dialog-image smooth-corners'}, fullImage);
-  const dialogActions = make('div', {class:'dialog-actions'});
+  const caption = shell?.overlays?.caption || make('p', {class:'detail-caption', 'aria-hidden':'true'});
+  const fullImage = shell?.overlays?.fullImage || make('img', {draggable:'false'});
+  const imageFrame = shell?.overlays?.imageFrame || make('div', {class:'dialog-image smooth-corners'}, fullImage);
+  const dialogActions = shell?.overlays?.dialogActions || make('div', {class:'dialog-actions'});
   // Main-path screens in graph order, each followed by the screens of the branches it opens.
   const sequence = [];
   for (const node of data.graph.nodes) {
@@ -556,25 +561,33 @@ export function mountJourney(root, data, options = {}) {
     for (const branch of (data.branches || []).filter(branch => branch.from === node.id))
       for (const item of branch.nodes) if (item.kind === 'screen') sequence.push({node:item, depth:1});
   }
-  const outlineItems = new Map(sequence.map(({node, depth}, index) => [node.id, make('li', {class:`outline-entry depth-${depth}`, 'data-index':index},
-    make('button', {class:'outline-item', type:'button', onClick:() => {
+  const outlineItems = new Map(sequence.map(({node, depth}, index) => {
+    const onSelect = () => {
       if (wheel.suppressClick) { wheel.suppressClick = false; return; }
       switchDetail(node);
-    }}, node.title))]));
-  const outlineList = make('ol', {}, ...outlineItems.values());
-  const outline = make('nav', {class:'detail-outline', 'aria-label':'Screens'}, outlineList);
+    };
+    const existing = shell?.overlays?.outlineEntries[index];
+    if (existing) { existing.firstElementChild.addEventListener('click', onSelect, {signal}); return [node.id, existing]; }
+    return [node.id, make('li', {class:`outline-entry depth-${depth}`, 'data-index':index},
+      make('button', {class:'outline-item', type:'button', onClick:onSelect}, node.title))];
+  }));
+  const outlineList = shell?.overlays?.outlineList || make('ol', {}, ...outlineItems.values());
+  const outline = shell?.overlays?.outline || make('nav', {class:'detail-outline', 'aria-label':'Screens'}, outlineList);
   const step = (label, iconName, offset) => {
-    const parts = [make('span', {class:'detail-step-icon'}, icon(iconName)), make('span', {}, label)];
-    return make('button', {class:'control detail-step', type:'button', onClick:() => {
+    const onStep = () => {
       const index = sequence.findIndex(entry => entry.node.id === detail.node?.id);
       if (sequence[index + offset]) switchDetail(sequence[index + offset].node);
-    }}, ...(offset < 0 ? parts : parts.reverse()));
+    };
+    const existing = offset < 0 ? shell?.overlays?.previous : shell?.overlays?.next;
+    if (existing) { existing.addEventListener('click', onStep, {signal}); return existing; }
+    const parts = [make('span', {class:'detail-step-icon'}, icon(iconName)), make('span', {}, label)];
+    return make('button', {class:'control detail-step', type:'button', onClick:onStep}, ...(offset < 0 ? parts : parts.reverse()));
   };
   const previous = step('Prev', 'arrowLeft', -1), next = step('Next', 'arrowRight', 1);
-  const detailStage = make('div', {class:'detail-stage'}, imageFrame);
-  const bar = make('div', {class:'detail-bar'}, previous, dialogActions, next);
-  const dialog = make('dialog', {class:'image-dialog', 'aria-labelledby':'screen-dialog-title', 'aria-describedby':'detail-status'}, detailVeil, dialogTitle, dialogStatus, outline, detailStage, caption, bar);
-  overlayHost.append(dialog);
+  const detailStage = shell?.overlays?.detailStage || make('div', {class:'detail-stage'}, imageFrame);
+  const bar = shell?.overlays?.bar || make('div', {class:'detail-bar'}, previous, dialogActions, next);
+  const dialog = shell?.overlays?.dialog || make('dialog', {class:'image-dialog', 'aria-labelledby':'screen-dialog-title', 'aria-describedby':'detail-status'}, detailVeil, dialogTitle, dialogStatus, outline, detailStage, caption, bar);
+  if (!shell?.overlays) overlayHost.append(dialog);
   dialog.addEventListener('click', event => {
     // The second click of a double-click that opened the detail is not a dismissal.
     if (event.detail < 2 && [dialog, detailStage].includes(event.target)) closeDetail();
@@ -802,13 +815,13 @@ export function mountJourney(root, data, options = {}) {
   // ---------------------------------------------------------------------------
   // Spatial Quick-Jump Command Palette (Cmd/Ctrl+K or /)
   // ---------------------------------------------------------------------------
-  const paletteInput = make('input', {class:'palette-input', type:'text', placeholder:'Jump to screen, branch, or action…', 'aria-label':'Search journey nodes and actions', autocomplete:'off', spellcheck:'false'});
-  const paletteList = make('ul', {class:'palette-list', role:'listbox'});
-  const paletteCard = make('div', {class:'palette-card'},
+  const paletteInput = shell?.overlays?.paletteInput || make('input', {class:'palette-input', type:'text', placeholder:'Jump to screen, branch, or action…', 'aria-label':'Search journey nodes and actions', autocomplete:'off', spellcheck:'false'});
+  const paletteList = shell?.overlays?.paletteList || make('ul', {class:'palette-list', role:'listbox'});
+  const paletteCard = shell?.overlays?.paletteCard || make('div', {class:'palette-card'},
     make('div', {class:'palette-input-row'}, paletteInput, make('span', {class:'palette-hint', 'aria-hidden':'true'}, 'ESC')),
     paletteList);
-  const paletteOverlay = make('div', {class:'palette-backdrop', role:'dialog', 'aria-modal':'true', 'aria-label':'Quick jump palette', hidden:'true'}, paletteCard);
-  overlayHost.append(paletteOverlay);
+  const paletteOverlay = shell?.overlays?.paletteOverlay || make('div', {class:'palette-backdrop', role:'dialog', 'aria-modal':'true', 'aria-label':'Quick jump palette', hidden:'true'}, paletteCard);
+  if (!shell?.overlays) overlayHost.append(paletteOverlay);
 
   let paletteOpen = false, paletteMatches = [], paletteIndex = 0, paletteReturnFocus = null;
 
@@ -1402,6 +1415,7 @@ export function mountJourney(root, data, options = {}) {
 
   return {
     destroy,
+    getSnapshot: () => ({theme, camera:{...cam}, graph:{width:view.width,height:view.height,nodeCount:view.nodes.length,edgeCount:view.edges.length,expandedBranchIds:[...expanded]},detailNodeId:detail.node?.id??null,paletteOpen,loading:!initialLoadSettled}),
     setTheme: (next, opts) => setTheme(next, opts),
     getTheme: () => theme,
     fit: opts => fitCanvas(opts),
