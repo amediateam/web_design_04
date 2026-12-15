@@ -1,0 +1,5 @@
+# UI Journey — V1.0 evidence intake
+Status: HOLD — no bundle bytes yet verified. Original: https://ui-journey.bymona.dev/
+Web text extraction observed title UI Journey Review and noscript message "Enable JavaScript to view this journey". Local curl failed DNS resolution. Web extraction could not access robots.txt, sitemap.xml, .vite/manifest.json, manifest.json; HTTP statuses unknown. React/Vite and lazy chunks are user-reported, not yet independently verified.
+The audit workflow obtains raw HTML and recursively follows same-origin public script/style references, probes corresponding .map files and sourceMappingURL/header references, records hashes and candidate import edges, and logs metadata only. It rejects HTML fallback as maps. Raw captures are local to runner and are not published to this public repository. No deployment.
+Next.js scaffold is an explicitly labeled placeholder, not recovered UI. App Router replaces React Router only after route evidence. No invented endpoints, hooks or business rules.

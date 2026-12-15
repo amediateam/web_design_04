@@ -1,0 +1,4 @@
+/* New placeholder styles, not recovered design. */
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: #222; background: #fafafa; }
+main { max-width: 44rem; padding: 3rem 1.5rem; margin: auto; }
