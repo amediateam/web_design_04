@@ -1,4 +1,4 @@
-name: Recovery V4 staged React and visual acceptance
+name: Recovery V5 frozen baseline and motion audit
 on:
   push:
     branches: [recovery/production-audit]
@@ -6,38 +6,67 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: recovery-v4-${{ github.ref }}
+  group: recovery-v5-${{ github.ref }}
   cancel-in-progress: false
 jobs:
-  staged:
+  audit:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 910fc0518d293c3e10ab393aafd3ca9fe90b03bc
+          path: frozen-v3
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm ci --no-audit --no-fund
-      - name: Baseline control (imperative V3 path)
-        run: bash scripts/check-v4-stage.sh baseline
-      - name: Stage A React shell and controls
-        run: bash scripts/check-v4-stage.sh shell
-      - name: Stage B React overlays and graph
-        run: bash scripts/check-v4-stage.sh full
+      - name: Frozen V3 independent checkout and build
+        run: |
+          test "$(git -C frozen-v3 rev-parse HEAD)" = 910fc0518d293c3e10ab393aafd3ca9fe90b03bc
+          mv frozen-v3 "$RUNNER_TEMP/frozen-v3"
+          cd "$RUNNER_TEMP/frozen-v3"
+          npm ci --no-audit --no-fund
+          npm test
+          npm run build
+          npm run typecheck
+      - name: V5 build and physics tests
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+          node --test tests/modular-runtime.mjs
+          node --test tests/state-contracts-v4.mjs
+          node --test tests/physics-v5.mjs
+          npm run build
+          npm run typecheck
+      - name: Original, frozen V3 and current React runtime evidence
+        run: |
+          (cd "$RUNNER_TEMP/frozen-v3" && exec node_modules/.bin/next start --hostname 127.0.0.1 --port 3001) >/tmp/v3.log 2>&1 &
+          p1=$!
+          node_modules/.bin/next start --hostname 127.0.0.1 --port 3000 >/tmp/v5.log 2>&1 &
+          p2=$!
+          trap 'kill "$p1" "$p2" 2>/dev/null || true' EXIT
+          for port in 3000 3001; do
+            for i in $(seq 1 30); do if curl -fsS "http://127.0.0.1:$port/" >/dev/null; then break; fi; sleep 1; done
+            curl -fsS "http://127.0.0.1:$port/" >/dev/null
+          done
+          npm run test:browser
+          RECOVERY_STAGE=v5 node tests/browser-parity-v3.mjs
+          node tests/browser-motion-v5.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: recovery-v4-visual-evidence
+          name: recovery-v5-evidence
           path: |
-            recovery/v4/visual/
-            recovery/v4/visual-parity-*.json
-            recovery/v3/functional-parity-v4-*.json
+            recovery/v5/
+            recovery/v3/functional-parity-v5.json
           if-no-files-found: warn
           retention-days: 7
   persist:
-    needs: staged
+    needs: audit
     if: github.ref == 'refs/heads/recovery/production-audit'
     runs-on: ubuntu-24.04
     permissions:
@@ -46,15 +75,16 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: recovery-v4-visual-evidence
-          path: recovery/v4/ci-artifact
+          name: recovery-v5-evidence
+          path: recovery/v5/ci-artifact
       - run: |
-          find recovery/v4/ci-artifact -name 'visual-parity-*.json' -exec cp '{}' recovery/v4/ ';'
-          find recovery/v4/ci-artifact -name 'functional-parity-v4-*.json' -exec cp '{}' recovery/v4/ ';'
-          test -f recovery/v4/visual-parity-full.json
-          git add recovery/v4/visual-parity-*.json recovery/v4/functional-parity-v4-*.json
+          for f in runtime-parity-evidence.json dom-difference-registry.json mobile-pixel-investigation.json functional-parity-v5.json; do
+            find recovery/v5/ci-artifact -name "$f" -exec cp '{}' recovery/v5/ ';'
+            test -f "recovery/v5/$f"
+          done
+          git add recovery/v5/*.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "recovery(v4): persist staged visual and functional evidence"
+          git commit -m "recovery(v5): persist frozen baseline and measured runtime evidence"
           git push origin HEAD:refs/heads/recovery/production-audit
