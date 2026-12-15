@@ -27,9 +27,9 @@ async function run(){
  try{
  const r=await fetch(url,{redirect:'manual',signal:AbortSignal.timeout(15000)});
  rec.status=r.status;rec.type=r.headers.get('content-type');rec.location=r.headers.get('location');
- if(!r.ok)continue;
+ if(!r.ok){console.log(JSON.stringify(rec));continue;}
  const bytes=Buffer.from(await r.arrayBuffer());rec.bytes=bytes.length;rec.sha256=createHash('sha256').update(bytes).digest('hex');
- if(bytes.length>20_000_000){rec.skipped='size limit';continue;}
+ if(bytes.length>20_000_000){rec.skipped='size limit';console.log(JSON.stringify(rec));continue;}
  const body=bytes.toString('utf8');const path=new URL(url).pathname;
  const html=/^\s*(?:<!doctype html|<html)/i.test(body);
  rec.kind=html?'html':isMap(body)?'map':/\.map$/.test(path)?'invalid-map':/\.m?js$/.test(path)?'js':/\.css$/.test(path)?'css':'other';
