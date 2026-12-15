@@ -1,6 +1,6 @@
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
-const browser=await chromium.launch({headless:true});
+const browser=await chromium.launch({headless:true,channel:'chrome'});
 try {
  const reports=[];
  for(const [label,base] of [['original','https://ui-journey.bymona.dev'],['next','http://127.0.0.1:3000']]){

@@ -3,6 +3,7 @@ import { dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import ts from 'typescript';
+import {verifyUpstream} from './verify-upstream.mjs';
 const base='https://ui-journey.bymona.dev';
 const digest=b=>createHash('sha256').update(b).digest('hex');
 const capture='recovery-capture';
@@ -23,7 +24,8 @@ async function source(path){
  assert.equal(digest(b),expected[path]);return b.toString('utf8');
 }
 const [html,js,dataSource,css]=await Promise.all(Object.keys(expected).map(source));
-const srcPath=capture+'/v2/source.js';await put(srcPath,js);
+const upstream=await verifyUpstream();assert.equal(upstream.builtJs,js);assert.equal(upstream.builtCss,css);
+const srcPath=capture+'/v2/source.js';await put(srcPath,upstream.js);
 const program=ts.createProgram([srcPath],{allowJs:true,noEmit:true,skipLibCheck:true});
 const ast=program.getSourceFile(srcPath);assert(ast);assert.equal(ast.parseDiagnostics.length,0);
 const checker=program.getTypeChecker();
@@ -40,7 +42,7 @@ const groups=[
  {path:'src/features/journey/runtime/search.js',names:['fuzzyScore']},
  {path:'src/features/journey/runtime/connectors.js',names:['connectorPath']}
 ];
-const comments='// Recovered from verified production journey.js; MIT (BIAsia). See LICENSE.upstream and recovery/v2/evidence-matrix.json.\n';
+const comments='// Recovered from hash-matched readable upstream 522a5a8; MIT (BIAsia). See LICENSE.upstream.\n';
 const direct=mount.body.statements;
 for(const group of groups){
  const nodes=group.names.map(name=>direct.find(n=>ts.isFunctionDeclaration(n)&&n.name?.text===name));
@@ -95,13 +97,13 @@ for(let i=0;i<media.length;i+=6)await Promise.all(media.slice(i,i+6).map(async u
 }));
 records.sort((a,b)=>a.path.localeCompare(b.path));
 await json('recovery/v2/media-registry.json',records);
-await json('recovery/v2/module-registry.json',analysis.modules.map(m=>({...m,destination:extracted.find(x=>x.name===m.name&&x.line===m.line)?.path??'src/features/journey/runtime/mount-journey.js',status:extracted.some(x=>x.name===m.name&&x.line===m.line)?'EXTRACTED':'PRESERVED_IN_RUNTIME'})));
+await json('recovery/v2/module-registry.json',analysis.modules.map(m=>({...m,destination:extracted.find(x=>x.name===m.name)?.path??'src/features/journey/runtime/mount-journey.js',sourceLine:extracted.find(x=>x.name===m.name)?.line??null,status:extracted.some(x=>x.name===m.name)?'EXTRACTED':'PRESERVED_IN_RUNTIME'})));
 await json('recovery/v2/dependency-graph.json',{definition:'Direct identifier call sites resolved by name; candidate edges, not scope-proven call graph.',edges:analysis.edges});
 await json('recovery/v2/data-schema.json',analysis.dataSchema);
 await json('recovery/v2/state-candidates.json',analysis.state);
 await json('recovery/v2/event-registry.json',analysis.events);
 assert.match(js,/params\.get\('node'\)/);assert.match(js,/params\.get\('detail'\)/);
 await json('recovery/v2/route-registry.json',{path:'/',query:[{key:'node',purpose:'locate graph node'},{key:'detail',purpose:'open screen detail'}],nodeIds:[...ids],aliases:data.nodeAliases,history:analysis.history.filter(x=>x.owner!=='bootstrap'),status:'STATIC_EVIDENCE',unobservedPaths:'HOLD'});
-await json('recovery/v2/evidence-matrix.json',{sourceHashes:expected,upstream:{repo:'https://github.com/BIAsia/ui-journey-review',license:'MIT',tree:'aa58923a4bae5a8582c52e6152a18124e535760a',productionCommit:'HOLD'},checks:[{id:'E01',status:'PASS',check:'four production hashes matched'},{id:'E02',status:'PASS',check:'data parsed without eval and node/edge references validated'},{id:'E03',status:'PASS',check:'three functions extracted; no original-scope symbol captures'},{id:'E04',status:'PASS',check:'47 media version prefixes matched SHA-256'},{id:'E05',status:'HOLD',check:'full pixel parity and React-native rendering'},{id:'E06',status:'HOLD',check:'exact original upstream commit'}]});
+await json('recovery/v2/evidence-matrix.json',{sourceHashes:expected,upstream:{repo:'https://github.com/BIAsia/ui-journey-review',license:'MIT',tree:'aa58923a4bae5a8582c52e6152a18124e535760a',productionCommit:'522a5a8006d6dcfe9707a9bf5523d845c16cbc79',jsCssDigestMatch:true},checks:[{id:'E01',status:'PASS',check:'four production hashes matched'},{id:'E02',status:'PASS',check:'data parsed without eval and node/edge references validated'},{id:'E03',status:'PASS',check:'three functions extracted; no original-scope symbol captures'},{id:'E04',status:'PASS',check:'47 media version prefixes matched SHA-256'},{id:'E05',status:'HOLD',check:'full pixel parity and React-native rendering'},{id:'E06',status:'PASS',check:'upstream JS/CSS reproduce production SHA-256; data source build revision not independently rebuilt'}]});
 await json('recovery/v2/summary.json',{modules:analysis.modules.length,callSites:analysis.edges.length,stateCandidates:analysis.state.length,eventSites:analysis.events.length,screens:Object.keys(data.screens).length,nodes:nodes.length,edges:data.graph.edges.length+data.branches.reduce((s,b)=>s+b.edges.length,0),branches:data.branches.length,media:records.length,extracted:extracted.map(({name,path,line})=>({name,path,line})),bytes:records.reduce((n,r)=>n+r.bytes,0)});
 console.log('SNAPSHOT',await readFile('recovery/v2/summary.json','utf8'));
