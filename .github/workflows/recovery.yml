@@ -5,28 +5,65 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: recovery-v2-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
-  evidence:
+  verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Install pinned dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
       - run: node scripts/audit-production.mjs
-      - run: npm install --no-audit --no-fund
-      - run: node scripts/inspect-structure.mjs
       - run: node scripts/deep-audit.mjs
-  build:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: npm install --no-audit --no-fund
+      - run: node scripts/prepare-snapshot.mjs
       - run: npm test
       - run: npm run build
       - run: npm run typecheck
+      - run: npx playwright install --with-deps chromium
+      - name: Compare original and Next.js smoke profiles
+        run: |
+          npm run start -- --hostname 127.0.0.1 > /tmp/next.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:3000/ >/dev/null && break; sleep 1; done
+          npm run test:browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-recovery-v2
+          path: |
+            package-lock.json
+            src/data/journey.json
+            src/features/journey/runtime/*.js
+            public/journey.css
+            public/mona-sans.woff2
+            public/assets/*.webp
+            recovery/v2/*.json
+          if-no-files-found: error
+          retention-days: 7
+  persist:
+    needs: verify
+    if: github.ref == 'refs/heads/recovery/production-audit'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-recovery-v2
+          path: .
+      - name: Commit verified generated source and lockfile
+        run: |
+          git add package-lock.json src/data/journey.json src/features/journey/runtime/*.js public/journey.css public/mona-sans.woff2 public/assets/*.webp recovery/v2/*.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "recovery(v2): persist verified runtime, data, assets, registries and lockfile"
+          git push origin HEAD:refs/heads/recovery/production-audit

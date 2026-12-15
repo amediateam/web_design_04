@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {stepSpring} from '../src/features/journey/runtime/spring.js';
+import {fuzzyScore} from '../src/features/journey/runtime/search.js';
+import {connectorPath} from '../src/features/journey/runtime/connectors.js';
+test('extracted spring has stationary equilibrium',()=>assert.deepEqual(stepSpring(5,0,5,10,.1),[5,0]));
+test('fuzzy exact and subsequence matching',()=>{assert.equal(fuzzyScore('','abc'),1);assert.equal(fuzzyScore('abc','abc'),100);assert.equal(fuzzyScore('ac','abc'),4);assert.equal(fuzzyScore('zz','abc'),0);});
+test('SVG straight segment path',()=>assert.equal(connectorPath([[0,0],[10,10]]),'M 0 0 L 10 10'));
+test('all media bytes match recorded digests',async()=>{const rows=JSON.parse(await readFile('recovery/v2/media-registry.json','utf8'));assert.equal(rows.length,47);for(const r of rows)assert.equal(createHash('sha256').update(await readFile(r.path)).digest('hex'),r.sha256);});
+test('all graph references are valid',async()=>{const d=JSON.parse(await readFile('src/data/journey.json','utf8'));const nodes=[...d.graph.nodes,...d.branches.flatMap(b=>b.nodes)];const ids=new Set(nodes.map(n=>n.id));assert.equal(ids.size,nodes.length);for(const e of [...d.graph.edges,...d.branches.flatMap(b=>b.edges)])assert(ids.has(e.from)&&ids.has(e.to));for(const n of nodes)if(n.screen)assert(d.screens[n.screen]);});
