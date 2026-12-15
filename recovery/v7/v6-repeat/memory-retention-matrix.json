@@ -1,0 +1,1103 @@
+{
+  "protocol": "same-document 12 mount/unmount cycles each, matched workload, 3 forced-GC snapshots each; WeakRefs only, no element handles retained",
+  "results": [
+    {
+      "label": "frozen-v5",
+      "cycles": [
+        {
+          "cycle": 1,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 348,
+            "liveUnaborted": 335,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 2,
+            "observerDisconnected": 2,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 0,
+            "bitmapClosed": 0,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 2,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 2,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 532,
+            "liveUnaborted": 507,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 4,
+            "observerDisconnected": 4,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 5,
+            "bitmapClosed": 5,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 3,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 716,
+            "liveUnaborted": 679,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 6,
+            "observerDisconnected": 6,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 5,
+            "bitmapClosed": 5,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 4,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 2,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 900,
+            "liveUnaborted": 507,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 8,
+            "observerDisconnected": 8,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 10,
+            "bitmapClosed": 10,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 5,
+          "snapshot": {
+            "theme": "dark",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1084,
+            "liveUnaborted": 679,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 10,
+            "observerDisconnected": 10,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 10,
+            "bitmapClosed": 10,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 6,
+          "snapshot": {
+            "theme": "dark",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 2,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1268,
+            "liveUnaborted": 851,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 12,
+            "observerDisconnected": 12,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 15,
+            "bitmapClosed": 15,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 7,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1452,
+            "liveUnaborted": 335,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 14,
+            "observerDisconnected": 14,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 15,
+            "bitmapClosed": 15,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 8,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 2,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1636,
+            "liveUnaborted": 507,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 16,
+            "observerDisconnected": 16,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 20,
+            "bitmapClosed": 20,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 9,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1820,
+            "liveUnaborted": 679,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 18,
+            "observerDisconnected": 18,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 20,
+            "bitmapClosed": 20,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 10,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 2,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 2004,
+            "liveUnaborted": 507,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 20,
+            "observerDisconnected": 20,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 25,
+            "bitmapClosed": 25,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 11,
+          "snapshot": {
+            "theme": "dark",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 2188,
+            "liveUnaborted": 679,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 22,
+            "observerDisconnected": 22,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 25,
+            "bitmapClosed": 25,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 12,
+          "snapshot": {
+            "theme": "dark",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 2,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 2372,
+            "liveUnaborted": 851,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 24,
+            "observerDisconnected": 24,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 30,
+            "bitmapClosed": 30,
+            "bitmapLiveUnclosed": 0
+          }
+        }
+      ],
+      "samples": [
+        {
+          "cycle": 0,
+          "counters": {
+            "documents": 1,
+            "nodes": 51,
+            "jsEventListeners": 314
+          },
+          "heap": {
+            "usedSize": 2840288,
+            "totalSize": 3440640,
+            "embedderHeapUsedSize": 470304,
+            "backingStorageSize": 581067
+          },
+          "analysis": {
+            "nodes": 82994,
+            "edges": 366986,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "stats": {
+            "instrumentation": {
+              "listenerRecords": 151,
+              "liveUnaborted": 150,
+              "globalLiveUnaborted": 150,
+              "observerCreated": 0,
+              "observerDisconnected": 0,
+              "observerLiveUndisconnected": 0,
+              "bitmapCreated": 0,
+              "bitmapClosed": 0,
+              "bitmapLiveUnclosed": 0
+            },
+            "overlays": 0,
+            "hosts": 0,
+            "setups": 0,
+            "cleanups": 0,
+            "url": "http://127.0.0.1:3002/recovery-v6-probe"
+          },
+          "snapshotFile": "recovery/v6/heaps/frozen-v5-0.heapsnapshot"
+        },
+        {
+          "cycle": 6,
+          "counters": {
+            "documents": 1,
+            "nodes": 54,
+            "jsEventListeners": 473
+          },
+          "heap": {
+            "usedSize": 5005660,
+            "totalSize": 5570560,
+            "embedderHeapUsedSize": 1505632,
+            "backingStorageSize": 590387
+          },
+          "analysis": {
+            "nodes": 116993,
+            "edges": 526100,
+            "detachedNodes": 1,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "stats": {
+            "instrumentation": {
+              "listenerRecords": 1268,
+              "liveUnaborted": 163,
+              "globalLiveUnaborted": 163,
+              "observerCreated": 12,
+              "observerDisconnected": 12,
+              "observerLiveUndisconnected": 0,
+              "bitmapCreated": 15,
+              "bitmapClosed": 15,
+              "bitmapLiveUnclosed": 0
+            },
+            "overlays": 0,
+            "hosts": 0,
+            "setups": 6,
+            "cleanups": 6,
+            "url": "http://127.0.0.1:3002/recovery-v6-probe"
+          },
+          "snapshotFile": "recovery/v6/heaps/frozen-v5-6.heapsnapshot"
+        },
+        {
+          "cycle": 12,
+          "counters": {
+            "documents": 1,
+            "nodes": 54,
+            "jsEventListeners": 473
+          },
+          "heap": {
+            "usedSize": 5277868,
+            "totalSize": 5832704,
+            "embedderHeapUsedSize": 1509664,
+            "backingStorageSize": 590387
+          },
+          "analysis": {
+            "nodes": 122150,
+            "edges": 551796,
+            "detachedNodes": 1,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "stats": {
+            "instrumentation": {
+              "listenerRecords": 2372,
+              "liveUnaborted": 163,
+              "globalLiveUnaborted": 163,
+              "observerCreated": 24,
+              "observerDisconnected": 24,
+              "observerLiveUndisconnected": 0,
+              "bitmapCreated": 30,
+              "bitmapClosed": 30,
+              "bitmapLiveUnclosed": 0
+            },
+            "overlays": 0,
+            "hosts": 0,
+            "setups": 12,
+            "cleanups": 12,
+            "url": "http://127.0.0.1:3002/recovery-v6-probe"
+          },
+          "snapshotFile": "recovery/v6/heaps/frozen-v5-12.heapsnapshot"
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "heapDelta": 2437580,
+      "domDelta": 3,
+      "listenerDelta": 159
+    },
+    {
+      "label": "candidate",
+      "cycles": [
+        {
+          "cycle": 1,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 348,
+            "liveUnaborted": 307,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 2,
+            "observerDisconnected": 2,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 0,
+            "bitmapClosed": 0,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 2,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 532,
+            "liveUnaborted": 307,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 4,
+            "observerDisconnected": 4,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 1,
+            "bitmapClosed": 1,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 3,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 716,
+            "liveUnaborted": 451,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 6,
+            "observerDisconnected": 6,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 1,
+            "bitmapClosed": 1,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 4,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 900,
+            "liveUnaborted": 307,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 8,
+            "observerDisconnected": 8,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 6,
+            "bitmapClosed": 6,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 5,
+          "snapshot": {
+            "theme": "dark",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1084,
+            "liveUnaborted": 451,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 10,
+            "observerDisconnected": 10,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 6,
+            "bitmapClosed": 6,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 6,
+          "snapshot": {
+            "theme": "dark",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1268,
+            "liveUnaborted": 595,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 12,
+            "observerDisconnected": 12,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 11,
+            "bitmapClosed": 11,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 7,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1452,
+            "liveUnaborted": 307,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 14,
+            "observerDisconnected": 14,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 11,
+            "bitmapClosed": 11,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 8,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1636,
+            "liveUnaborted": 307,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 16,
+            "observerDisconnected": 16,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 13,
+            "bitmapClosed": 13,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 9,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 1820,
+            "liveUnaborted": 451,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 18,
+            "observerDisconnected": 18,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 13,
+            "bitmapClosed": 13,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 10,
+          "snapshot": {
+            "theme": "light",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 2004,
+            "liveUnaborted": 307,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 20,
+            "observerDisconnected": 20,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 18,
+            "bitmapClosed": 18,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 11,
+          "snapshot": {
+            "theme": "dark",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 2188,
+            "liveUnaborted": 451,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 22,
+            "observerDisconnected": 22,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 18,
+            "bitmapClosed": 18,
+            "bitmapLiveUnclosed": 0
+          }
+        },
+        {
+          "cycle": 12,
+          "snapshot": {
+            "theme": "dark",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            "graph": {
+              "width": 4770,
+              "height": 1360,
+              "nodeCount": 17,
+              "edgeCount": 21,
+              "expandedBranchIds": []
+            },
+            "detailNodeId": null,
+            "paletteOpen": false,
+            "loading": false
+          },
+          "overlays": 0,
+          "themeSwitching": null,
+          "stats": {
+            "listenerRecords": 2372,
+            "liveUnaborted": 595,
+            "globalLiveUnaborted": 163,
+            "observerCreated": 24,
+            "observerDisconnected": 24,
+            "observerLiveUndisconnected": 0,
+            "bitmapCreated": 23,
+            "bitmapClosed": 23,
+            "bitmapLiveUnclosed": 0
+          }
+        }
+      ],
+      "samples": [
+        {
+          "cycle": 0,
+          "counters": {
+            "documents": 1,
+            "nodes": 51,
+            "jsEventListeners": 314
+          },
+          "heap": {
+            "usedSize": 2836000,
+            "totalSize": 3440640,
+            "embedderHeapUsedSize": 472080,
+            "backingStorageSize": 582249
+          },
+          "analysis": {
+            "nodes": 82979,
+            "edges": 366819,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "stats": {
+            "instrumentation": {
+              "listenerRecords": 151,
+              "liveUnaborted": 150,
+              "globalLiveUnaborted": 150,
+              "observerCreated": 0,
+              "observerDisconnected": 0,
+              "observerLiveUndisconnected": 0,
+              "bitmapCreated": 0,
+              "bitmapClosed": 0,
+              "bitmapLiveUnclosed": 0
+            },
+            "overlays": 0,
+            "hosts": 0,
+            "setups": 0,
+            "cleanups": 0,
+            "url": "http://127.0.0.1:3000/recovery-v6-probe"
+          },
+          "snapshotFile": "recovery/v6/heaps/candidate-0.heapsnapshot"
+        },
+        {
+          "cycle": 6,
+          "counters": {
+            "documents": 1,
+            "nodes": 54,
+            "jsEventListeners": 473
+          },
+          "heap": {
+            "usedSize": 5014808,
+            "totalSize": 5832704,
+            "embedderHeapUsedSize": 1515672,
+            "backingStorageSize": 591512
+          },
+          "analysis": {
+            "nodes": 117590,
+            "edges": 527134,
+            "detachedNodes": 1,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "stats": {
+            "instrumentation": {
+              "listenerRecords": 1268,
+              "liveUnaborted": 163,
+              "globalLiveUnaborted": 163,
+              "observerCreated": 12,
+              "observerDisconnected": 12,
+              "observerLiveUndisconnected": 0,
+              "bitmapCreated": 11,
+              "bitmapClosed": 11,
+              "bitmapLiveUnclosed": 0
+            },
+            "overlays": 0,
+            "hosts": 0,
+            "setups": 6,
+            "cleanups": 6,
+            "url": "http://127.0.0.1:3000/recovery-v6-probe"
+          },
+          "snapshotFile": "recovery/v6/heaps/candidate-6.heapsnapshot"
+        },
+        {
+          "cycle": 12,
+          "counters": {
+            "documents": 1,
+            "nodes": 54,
+            "jsEventListeners": 473
+          },
+          "heap": {
+            "usedSize": 5288848,
+            "totalSize": 5832704,
+            "embedderHeapUsedSize": 1561256,
+            "backingStorageSize": 591512
+          },
+          "analysis": {
+            "nodes": 122864,
+            "edges": 553133,
+            "detachedNodes": 1,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "stats": {
+            "instrumentation": {
+              "listenerRecords": 2372,
+              "liveUnaborted": 163,
+              "globalLiveUnaborted": 163,
+              "observerCreated": 24,
+              "observerDisconnected": 24,
+              "observerLiveUndisconnected": 0,
+              "bitmapCreated": 23,
+              "bitmapClosed": 23,
+              "bitmapLiveUnclosed": 0
+            },
+            "overlays": 0,
+            "hosts": 0,
+            "setups": 12,
+            "cleanups": 12,
+            "url": "http://127.0.0.1:3000/recovery-v6-probe"
+          },
+          "snapshotFile": "recovery/v6/heaps/candidate-12.heapsnapshot"
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "heapDelta": 2452848,
+      "domDelta": 3,
+      "listenerDelta": 159
+    }
+  ]
+}

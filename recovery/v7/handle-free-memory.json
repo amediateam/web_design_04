@@ -1,0 +1,1199 @@
+{
+  "method": "3 fresh contexts per version, 12 cycles each; page.evaluate primitive-only clicks and predicates; no locator actions, no element handles returned, no WeakRef instrumentation; positive control on first trial; GC twice per checkpoint",
+  "results": [
+    {
+      "label": "frozen-v5",
+      "trial": 1,
+      "samples": [
+        {
+          "cycle": 0,
+          "heap": {
+            "usedSize": 2674500,
+            "totalSize": 3440640,
+            "embedderHeapUsedSize": 466648,
+            "backingStorageSize": 580908
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 314
+          },
+          "analysis": {
+            "nodes": 79551,
+            "edges": 345794,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 0,
+            "cleanups": 0
+          },
+          "file": "recovery/v7/heaps/frozen-v5-1-0.heapsnapshot"
+        },
+        {
+          "cycle": "live",
+          "heap": {
+            "usedSize": 3546740,
+            "totalSize": 3964928,
+            "embedderHeapUsedSize": 1536360,
+            "backingStorageSize": 588250
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 452,
+            "jsEventListeners": 884
+          },
+          "analysis": {
+            "nodes": 106276,
+            "edges": 456782,
+            "detachedNodes": 5,
+            "markerOwners": 1,
+            "markerObjects": 1,
+            "strongReachableOwners": 1,
+            "paths": [
+              {
+                "reachable": true,
+                "rootReached": true,
+                "path": [
+                  {
+                    "name": "",
+                    "type": "synthetic",
+                    "selfSize": 0,
+                    "detachedness": 0,
+                    "edge": null,
+                    "edgeType": null
+                  },
+                  {
+                    "name": "(GC roots)",
+                    "type": "synthetic",
+                    "selfSize": 0,
+                    "detachedness": 0,
+                    "edge": "1",
+                    "edgeType": "element"
+                  },
+                  {
+                    "name": "(Global handles)",
+                    "type": "synthetic",
+                    "selfSize": 0,
+                    "detachedness": 0,
+                    "edge": "10",
+                    "edgeType": "element"
+                  },
+                  {
+                    "name": "InjectedScript",
+                    "type": "object",
+                    "selfSize": 124,
+                    "detachedness": 0,
+                    "edge": "14 / DevTools console",
+                    "edgeType": "internal"
+                  },
+                  {
+                    "name": "HTMLDocument",
+                    "type": "native",
+                    "selfSize": 3408,
+                    "detachedness": 1,
+                    "edge": "document",
+                    "edgeType": "property"
+                  },
+                  {
+                    "name": "blink::HeapVectorBacking<cppgc::internal::BasicMember<blink::ListedElement, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>>",
+                    "type": "native",
+                    "selfSize": 240,
+                    "detachedness": 0,
+                    "edge": "50",
+                    "edgeType": "element"
+                  },
+                  {
+                    "name": "<button id=\"probe-snapshot\">",
+                    "type": "native",
+                    "selfSize": 176,
+                    "detachedness": 1,
+                    "edge": "3",
+                    "edgeType": "element"
+                  },
+                  {
+                    "name": "<main id=\"journey\" class=\"ujr-root\">",
+                    "type": "native",
+                    "selfSize": 104,
+                    "detachedness": 1,
+                    "edge": "13",
+                    "edgeType": "element"
+                  }
+                ]
+              }
+            ],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 1,
+            "overlays": 2,
+            "setups": 1,
+            "cleanups": 0
+          },
+          "file": "recovery/v7/heaps/frozen-v5-1-live.heapsnapshot"
+        },
+        {
+          "cycle": 6,
+          "heap": {
+            "usedSize": 4055144,
+            "totalSize": 4489216,
+            "embedderHeapUsedSize": 1409912,
+            "backingStorageSize": 589925
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103172,
+            "edges": 446424,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 6,
+            "cleanups": 6
+          },
+          "file": "recovery/v7/heaps/frozen-v5-1-6.heapsnapshot"
+        },
+        {
+          "cycle": 12,
+          "heap": {
+            "usedSize": 4203232,
+            "totalSize": 4751360,
+            "embedderHeapUsedSize": 1283760,
+            "backingStorageSize": 589925
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103365,
+            "edges": 451862,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 12,
+            "cleanups": 12
+          },
+          "file": "recovery/v7/heaps/frozen-v5-1-12.heapsnapshot"
+        }
+      ],
+      "cycles": [
+        {
+          "cycle": 1,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 2,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 3,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 4,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 5,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 6,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 7,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 8,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 9,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 10,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 11,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 12,
+          "hosts": 0,
+          "overlays": 2
+        }
+      ],
+      "errors": [],
+      "heapDelta": 1528732,
+      "domDelta": 0,
+      "listenerDelta": 145
+    },
+    {
+      "label": "v6",
+      "trial": 1,
+      "samples": [
+        {
+          "cycle": 0,
+          "heap": {
+            "usedSize": 2674480,
+            "totalSize": 3440640,
+            "embedderHeapUsedSize": 466920,
+            "backingStorageSize": 582057
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 314
+          },
+          "analysis": {
+            "nodes": 79549,
+            "edges": 345784,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 0,
+            "cleanups": 0
+          },
+          "file": "recovery/v7/heaps/v6-1-0.heapsnapshot"
+        },
+        {
+          "cycle": "live",
+          "heap": {
+            "usedSize": 3547920,
+            "totalSize": 3964928,
+            "embedderHeapUsedSize": 1543896,
+            "backingStorageSize": 589399
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 452,
+            "jsEventListeners": 884
+          },
+          "analysis": {
+            "nodes": 106391,
+            "edges": 457051,
+            "detachedNodes": 5,
+            "markerOwners": 1,
+            "markerObjects": 1,
+            "strongReachableOwners": 1,
+            "paths": [
+              {
+                "reachable": true,
+                "rootReached": true,
+                "path": [
+                  {
+                    "name": "",
+                    "type": "synthetic",
+                    "selfSize": 0,
+                    "detachedness": 0,
+                    "edge": null,
+                    "edgeType": null
+                  },
+                  {
+                    "name": "(GC roots)",
+                    "type": "synthetic",
+                    "selfSize": 0,
+                    "detachedness": 0,
+                    "edge": "1",
+                    "edgeType": "element"
+                  },
+                  {
+                    "name": "(Global handles)",
+                    "type": "synthetic",
+                    "selfSize": 0,
+                    "detachedness": 0,
+                    "edge": "10",
+                    "edgeType": "element"
+                  },
+                  {
+                    "name": "InjectedScript",
+                    "type": "object",
+                    "selfSize": 124,
+                    "detachedness": 0,
+                    "edge": "14 / DevTools console",
+                    "edgeType": "internal"
+                  },
+                  {
+                    "name": "HTMLDocument",
+                    "type": "native",
+                    "selfSize": 3408,
+                    "detachedness": 1,
+                    "edge": "document",
+                    "edgeType": "property"
+                  },
+                  {
+                    "name": "blink::HeapVectorBacking<cppgc::internal::BasicMember<blink::ListedElement, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>>",
+                    "type": "native",
+                    "selfSize": 240,
+                    "detachedness": 0,
+                    "edge": "50",
+                    "edgeType": "element"
+                  },
+                  {
+                    "name": "<button id=\"probe-snapshot\">",
+                    "type": "native",
+                    "selfSize": 176,
+                    "detachedness": 1,
+                    "edge": "3",
+                    "edgeType": "element"
+                  },
+                  {
+                    "name": "<main id=\"journey\" class=\"ujr-root\">",
+                    "type": "native",
+                    "selfSize": 104,
+                    "detachedness": 1,
+                    "edge": "13",
+                    "edgeType": "element"
+                  }
+                ]
+              }
+            ],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 1,
+            "overlays": 2,
+            "setups": 1,
+            "cleanups": 0
+          },
+          "file": "recovery/v7/heaps/v6-1-live.heapsnapshot"
+        },
+        {
+          "cycle": 6,
+          "heap": {
+            "usedSize": 4061988,
+            "totalSize": 4489216,
+            "embedderHeapUsedSize": 1494192,
+            "backingStorageSize": 591017
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103596,
+            "edges": 447226,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 6,
+            "cleanups": 6
+          },
+          "file": "recovery/v7/heaps/v6-1-6.heapsnapshot"
+        },
+        {
+          "cycle": 12,
+          "heap": {
+            "usedSize": 4210092,
+            "totalSize": 4751360,
+            "embedderHeapUsedSize": 1357376,
+            "backingStorageSize": 591017
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103594,
+            "edges": 452320,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 12,
+            "cleanups": 12
+          },
+          "file": "recovery/v7/heaps/v6-1-12.heapsnapshot"
+        }
+      ],
+      "cycles": [
+        {
+          "cycle": 1,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 2,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 3,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 4,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 5,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 6,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 7,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 8,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 9,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 10,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 11,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 12,
+          "hosts": 0,
+          "overlays": 0
+        }
+      ],
+      "errors": [],
+      "heapDelta": 1535612,
+      "domDelta": 0,
+      "listenerDelta": 145
+    },
+    {
+      "label": "frozen-v5",
+      "trial": 2,
+      "samples": [
+        {
+          "cycle": 0,
+          "heap": {
+            "usedSize": 2673560,
+            "totalSize": 3440640,
+            "embedderHeapUsedSize": 468336,
+            "backingStorageSize": 580956
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 314
+          },
+          "analysis": {
+            "nodes": 79550,
+            "edges": 345618,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 0,
+            "cleanups": 0
+          },
+          "file": "recovery/v7/heaps/frozen-v5-2-0.heapsnapshot"
+        },
+        {
+          "cycle": 6,
+          "heap": {
+            "usedSize": 4055264,
+            "totalSize": 4489216,
+            "embedderHeapUsedSize": 1440984,
+            "backingStorageSize": 589973
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103269,
+            "edges": 446658,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 6,
+            "cleanups": 6
+          },
+          "file": "recovery/v7/heaps/frozen-v5-2-6.heapsnapshot"
+        },
+        {
+          "cycle": 12,
+          "heap": {
+            "usedSize": 4199468,
+            "totalSize": 4751360,
+            "embedderHeapUsedSize": 1314832,
+            "backingStorageSize": 589973
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103499,
+            "edges": 452140,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 12,
+            "cleanups": 12
+          },
+          "file": "recovery/v7/heaps/frozen-v5-2-12.heapsnapshot"
+        }
+      ],
+      "cycles": [
+        {
+          "cycle": 1,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 2,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 3,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 4,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 5,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 6,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 7,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 8,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 9,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 10,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 11,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 12,
+          "hosts": 0,
+          "overlays": 2
+        }
+      ],
+      "errors": [],
+      "heapDelta": 1525908,
+      "domDelta": 0,
+      "listenerDelta": 145
+    },
+    {
+      "label": "v6",
+      "trial": 2,
+      "samples": [
+        {
+          "cycle": 0,
+          "heap": {
+            "usedSize": 2673820,
+            "totalSize": 3440640,
+            "embedderHeapUsedSize": 466648,
+            "backingStorageSize": 582127
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 314
+          },
+          "analysis": {
+            "nodes": 79569,
+            "edges": 345793,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 0,
+            "cleanups": 0
+          },
+          "file": "recovery/v7/heaps/v6-2-0.heapsnapshot"
+        },
+        {
+          "cycle": 6,
+          "heap": {
+            "usedSize": 4062804,
+            "totalSize": 4751360,
+            "embedderHeapUsedSize": 1486592,
+            "backingStorageSize": 591087
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103558,
+            "edges": 447168,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 6,
+            "cleanups": 6
+          },
+          "file": "recovery/v7/heaps/v6-2-6.heapsnapshot"
+        },
+        {
+          "cycle": 12,
+          "heap": {
+            "usedSize": 4206544,
+            "totalSize": 5013504,
+            "embedderHeapUsedSize": 1330424,
+            "backingStorageSize": 591087
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103481,
+            "edges": 452018,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 12,
+            "cleanups": 12
+          },
+          "file": "recovery/v7/heaps/v6-2-12.heapsnapshot"
+        }
+      ],
+      "cycles": [
+        {
+          "cycle": 1,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 2,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 3,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 4,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 5,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 6,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 7,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 8,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 9,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 10,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 11,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 12,
+          "hosts": 0,
+          "overlays": 0
+        }
+      ],
+      "errors": [],
+      "heapDelta": 1532724,
+      "domDelta": 0,
+      "listenerDelta": 145
+    },
+    {
+      "label": "frozen-v5",
+      "trial": 3,
+      "samples": [
+        {
+          "cycle": 0,
+          "heap": {
+            "usedSize": 2673724,
+            "totalSize": 3440640,
+            "embedderHeapUsedSize": 464704,
+            "backingStorageSize": 580954
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 314
+          },
+          "analysis": {
+            "nodes": 79544,
+            "edges": 345637,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 0,
+            "cleanups": 0
+          },
+          "file": "recovery/v7/heaps/frozen-v5-3-0.heapsnapshot"
+        },
+        {
+          "cycle": 6,
+          "heap": {
+            "usedSize": 4055676,
+            "totalSize": 4489216,
+            "embedderHeapUsedSize": 1456240,
+            "backingStorageSize": 589971
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103548,
+            "edges": 447239,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 6,
+            "cleanups": 6
+          },
+          "file": "recovery/v7/heaps/frozen-v5-3-6.heapsnapshot"
+        },
+        {
+          "cycle": 12,
+          "heap": {
+            "usedSize": 4197044,
+            "totalSize": 4489216,
+            "embedderHeapUsedSize": 1297176,
+            "backingStorageSize": 589971
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103390,
+            "edges": 451882,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 12,
+            "cleanups": 12
+          },
+          "file": "recovery/v7/heaps/frozen-v5-3-12.heapsnapshot"
+        }
+      ],
+      "cycles": [
+        {
+          "cycle": 1,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 2,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 3,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 4,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 5,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 6,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 7,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 8,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 9,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 10,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 11,
+          "hosts": 0,
+          "overlays": 2
+        },
+        {
+          "cycle": 12,
+          "hosts": 0,
+          "overlays": 2
+        }
+      ],
+      "errors": [],
+      "heapDelta": 1523320,
+      "domDelta": 0,
+      "listenerDelta": 145
+    },
+    {
+      "label": "v6",
+      "trial": 3,
+      "samples": [
+        {
+          "cycle": 0,
+          "heap": {
+            "usedSize": 2673824,
+            "totalSize": 3440640,
+            "embedderHeapUsedSize": 466648,
+            "backingStorageSize": 582130
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 314
+          },
+          "analysis": {
+            "nodes": 79569,
+            "edges": 345793,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 0,
+            "cleanups": 0
+          },
+          "file": "recovery/v7/heaps/v6-3-0.heapsnapshot"
+        },
+        {
+          "cycle": 6,
+          "heap": {
+            "usedSize": 4062412,
+            "totalSize": 4489216,
+            "embedderHeapUsedSize": 1467480,
+            "backingStorageSize": 591090
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103501,
+            "edges": 446991,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 6,
+            "cleanups": 6
+          },
+          "file": "recovery/v7/heaps/v6-3-6.heapsnapshot"
+        },
+        {
+          "cycle": 12,
+          "heap": {
+            "usedSize": 4207000,
+            "totalSize": 4751360,
+            "embedderHeapUsedSize": 1337040,
+            "backingStorageSize": 591090
+          },
+          "counters": {
+            "documents": 1,
+            "nodes": 50,
+            "jsEventListeners": 459
+          },
+          "analysis": {
+            "nodes": 103507,
+            "edges": 452053,
+            "detachedNodes": 0,
+            "markerOwners": 0,
+            "markerObjects": 0,
+            "strongReachableOwners": 0,
+            "paths": [],
+            "method": "strong-edge BFS from synthetic root; weak edges excluded; not dominator analysis"
+          },
+          "ui": {
+            "hosts": 0,
+            "overlays": 0,
+            "setups": 12,
+            "cleanups": 12
+          },
+          "file": "recovery/v7/heaps/v6-3-12.heapsnapshot"
+        }
+      ],
+      "cycles": [
+        {
+          "cycle": 1,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 2,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 3,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 4,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 5,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 6,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 7,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 8,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 9,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 10,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 11,
+          "hosts": 0,
+          "overlays": 0
+        },
+        {
+          "cycle": 12,
+          "hosts": 0,
+          "overlays": 0
+        }
+      ],
+      "errors": [],
+      "heapDelta": 1533176,
+      "domDelta": 0,
+      "listenerDelta": 145
+    }
+  ]
+}

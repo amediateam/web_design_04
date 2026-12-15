@@ -1,0 +1,3954 @@
+{
+  "method": "fullPage device-scale PNG, per RGB channel max delta >8 tolerance; isolated contexts, original vs candidate, reduced motion",
+  "rows": [
+    {
+      "key": "320-568-1-light-home-home",
+      "profile": {
+        "width": 320,
+        "height": 568,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 320,
+        "height": 568,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "8573fc49f97dc7ca938e01cc4fcf14bf13d7feffcd08428f4fa3bf9d62245c34",
+      "nextSHA": "8573fc49f97dc7ca938e01cc4fcf14bf13d7feffcd08428f4fa3bf9d62245c34",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "320-568-1-dark-home-home",
+      "profile": {
+        "width": 320,
+        "height": 568,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 320,
+        "height": 568,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "c17f7eb00e0ec92e9af5bed9d75125bda19885c98c44ff8e7b5db6e24d0fc51e",
+      "nextSHA": "c17f7eb00e0ec92e9af5bed9d75125bda19885c98c44ff8e7b5db6e24d0fc51e",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-home-home",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "d23d039ebf3d29f324067e17fc01e23a52ea0c97f95f8a0926814b1a0101c066",
+      "nextSHA": "d23d039ebf3d29f324067e17fc01e23a52ea0c97f95f8a0926814b1a0101c066",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-home-home",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "114f03b6b0b3915e557aece807d10099e832e9586f447a1ce10bb414f4025998",
+      "nextSHA": "114f03b6b0b3915e557aece807d10099e832e9586f447a1ce10bb414f4025998",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "600-800-1-light-home-home",
+      "profile": {
+        "width": 600,
+        "height": 800,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 600,
+        "height": 800,
+        "exactDifferent": 5,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 1,
+        "meanAbsRGB": 0.000010416666666666666
+      },
+      "originalSHA": "d9b70a6d9f75f90fa95349d6d6b2578c99fad70cfb057c8709269e48a4484f9b",
+      "nextSHA": "a1056b66e6afef2f97a522ca6e141a879c8a3e0810874574a74182cb36a5a415",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "600-800-1-dark-home-home",
+      "profile": {
+        "width": 600,
+        "height": 800,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 600,
+        "height": 800,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "5fd692f64c51213293c4d61e63a86aeb877711c4298f64e72ce14350a1c80e42",
+      "nextSHA": "5fd692f64c51213293c4d61e63a86aeb877711c4298f64e72ce14350a1c80e42",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "601-800-1-light-home-home",
+      "profile": {
+        "width": 601,
+        "height": 800,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 601,
+        "height": 800,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "7656fe833ea27decdda946a03cde74e23f2b702796d387d8f7ee5d4761fbea99",
+      "nextSHA": "7656fe833ea27decdda946a03cde74e23f2b702796d387d8f7ee5d4761fbea99",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "601-800-1-dark-home-home",
+      "profile": {
+        "width": 601,
+        "height": 800,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 601,
+        "height": 800,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "6a3f4039296005be11a59a50b9b7abb74c40bf67f83d250d6ed3355eba560383",
+      "nextSHA": "6a3f4039296005be11a59a50b9b7abb74c40bf67f83d250d6ed3355eba560383",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "768-1024-1-light-home-home",
+      "profile": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 768,
+        "height": 1024,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "71f25d48e4ce2ff4e5dca057e0bb0d78ddbd1ed18a9330b4973b13eba8e3dde6",
+      "nextSHA": "71f25d48e4ce2ff4e5dca057e0bb0d78ddbd1ed18a9330b4973b13eba8e3dde6",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "768-1024-1-dark-home-home",
+      "profile": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 768,
+        "height": 1024,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "821a845f548a9f8eebc298e6f3b08056f84b9946490a18ae0c2c5a02fdb57775",
+      "nextSHA": "821a845f548a9f8eebc298e6f3b08056f84b9946490a18ae0c2c5a02fdb57775",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "769-1024-1-light-home-home",
+      "profile": {
+        "width": 769,
+        "height": 1024,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 769,
+        "height": 1024,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "fb1f798943b22d132cfe53f248216c4759c35e72072fd0729d56eb1c0e09ba1f",
+      "nextSHA": "fb1f798943b22d132cfe53f248216c4759c35e72072fd0729d56eb1c0e09ba1f",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "769-1024-1-dark-home-home",
+      "profile": {
+        "width": 769,
+        "height": 1024,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 769,
+        "height": 1024,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "40f38a471df1f27deca5d057c2365151d090b782d58f2a88bcce7603681ace9e",
+      "nextSHA": "40f38a471df1f27deca5d057c2365151d090b782d58f2a88bcce7603681ace9e",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1023-768-1-light-home-home",
+      "profile": {
+        "width": 1023,
+        "height": 768,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 1023,
+        "height": 768,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "aff753f18fb79ee71866ce3092d41cd6dd84a84767eb271f697adee54efa8a90",
+      "nextSHA": "aff753f18fb79ee71866ce3092d41cd6dd84a84767eb271f697adee54efa8a90",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1023-768-1-dark-home-home",
+      "profile": {
+        "width": 1023,
+        "height": 768,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 1023,
+        "height": 768,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "b27f6c4b32379652f877683c5e33f42788318b3a94c14d90b6e5e3f3c322141c",
+      "nextSHA": "b27f6c4b32379652f877683c5e33f42788318b3a94c14d90b6e5e3f3c322141c",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1024-768-1-light-home-home",
+      "profile": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 1024,
+        "height": 768,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "60c671a760d3987a37266f79ca99567d787b296f7351c9906cb9623d6ab59b7a",
+      "nextSHA": "60c671a760d3987a37266f79ca99567d787b296f7351c9906cb9623d6ab59b7a",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1024-768-1-dark-home-home",
+      "profile": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 1024,
+        "height": 768,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "e4a386d339cd5f6487cc7f0bf4429911087332b4a892ed8b41fc57ece9fc7fd4",
+      "nextSHA": "e4a386d339cd5f6487cc7f0bf4429911087332b4a892ed8b41fc57ece9fc7fd4",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-home-home",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "d1327001469083a904da5298c7e5efa09a12f1690d0a06b5cf952702c17b4dc1",
+      "nextSHA": "d1327001469083a904da5298c7e5efa09a12f1690d0a06b5cf952702c17b4dc1",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-home-home",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "1eabe0f4a51e59eb1e7c191486e2fafa5f1daac519d97a13cf4b45ae5fb1abe7",
+      "nextSHA": "1eabe0f4a51e59eb1e7c191486e2fafa5f1daac519d97a13cf4b45ae5fb1abe7",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1920-1080-2-light-home-home",
+      "profile": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 3840,
+        "height": 2160,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "3a51cd3ecf84daab887e05fe723110012e2e43750a50ba22aae920ec766337f7",
+      "nextSHA": "3a51cd3ecf84daab887e05fe723110012e2e43750a50ba22aae920ec766337f7",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1920-1080-2-dark-home-home",
+      "profile": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "home",
+      "id": null,
+      "diff": {
+        "sizeMatch": true,
+        "width": 3840,
+        "height": 2160,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "0298cc883b4de38f2e90d4484187233d3004f575397a176e71c3088a7f0edaba",
+      "nextSHA": "0298cc883b4de38f2e90d4484187233d3004f575397a176e71c3088a7f0edaba",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-welcome",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "welcome",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "3c7e41ef1de0e202b306a89a1a28c11aebc39bef65f05a98f7a5e1304c90c02f",
+      "nextSHA": "3c7e41ef1de0e202b306a89a1a28c11aebc39bef65f05a98f7a5e1304c90c02f",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-google-inflight",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "google-inflight",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "fbd65e7814120366a787d0268d773e77a65376cf8e06587dd6a299033f460e78",
+      "nextSHA": "fbd65e7814120366a787d0268d773e77a65376cf8e06587dd6a299033f460e78",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-email-signin",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "email-signin",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "5a09305123c309bd9e55f210c7a017ae69566f1340a975fe5d40d5e53c9ece37",
+      "nextSHA": "5a09305123c309bd9e55f210c7a017ae69566f1340a975fe5d40d5e53c9ece37",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-email-verify",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "email-verify",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "7ba9c8912da662a0cbde0bbe6654318c8778aa64efd71df017283c924f9e39fa",
+      "nextSHA": "7ba9c8912da662a0cbde0bbe6654318c8778aa64efd71df017283c924f9e39fa",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-email-verify-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "email-verify-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "8952ea71796428dfff14039b0c6859bb3cfc92b30c8bbd83c57029eb27d9f633",
+      "nextSHA": "8952ea71796428dfff14039b0c6859bb3cfc92b30c8bbd83c57029eb27d9f633",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-auth-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "auth-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "f2af5382b0c7fe6ea2de64d485eddcdc77bc6247705407687d6a08a727e0135e",
+      "nextSHA": "f2af5382b0c7fe6ea2de64d485eddcdc77bc6247705407687d6a08a727e0135e",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-captcha-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "captcha-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "ac1316937da98559f7031b268eb25e3c5e21bb917dbbcf7aaf2c25d5f7eccb0b",
+      "nextSHA": "ac1316937da98559f7031b268eb25e3c5e21bb917dbbcf7aaf2c25d5f7eccb0b",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-waitlist-card",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "waitlist-card",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "3361b022c757046e8632a36753f92d956ae27c36d8fda61b60b2dfb49dedaa83",
+      "nextSHA": "3361b022c757046e8632a36753f92d956ae27c36d8fda61b60b2dfb49dedaa83",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-waitlist-referral",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "waitlist-referral",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "7de4e04a6982486c27cea4aa24562eac9be2ce528132ad16620fd138c66ff9d8",
+      "nextSHA": "7de4e04a6982486c27cea4aa24562eac9be2ce528132ad16620fd138c66ff9d8",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-waitlist-load-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "waitlist-load-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "7ff28510dea2cac7ca1494cb29d1e24b19d1f162816fc0a3e7728c1ff9600526",
+      "nextSHA": "7ff28510dea2cac7ca1494cb29d1e24b19d1f162816fc0a3e7728c1ff9600526",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-invite-code",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "invite-code",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "8ee4a64ea48bfbf02291e4267404702bba5a60263bb7d2b62bb2ec9c7deaa9b6",
+      "nextSHA": "8ee4a64ea48bfbf02291e4267404702bba5a60263bb7d2b62bb2ec9c7deaa9b6",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-waitlist-invite-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "waitlist-invite-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "db2058fd103686bd6a7b5f3830752b83c3130fbf52bbc8f707f4183854f76518",
+      "nextSHA": "db2058fd103686bd6a7b5f3830752b83c3130fbf52bbc8f707f4183854f76518",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-open-reg-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "open-reg-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "442a0e03db3b780ae577db94dc813e081d98d694326ff0165622db3cf56bc27f",
+      "nextSHA": "442a0e03db3b780ae577db94dc813e081d98d694326ff0165622db3cf56bc27f",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-onboarding-interests",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "onboarding-interests",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "e16f5ea0b733c622c5959e72ef7f705b7763c45b0c8219d407605e5272a34a54",
+      "nextSHA": "e16f5ea0b733c622c5959e72ef7f705b7763c45b0c8219d407605e5272a34a54",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-onboarding-workspace",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "onboarding-workspace",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "8653c797e504f3880640d74c1d3eb95f78b694fb2280874cccc1e807193a1749",
+      "nextSHA": "8653c797e504f3880640d74c1d3eb95f78b694fb2280874cccc1e807193a1749",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-connector-sheet",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "connector-sheet",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "dd97586a5db824a62ea5a0dfa2ead0bea4e6c1ba1ac326c12a69c9e58fcd76b3",
+      "nextSHA": "dd97586a5db824a62ea5a0dfa2ead0bea4e6c1ba1ac326c12a69c9e58fcd76b3",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-onboarding-setup-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "onboarding-setup-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "5b589b8a3bac7e6a4de2485359dcc7642898dc9ff87dddad8025a5da02314c63",
+      "nextSHA": "5b589b8a3bac7e6a4de2485359dcc7642898dc9ff87dddad8025a5da02314c63",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-billing-activation",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "billing-activation",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "437eda3dee640720f3d5cf99b7302a9742012ab2740f603c2a30e8065ab6bc6b",
+      "nextSHA": "437eda3dee640720f3d5cf99b7302a9742012ab2740f603c2a30e8065ab6bc6b",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-billing-member",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "billing-member",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "88fa9b87b681c71d96b202c42ba3f38c0b8ceba1dc95820e47ac39f7ad3e5c98",
+      "nextSHA": "88fa9b87b681c71d96b202c42ba3f38c0b8ceba1dc95820e47ac39f7ad3e5c98",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-billing-read-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "billing-read-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "0d2798618a20e8b3d05ed1beb8b93ffda146990beed718e8be023feaaaeb6985",
+      "nextSHA": "0d2798618a20e8b3d05ed1beb8b93ffda146990beed718e8be023feaaaeb6985",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-onboarding-chat",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "onboarding-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "2d8bbb84fc400632a76880a0a76fffa68e62390079c511b4d146acda6542ba68",
+      "nextSHA": "2d8bbb84fc400632a76880a0a76fffa68e62390079c511b4d146acda6542ba68",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-conversations",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "conversations",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "2be570851e41ddf5f7f2c649a68f8794d0f6449b065aeb0fe14088224b5df598",
+      "nextSHA": "2be570851e41ddf5f7f2c649a68f8794d0f6449b065aeb0fe14088224b5df598",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-light-detail-channel-chat",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "channel-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "71160ac4586b3714d92bd36d547a6e1337ee3079ddcaba619555fe897f3f2299",
+      "nextSHA": "71160ac4586b3714d92bd36d547a6e1337ee3079ddcaba619555fe897f3f2299",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-welcome",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "welcome",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "8474793316ae0ca989d1ab68dc47d1479e7b96a60ee988f15ec53bb7bdfbefd7",
+      "nextSHA": "8474793316ae0ca989d1ab68dc47d1479e7b96a60ee988f15ec53bb7bdfbefd7",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-google-inflight",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "google-inflight",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "5a6c55580f0b84224043cc56a4724b4ed7325fa0f3429a82665156392556dff6",
+      "nextSHA": "5a6c55580f0b84224043cc56a4724b4ed7325fa0f3429a82665156392556dff6",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-email-signin",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "email-signin",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "e46c76998570f53d7c18d368a1038552ee0f7e7e85711d9ae8dcdadb9739a095",
+      "nextSHA": "e46c76998570f53d7c18d368a1038552ee0f7e7e85711d9ae8dcdadb9739a095",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-email-verify",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "email-verify",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "14a03f7350360aacdc65e381f6a0245d9996294d6d68863bd056807343ca1853",
+      "nextSHA": "14a03f7350360aacdc65e381f6a0245d9996294d6d68863bd056807343ca1853",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-email-verify-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "email-verify-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "14f5951dc2a96c04d036be01c12f94feb6778275c923c1c7fb32084e7b048c1f",
+      "nextSHA": "14f5951dc2a96c04d036be01c12f94feb6778275c923c1c7fb32084e7b048c1f",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-auth-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "auth-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "0befdea0e60592c7fda8079c712c4097339138d4db60327f70f1a36e36b0c789",
+      "nextSHA": "0befdea0e60592c7fda8079c712c4097339138d4db60327f70f1a36e36b0c789",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-captcha-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "captcha-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "ca94e7f8ea5ecedaf3b8bd07410c2d596f4c56a44a98545acd0aacb7811bba3e",
+      "nextSHA": "ca94e7f8ea5ecedaf3b8bd07410c2d596f4c56a44a98545acd0aacb7811bba3e",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-waitlist-card",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "waitlist-card",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "f0fc16bd6e736ab764b082e1dfcd960cd00f1fa139fd39d04a11f96e3e5b23b0",
+      "nextSHA": "f0fc16bd6e736ab764b082e1dfcd960cd00f1fa139fd39d04a11f96e3e5b23b0",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-waitlist-referral",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "waitlist-referral",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "6399b42a73581b798540bbed8c87389cef823b0405da359440dd5afdc9d63017",
+      "nextSHA": "6399b42a73581b798540bbed8c87389cef823b0405da359440dd5afdc9d63017",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-waitlist-load-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "waitlist-load-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "dd90f536f7384ab388611ce8ab8409639449a22cccb7930be3e028112b8ce6bc",
+      "nextSHA": "dd90f536f7384ab388611ce8ab8409639449a22cccb7930be3e028112b8ce6bc",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-invite-code",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "invite-code",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "86f40e3954236d182a21f02d65e76003f6042d6365c2a57197d66c5d29e47001",
+      "nextSHA": "86f40e3954236d182a21f02d65e76003f6042d6365c2a57197d66c5d29e47001",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-waitlist-invite-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "waitlist-invite-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "606b0b6bb8e1e7ce6d5eaa3b494b38f1c963b585a7fe77612779052f169b9e65",
+      "nextSHA": "606b0b6bb8e1e7ce6d5eaa3b494b38f1c963b585a7fe77612779052f169b9e65",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-open-reg-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "open-reg-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "e4732d8f4e90c248768640511d2e47b3e1212b3602f70cb0f9eb0b3c5c00e3ef",
+      "nextSHA": "e4732d8f4e90c248768640511d2e47b3e1212b3602f70cb0f9eb0b3c5c00e3ef",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-onboarding-interests",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "onboarding-interests",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "31ca53edad7d50ccbb36849500cd33dfce7eb0aeb1756d682b5f0837491ee515",
+      "nextSHA": "31ca53edad7d50ccbb36849500cd33dfce7eb0aeb1756d682b5f0837491ee515",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-onboarding-workspace",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "onboarding-workspace",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "e4711ba79b5ccb192eaccf0cdaca2fb83fbf412efe31e28d506e3c39004fbc81",
+      "nextSHA": "e4711ba79b5ccb192eaccf0cdaca2fb83fbf412efe31e28d506e3c39004fbc81",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-connector-sheet",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "connector-sheet",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "0793eae5674d0241d15016062b8fc86904b9939e91fd0636b14919cf9826b545",
+      "nextSHA": "0793eae5674d0241d15016062b8fc86904b9939e91fd0636b14919cf9826b545",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-onboarding-setup-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "onboarding-setup-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "b89d5324541244be0c1fe7b2d5af368d08d063dd46e3616e1069f1fadd0269ff",
+      "nextSHA": "b89d5324541244be0c1fe7b2d5af368d08d063dd46e3616e1069f1fadd0269ff",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-billing-activation",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "billing-activation",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "6ba423ca41df741435cadc467f0ebbc7c968bcf9fb00c5f7d1526223cde53e24",
+      "nextSHA": "6ba423ca41df741435cadc467f0ebbc7c968bcf9fb00c5f7d1526223cde53e24",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-billing-member",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "billing-member",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "7a4d83f0be14a049e7ae22ff37ebc9df66ac1481aa5d3506f09ec7ecb3fc998e",
+      "nextSHA": "7a4d83f0be14a049e7ae22ff37ebc9df66ac1481aa5d3506f09ec7ecb3fc998e",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-billing-read-error",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "billing-read-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "552432b58d5393706821129d5bab7e6195f5c3267c5af730aaf3bef96cd057c6",
+      "nextSHA": "552432b58d5393706821129d5bab7e6195f5c3267c5af730aaf3bef96cd057c6",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-onboarding-chat",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "onboarding-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "4a0c38db4400445226d7e4f7cda32e112358427d03dd195814b31eef0c9db584",
+      "nextSHA": "4a0c38db4400445226d7e4f7cda32e112358427d03dd195814b31eef0c9db584",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-conversations",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "conversations",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "9a226c2f7615e9b6a507ba5a9b3cdf6fb96efc0552834c2e0ed86c74908b4b9d",
+      "nextSHA": "9a226c2f7615e9b6a507ba5a9b3cdf6fb96efc0552834c2e0ed86c74908b4b9d",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "390-844-2-dark-detail-channel-chat",
+      "profile": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "channel-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 780,
+        "height": 1688,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "2d074a6dc02937aa2af37073892bd670d48415e24d5754f5374a9da9a4b20627",
+      "nextSHA": "2d074a6dc02937aa2af37073892bd670d48415e24d5754f5374a9da9a4b20627",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-welcome",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "welcome",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "4d8f73623b985d023cdef7af2f7ce92aff2684e4414745289ba96df8f63b944a",
+      "nextSHA": "4d8f73623b985d023cdef7af2f7ce92aff2684e4414745289ba96df8f63b944a",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-google-inflight",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "google-inflight",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "5160799d5b63d0e9897b8ee12506f002df93f563940fb46eb68d3019726d6b92",
+      "nextSHA": "5160799d5b63d0e9897b8ee12506f002df93f563940fb46eb68d3019726d6b92",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-email-signin",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "email-signin",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "3e16de3ea2cf7244e2f812ef2183cab737879d27c03a24035c00b2de9f013001",
+      "nextSHA": "3e16de3ea2cf7244e2f812ef2183cab737879d27c03a24035c00b2de9f013001",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-email-verify",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "email-verify",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "68ec7de453506dd3edad0099504c24ae54bda16ae765a899be6fc191ca227378",
+      "nextSHA": "68ec7de453506dd3edad0099504c24ae54bda16ae765a899be6fc191ca227378",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-email-verify-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "email-verify-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "2164770c236ae0d807cb0eaf88e4dc1df5180031231dcf7d684bef874f29511c",
+      "nextSHA": "2164770c236ae0d807cb0eaf88e4dc1df5180031231dcf7d684bef874f29511c",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-auth-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "auth-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "f2d8763171a21ea86b911c07383b2789b043924e14a26e7ee8e6a3554dfa39de",
+      "nextSHA": "f2d8763171a21ea86b911c07383b2789b043924e14a26e7ee8e6a3554dfa39de",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-captcha-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "captcha-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "02eba3ea33a8f05bc8a5f74b213106d46fca5cd3f6094dcc993b1f2be40634a7",
+      "nextSHA": "02eba3ea33a8f05bc8a5f74b213106d46fca5cd3f6094dcc993b1f2be40634a7",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-waitlist-card",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "waitlist-card",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "d50568bc0e9f9b080c66954e1466ad267e40f6522093bebd907279ada6b39099",
+      "nextSHA": "d50568bc0e9f9b080c66954e1466ad267e40f6522093bebd907279ada6b39099",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-waitlist-referral",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "waitlist-referral",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "666e7a9c3f8dd319f7be7a42a5f9ec819faeba5766899e5973802ce0b3b375eb",
+      "nextSHA": "666e7a9c3f8dd319f7be7a42a5f9ec819faeba5766899e5973802ce0b3b375eb",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-waitlist-load-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "waitlist-load-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "6916ef814c0938e602ddb3d7d85dc3f0dfc859ca97f40275ab4f9caa9b3eb834",
+      "nextSHA": "6916ef814c0938e602ddb3d7d85dc3f0dfc859ca97f40275ab4f9caa9b3eb834",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-invite-code",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "invite-code",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "c53505024da2e61572e23ffa2f085bf51ec1005b3bbbad0c0ba1e22f8ec7699b",
+      "nextSHA": "c53505024da2e61572e23ffa2f085bf51ec1005b3bbbad0c0ba1e22f8ec7699b",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-waitlist-invite-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "waitlist-invite-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "822b740ca2567bda7c5e788a7ced6592df132c6d464d271e47ab6a2c83a4e584",
+      "nextSHA": "822b740ca2567bda7c5e788a7ced6592df132c6d464d271e47ab6a2c83a4e584",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-open-reg-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "open-reg-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "145863f61f6d6c0fb187ca987f20709e576f409d389f5b06efd76c58f961e130",
+      "nextSHA": "145863f61f6d6c0fb187ca987f20709e576f409d389f5b06efd76c58f961e130",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-onboarding-interests",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "onboarding-interests",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "37c9928105b35c1fc673791612e38be955933d9f2b631bfaf2328bd3d2ac66ad",
+      "nextSHA": "37c9928105b35c1fc673791612e38be955933d9f2b631bfaf2328bd3d2ac66ad",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-onboarding-workspace",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "onboarding-workspace",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "49d2f1f1d5d74bee768f0a524115db728da1f769f2faa3355b56a2fb22ec058f",
+      "nextSHA": "49d2f1f1d5d74bee768f0a524115db728da1f769f2faa3355b56a2fb22ec058f",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-connector-sheet",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "connector-sheet",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "701574aa4f81d054ae65d8355c715ba6074fe9e720c51de8b2a5e39349f3b552",
+      "nextSHA": "701574aa4f81d054ae65d8355c715ba6074fe9e720c51de8b2a5e39349f3b552",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-onboarding-setup-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "onboarding-setup-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "f0bc0f44401894fa00bd38ea34e4a7be00bb3d934c4c1999594362a2d82aff51",
+      "nextSHA": "f0bc0f44401894fa00bd38ea34e4a7be00bb3d934c4c1999594362a2d82aff51",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-billing-activation",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "billing-activation",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "1887b038f9535fdfc872803819c50acd4dd63d28100c99a74eedcae2094666da",
+      "nextSHA": "1887b038f9535fdfc872803819c50acd4dd63d28100c99a74eedcae2094666da",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-billing-member",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "billing-member",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "9e033c48b1ebb8e2e6d629eb9e4a66c5e249116528df8f9c2c0707855b9d1464",
+      "nextSHA": "9e033c48b1ebb8e2e6d629eb9e4a66c5e249116528df8f9c2c0707855b9d1464",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-billing-read-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "billing-read-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "8dcd039544926349f9b581c5b6a390aa23b75b50e70420fca308341d585a767b",
+      "nextSHA": "8dcd039544926349f9b581c5b6a390aa23b75b50e70420fca308341d585a767b",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-onboarding-chat",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "onboarding-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "7274a6141f54625771197dbc630e8bd9606f0a82c1c047a0edf79cf8df3d6cf6",
+      "nextSHA": "7274a6141f54625771197dbc630e8bd9606f0a82c1c047a0edf79cf8df3d6cf6",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-conversations",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "conversations",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "6374b5b4dc41ccb248feb4c021835ecae01bc514cb44dce6390c6e8ef0c2d4af",
+      "nextSHA": "6374b5b4dc41ccb248feb4c021835ecae01bc514cb44dce6390c6e8ef0c2d4af",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-detail-channel-chat",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "detail",
+      "id": "channel-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "8f5f95889df9dbe48966930710f6b5fd3de750a9a5a78659890cf1bbb7e8b5b0",
+      "nextSHA": "8f5f95889df9dbe48966930710f6b5fd3de750a9a5a78659890cf1bbb7e8b5b0",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-welcome",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "welcome",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "52343f1f084ef2fec10c8ee424e174b5db9e233fe12afae3d4d5ee2aab3d098d",
+      "nextSHA": "52343f1f084ef2fec10c8ee424e174b5db9e233fe12afae3d4d5ee2aab3d098d",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-google-inflight",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "google-inflight",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "9486c017a2aadf2ecec61410f5da9ce0fa9c1ffac554745e434d04a70a13f588",
+      "nextSHA": "9486c017a2aadf2ecec61410f5da9ce0fa9c1ffac554745e434d04a70a13f588",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-email-signin",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "email-signin",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "fb3c466f6534ad424501fd1d09482af12ccb01bf096af830144c72a65246a5b3",
+      "nextSHA": "fb3c466f6534ad424501fd1d09482af12ccb01bf096af830144c72a65246a5b3",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-email-verify",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "email-verify",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "6c960699ea956c656555a05f09e2eb2fdb562b9c0bc61edd900b2d503cff5df5",
+      "nextSHA": "6c960699ea956c656555a05f09e2eb2fdb562b9c0bc61edd900b2d503cff5df5",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-email-verify-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "email-verify-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "b0da1f467e22d753bd51274f3703a7ba1da884ad6e5c2613cbc75ecd6ba132f6",
+      "nextSHA": "b0da1f467e22d753bd51274f3703a7ba1da884ad6e5c2613cbc75ecd6ba132f6",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-auth-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "auth-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "205adc7500cbcf29fd4ad6460ad684558283fbc5debb4a518404ab63c34d71c7",
+      "nextSHA": "205adc7500cbcf29fd4ad6460ad684558283fbc5debb4a518404ab63c34d71c7",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-captcha-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "captcha-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "0706222d89c18932778f6350fae43e8e1ec925114fcd1171a0c2ea1a772a6ee7",
+      "nextSHA": "0706222d89c18932778f6350fae43e8e1ec925114fcd1171a0c2ea1a772a6ee7",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-waitlist-card",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "waitlist-card",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "22c9f19099599d854af15d64b2d161997db77a4e3f4294b8c060f422e28ee3ad",
+      "nextSHA": "22c9f19099599d854af15d64b2d161997db77a4e3f4294b8c060f422e28ee3ad",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-waitlist-referral",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "waitlist-referral",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "da6ef165a26f7df54ed5ce069b76d78be702f820a03859ff22e3883b64351cb6",
+      "nextSHA": "da6ef165a26f7df54ed5ce069b76d78be702f820a03859ff22e3883b64351cb6",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-waitlist-load-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "waitlist-load-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "c869ae9d255652f95355b5c74dc3a701b4ceee1233927851b615a2504e6a33cd",
+      "nextSHA": "c869ae9d255652f95355b5c74dc3a701b4ceee1233927851b615a2504e6a33cd",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-invite-code",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "invite-code",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "4de0307aabfc55263ace8182c7430d0526c377e4bb8f2a901e20b5d47b160f8a",
+      "nextSHA": "4de0307aabfc55263ace8182c7430d0526c377e4bb8f2a901e20b5d47b160f8a",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-waitlist-invite-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "waitlist-invite-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "239d866c3dfa94326f26cd69c33cef9f4fb5c5c680fbe51ccca86ea66c47ad67",
+      "nextSHA": "239d866c3dfa94326f26cd69c33cef9f4fb5c5c680fbe51ccca86ea66c47ad67",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-open-reg-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "open-reg-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "e67d70bd9de18d83680fce2d2c69139132db4b2c6a57878b0151e15adbe2e2d9",
+      "nextSHA": "e67d70bd9de18d83680fce2d2c69139132db4b2c6a57878b0151e15adbe2e2d9",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-onboarding-interests",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "onboarding-interests",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "750567381e01aebef77629a9651cc2875bbb6a227493d158f37b6acf4ea56935",
+      "nextSHA": "750567381e01aebef77629a9651cc2875bbb6a227493d158f37b6acf4ea56935",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-onboarding-workspace",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "onboarding-workspace",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "12edfcf1ee3327929059d49f5431bfb54af85c02033c18a6566dca890933ba27",
+      "nextSHA": "12edfcf1ee3327929059d49f5431bfb54af85c02033c18a6566dca890933ba27",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-connector-sheet",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "connector-sheet",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "3f70fcf2cd04294c96647878f93c887c512592cd15b4280dd52750bcf87d6fcf",
+      "nextSHA": "3f70fcf2cd04294c96647878f93c887c512592cd15b4280dd52750bcf87d6fcf",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-onboarding-setup-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "onboarding-setup-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "63fded09a4514af24a367f081f8256657da4b29598e6490216f06d2cee87e07c",
+      "nextSHA": "63fded09a4514af24a367f081f8256657da4b29598e6490216f06d2cee87e07c",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-billing-activation",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "billing-activation",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "a043668878f68180fb827a03363197b80adbca7997108548b11e5807f904b5fd",
+      "nextSHA": "a043668878f68180fb827a03363197b80adbca7997108548b11e5807f904b5fd",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-billing-member",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "billing-member",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "8df56e414ef8fc02bcf615100912602bf725c0b7f85a8055a8bfe6bec7e2cf92",
+      "nextSHA": "8df56e414ef8fc02bcf615100912602bf725c0b7f85a8055a8bfe6bec7e2cf92",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-billing-read-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "billing-read-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "9958a75d1c4524fc969d2bf6da4d9155da7a1e7d6d9df5d7dfb95f27354ae2c5",
+      "nextSHA": "9958a75d1c4524fc969d2bf6da4d9155da7a1e7d6d9df5d7dfb95f27354ae2c5",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-onboarding-chat",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "onboarding-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "87eac9c8b90a19c1d5c3af3d88d68f17e563de556952bd387d560863bc8d812d",
+      "nextSHA": "87eac9c8b90a19c1d5c3af3d88d68f17e563de556952bd387d560863bc8d812d",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-conversations",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "conversations",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "57ec06894417188a94452feb129132c5b663ddb59fa561c2a5a1ad2f9c1d5aa9",
+      "nextSHA": "57ec06894417188a94452feb129132c5b663ddb59fa561c2a5a1ad2f9c1d5aa9",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-dark-detail-channel-chat",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "dark",
+      "kind": "detail",
+      "id": "channel-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "dd008da839e65965423e20bd354a129240f2257a71f324f1ceae7d411c79c6c6",
+      "nextSHA": "dd008da839e65965423e20bd354a129240f2257a71f324f1ceae7d411c79c6c6",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": false,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-start",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "start",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "2b276bec016bc3d97450645abaf63b62244ee94706d11c4724b5de5c9ff6c071",
+      "nextSHA": "2b276bec016bc3d97450645abaf63b62244ee94706d11c4724b5de5c9ff6c071",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-welcome",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "welcome",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "57cb67db6f10039b8905125f3602c1c514abca2ea19ae882d1891ed1526a5dbf",
+      "nextSHA": "57cb67db6f10039b8905125f3602c1c514abca2ea19ae882d1891ed1526a5dbf",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-auth-method",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "auth-method",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "da4994f0c856238257d83b093edf20a70b93bd1b275bf782813d5a6b977297bc",
+      "nextSHA": "da4994f0c856238257d83b093edf20a70b93bd1b275bf782813d5a6b977297bc",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-email-signin",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "email-signin",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "0d38ab954a21a8519bc723b56596b72aebe53f6a80c58c3672264abcacceeb76",
+      "nextSHA": "0d38ab954a21a8519bc723b56596b72aebe53f6a80c58c3672264abcacceeb76",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-email-verify",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "email-verify",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "8ac63a20fcbf2fdcc621d9e2fd94f97b6b83226f9b9e5da44ce159fc65a0c83d",
+      "nextSHA": "8ac63a20fcbf2fdcc621d9e2fd94f97b6b83226f9b9e5da44ce159fc65a0c83d",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-admission-gate",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "admission-gate",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "657b170297111c6e209356d10b098fb3b87a315c6daff87e2a313140eaca9e0f",
+      "nextSHA": "657b170297111c6e209356d10b098fb3b87a315c6daff87e2a313140eaca9e0f",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-waitlist-card",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "waitlist-card",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "d120301cb053ff5273d50cced197f928e8ddba01c2bcdfd8bf661a9c3da2db1b",
+      "nextSHA": "d120301cb053ff5273d50cced197f928e8ddba01c2bcdfd8bf661a9c3da2db1b",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-invite-code",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "invite-code",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "d7a4441bf9ec7d67180ea90851d7f096ae48f81a69cb128879223517695e8864",
+      "nextSHA": "d7a4441bf9ec7d67180ea90851d7f096ae48f81a69cb128879223517695e8864",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-onboarding-gate",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "onboarding-gate",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "53db7adc927f7f1e7bbb47291efee0ed6fa8524090c1cbdfde41afa7279ea918",
+      "nextSHA": "53db7adc927f7f1e7bbb47291efee0ed6fa8524090c1cbdfde41afa7279ea918",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-onboarding-interests",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "onboarding-interests",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "068fb4a18fae73688c962ee159281cb5d23681957b40f768c18d89206a4c87f0",
+      "nextSHA": "068fb4a18fae73688c962ee159281cb5d23681957b40f768c18d89206a4c87f0",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-onboarding-workspace",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "onboarding-workspace",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "21e6a06efa48981cd152f5f0849f63b9b390fc376a3bbb853d6dbadd7591d59e",
+      "nextSHA": "21e6a06efa48981cd152f5f0849f63b9b390fc376a3bbb853d6dbadd7591d59e",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-billing-gate",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "billing-gate",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "bcf335d98709b15c66fe199c671a93898cba2ca4a76a3d0f518a9afe1ee6bc40",
+      "nextSHA": "bcf335d98709b15c66fe199c671a93898cba2ca4a76a3d0f518a9afe1ee6bc40",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-onboarding-chat",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "onboarding-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "b9f7bf6b3868d91c16b3bc0488bbc65a2bbad92c80461d849da5398a71aced12",
+      "nextSHA": "b9f7bf6b3868d91c16b3bc0488bbc65a2bbad92c80461d849da5398a71aced12",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-conversations",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "conversations",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "05af72f304ba7dac6f33fe2fd3baf1020d9217b4bc2d0b3b9d4cc81cf93abeb9",
+      "nextSHA": "05af72f304ba7dac6f33fe2fd3baf1020d9217b4bc2d0b3b9d4cc81cf93abeb9",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-channel-chat",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "channel-chat",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "7aa2ca7cb446b66e1c5ad15ac88e65f2363010c03fb725a8544dd933e516d4ef",
+      "nextSHA": "7aa2ca7cb446b66e1c5ad15ac88e65f2363010c03fb725a8544dd933e516d4ef",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-billing-activation",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "billing-activation",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "4cbe3f15a0236882c5e3bb601998db475b87a27886003925608cbfc0a03f1ab7",
+      "nextSHA": "4cbe3f15a0236882c5e3bb601998db475b87a27886003925608cbfc0a03f1ab7",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-exported",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "exported",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "e1e645501c62fde252a44d8e23da2d43440fab46d4e0b2ebc4654cbdc7984f20",
+      "nextSHA": "e1e645501c62fde252a44d8e23da2d43440fab46d4e0b2ebc4654cbdc7984f20",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-google-inflight",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "google-inflight",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "29e2072df2a4881f8c9bc4950fd8a61d77b27147f7c2e0bed1fdc9fc7e3c3e03",
+      "nextSHA": "29e2072df2a4881f8c9bc4950fd8a61d77b27147f7c2e0bed1fdc9fc7e3c3e03",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-auth-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "auth-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "d2fc5d5369abfc8e025b98c080524701a3345aabc50d96237ded4c6c941e2df5",
+      "nextSHA": "d2fc5d5369abfc8e025b98c080524701a3345aabc50d96237ded4c6c941e2df5",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-captcha-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "captcha-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "c93063addf0ed5cca99fe717cae901a1bf3982c5272a0158e14aff4fc940d2fe",
+      "nextSHA": "c93063addf0ed5cca99fe717cae901a1bf3982c5272a0158e14aff4fc940d2fe",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-email-verify-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "email-verify-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "9d404045e90b5445d753daaefcf314c600450c2e7a058008f32bd6341d8f4d11",
+      "nextSHA": "9d404045e90b5445d753daaefcf314c600450c2e7a058008f32bd6341d8f4d11",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-open-reg-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "open-reg-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "4756bd8fc159422ff42a24f09159639a659693df6b4ca85e7b0d7450920c4926",
+      "nextSHA": "4756bd8fc159422ff42a24f09159639a659693df6b4ca85e7b0d7450920c4926",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-waitlist-referral",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "waitlist-referral",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "0a35214bb31a9455acbfad5129ca7ad37915d928f9d8f0ebe9148f302f861e8b",
+      "nextSHA": "0a35214bb31a9455acbfad5129ca7ad37915d928f9d8f0ebe9148f302f861e8b",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-waitlist-load-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "waitlist-load-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "e80eae9a639edfa3831dc131eb542de8b527c650fecb1a211c6cee3832d40dfe",
+      "nextSHA": "e80eae9a639edfa3831dc131eb542de8b527c650fecb1a211c6cee3832d40dfe",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-waitlist-invite-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "waitlist-invite-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "4289159b2cec10dfc54e33a3ae66c065a5f9f10bba46ae44c6704ca6758e53f4",
+      "nextSHA": "4289159b2cec10dfc54e33a3ae66c065a5f9f10bba46ae44c6704ca6758e53f4",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-connector-sheet",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "connector-sheet",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "018020e4507b4071bb2fe0a6a0d01e8a2c095322fbd13f97d207e3972dc226b9",
+      "nextSHA": "018020e4507b4071bb2fe0a6a0d01e8a2c095322fbd13f97d207e3972dc226b9",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-onboarding-setup-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "onboarding-setup-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "9e0b4b32bf91e6e5ad9fb4eddb26f6a472b97188b3d9e9addca34693ca5d32ed",
+      "nextSHA": "9e0b4b32bf91e6e5ad9fb4eddb26f6a472b97188b3d9e9addca34693ca5d32ed",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-billing-member",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "billing-member",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "f7a0811cc9556c66408806dddfdde10ac819766861677fc8880bc098058d480f",
+      "nextSHA": "f7a0811cc9556c66408806dddfdde10ac819766861677fc8880bc098058d480f",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    },
+    {
+      "key": "1440-900-1-light-node-billing-read-error",
+      "profile": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "theme": "light",
+      "kind": "node",
+      "id": "billing-read-error",
+      "diff": {
+        "sizeMatch": true,
+        "width": 1440,
+        "height": 900,
+        "exactDifferent": 0,
+        "over8": 0,
+        "threshold8Percent": 0,
+        "maxDelta": 0,
+        "meanAbsRGB": 0
+      },
+      "originalSHA": "5979ef250fc58b8c7d7b86e9e07549e1e8c86c5d8c46f385e29d7e56a49a1426",
+      "nextSHA": "5979ef250fc58b8c7d7b86e9e07549e1e8c86c5d8c46f385e29d7e56a49a1426",
+      "themeMatch": true,
+      "geometryEqual": true,
+      "computedStyleEqual": true,
+      "detailGeometryEqual": true,
+      "status": "PASS_TOLERANT"
+    }
+  ],
+  "errors": []
+}

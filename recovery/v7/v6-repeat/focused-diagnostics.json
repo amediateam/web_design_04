@@ -1,0 +1,1618 @@
+{
+  "records": [
+    {
+      "version": "original",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "scenario": "detail-radius",
+      "delay": 0,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 92.5,
+          "width": 344,
+          "rectWidth": 344.203125,
+          "scale": "1.72",
+          "radius": "68.8px",
+          "cached": "68.8px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 826.5,
+        "width": 344,
+        "rectWidth": 344.203125,
+        "scale": "1.72",
+        "radius": "68.8px",
+        "cached": "68.8px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "scenario": "detail-radius",
+      "delay": 400,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 91.09999999997672,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 461.0999999999767,
+          "width": 344,
+          "rectWidth": 344.203125,
+          "scale": "1.72",
+          "radius": "68.8px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 1087.5,
+        "width": 344,
+        "rectWidth": 344.203125,
+        "scale": "1.72",
+        "radius": "68.8px",
+        "cached": "0.4px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "detail-radius",
+      "delay": 0,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 83.79999999998836,
+          "width": 318,
+          "rectWidth": 318.4375,
+          "scale": "1.59",
+          "radius": "63.6px",
+          "cached": "63.6px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 792.2999999999884,
+        "width": 318,
+        "rectWidth": 318.4375,
+        "scale": "1.59",
+        "radius": "63.6px",
+        "cached": "63.6px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "detail-radius",
+      "delay": 400,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 121,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 442.0999999999767,
+          "width": 318,
+          "rectWidth": 318.4375,
+          "scale": "1.59",
+          "radius": "63.6px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 1105.7999999999884,
+        "width": 318,
+        "rectWidth": 318.4375,
+        "scale": "1.59",
+        "radius": "63.6px",
+        "cached": "0.4px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "pinch-empty-canvas",
+      "coords": {
+        "x": 195,
+        "y": 684,
+        "targets": [
+          "journey-viewport",
+          "journey-viewport"
+        ]
+      },
+      "initial": {
+        "x": 12,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "final": {
+        "x": -171,
+        "y": 56,
+        "scale": 0.153459,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "ratio": 1.9999973934439905,
+      "snapshots": [
+        {
+          "x": -14.1429,
+          "y": 306.084,
+          "scale": 0.0876909,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -40.2857,
+          "y": 264.345,
+          "scale": 0.0986523,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -66.4286,
+          "y": 222.606,
+          "scale": 0.109614,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -92.5714,
+          "y": 180.866,
+          "scale": 0.120575,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -118.714,
+          "y": 139.127,
+          "scale": 0.131536,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -144.857,
+          "y": 97.3872,
+          "scale": 0.142498,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -171,
+          "y": 55.6478,
+          "scale": 0.153459,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        }
+      ],
+      "events": [
+        {
+          "type": "pointermove",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 2,
+          "x": 160,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 3,
+          "x": 230,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 235,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 155,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 240,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 150,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 245,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 145,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 250,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 140,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 255,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 135,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 260,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 130,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        }
+      ],
+      "error": null,
+      "status": "PASS",
+      "minimapStatus": "EXPECTED_CSS_HIDDEN"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "scenario": "detail-radius",
+      "delay": 0,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 134.90000000002328,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 143.70000000001164,
+          "width": 344,
+          "rectWidth": 344.203125,
+          "scale": "1.72",
+          "radius": "68.8px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 824.7999999999884,
+        "width": 344,
+        "rectWidth": 344.203125,
+        "scale": "1.72",
+        "radius": "68.8px",
+        "cached": "0.4px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "scenario": "detail-radius",
+      "delay": 400,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 140.59999999997672,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 549,
+          "width": 344,
+          "rectWidth": 344.203125,
+          "scale": "1.72",
+          "radius": "68.8px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 1596.0999999999767,
+        "width": 344,
+        "rectWidth": 344.203125,
+        "scale": "1.72",
+        "radius": "68.8px",
+        "cached": "0.4px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "detail-radius",
+      "delay": 0,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 130.30000000004657,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 153.10000000003492,
+          "width": 318,
+          "rectWidth": 318.4375,
+          "scale": "1.59",
+          "radius": "63.6px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 785.7000000000116,
+        "width": 318,
+        "rectWidth": 318.4375,
+        "scale": "1.59",
+        "radius": "63.6px",
+        "cached": "0.4px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "detail-radius",
+      "delay": 400,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 144.20000000001164,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 552.5,
+          "width": 318,
+          "rectWidth": 318.4375,
+          "scale": "1.59",
+          "radius": "63.6px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 1588.5,
+        "width": 318,
+        "rectWidth": 318.4375,
+        "scale": "1.59",
+        "radius": "63.6px",
+        "cached": "0.4px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "pinch-empty-canvas",
+      "coords": {
+        "x": 195,
+        "y": 684,
+        "targets": [
+          "journey-viewport",
+          "journey-viewport"
+        ]
+      },
+      "initial": {
+        "x": 12,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "final": {
+        "x": -171,
+        "y": 56,
+        "scale": 0.153459,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "ratio": 1.9999973934439905,
+      "snapshots": [
+        {
+          "x": -14.1429,
+          "y": 306.084,
+          "scale": 0.0876909,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -40.2857,
+          "y": 264.345,
+          "scale": 0.0986523,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -66.4286,
+          "y": 222.606,
+          "scale": 0.109614,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -92.5714,
+          "y": 180.866,
+          "scale": 0.120575,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -118.714,
+          "y": 139.127,
+          "scale": 0.131536,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -144.857,
+          "y": 97.3872,
+          "scale": 0.142498,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -171,
+          "y": 55.6478,
+          "scale": 0.153459,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        }
+      ],
+      "events": [
+        {
+          "type": "pointermove",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 2,
+          "x": 160,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 3,
+          "x": 230,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 235,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 155,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 240,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 150,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 245,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 145,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 250,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 140,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 255,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 135,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 260,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 130,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        }
+      ],
+      "error": null,
+      "status": "PASS",
+      "minimapStatus": "EXPECTED_CSS_HIDDEN"
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "scenario": "detail-radius",
+      "delay": 0,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 150,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 162.39999999996508,
+          "width": 344,
+          "rectWidth": 344.203125,
+          "scale": "1.72",
+          "radius": "68.8px",
+          "cached": "68.8px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        },
+        {
+          "t": 164.20000000001164,
+          "width": 344,
+          "rectWidth": 344.203125,
+          "scale": "1.72",
+          "radius": "68.8px",
+          "cached": "68.8px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 847.5999999999767,
+        "width": 344,
+        "rectWidth": 344.203125,
+        "scale": "1.72",
+        "radius": "68.8px",
+        "cached": "68.8px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "scenario": "detail-radius",
+      "delay": 400,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 147.40000000002328,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 553.5,
+          "width": 344,
+          "rectWidth": 344.203125,
+          "scale": "1.72",
+          "radius": "68.8px",
+          "cached": "68.8px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        },
+        {
+          "t": 554.5,
+          "width": 344,
+          "rectWidth": 344.203125,
+          "scale": "1.72",
+          "radius": "68.8px",
+          "cached": "68.8px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 1635.2999999999884,
+        "width": 344,
+        "rectWidth": 344.203125,
+        "scale": "1.72",
+        "radius": "68.8px",
+        "cached": "68.8px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "detail-radius",
+      "delay": 0,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 133.70000000001164,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 145.60000000003492,
+          "width": 318,
+          "rectWidth": 318.4375,
+          "scale": "1.59",
+          "radius": "63.6px",
+          "cached": "63.6px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        },
+        {
+          "t": 146.90000000002328,
+          "width": 318,
+          "rectWidth": 318.4375,
+          "scale": "1.59",
+          "radius": "63.6px",
+          "cached": "63.6px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 781,
+        "width": 318,
+        "rectWidth": 318.4375,
+        "scale": "1.59",
+        "radius": "63.6px",
+        "cached": "63.6px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "detail-radius",
+      "delay": 400,
+      "assignments": [],
+      "mutations": [
+        {
+          "t": 136.10000000003492,
+          "width": 2,
+          "rectWidth": 2,
+          "scale": "0.01",
+          "radius": "0.4px",
+          "cached": "0.4px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": false,
+          "naturalWidth": 0,
+          "open": true
+        },
+        {
+          "t": 543.6000000000349,
+          "width": 318,
+          "rectWidth": 318.4375,
+          "scale": "1.59",
+          "radius": "63.6px",
+          "cached": "63.6px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        },
+        {
+          "t": 544.4000000000233,
+          "width": 318,
+          "rectWidth": 318.4375,
+          "scale": "1.59",
+          "radius": "63.6px",
+          "cached": "63.6px",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "complete": true,
+          "naturalWidth": 804,
+          "open": true
+        }
+      ],
+      "final": {
+        "t": 1568.9000000000233,
+        "width": 318,
+        "rectWidth": 318.4375,
+        "scale": "1.59",
+        "radius": "63.6px",
+        "cached": "63.6px",
+        "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+        "complete": true,
+        "naturalWidth": 804,
+        "open": true
+      },
+      "hidden": "true",
+      "errors": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "pinch-empty-canvas",
+      "coords": {
+        "x": 195,
+        "y": 684,
+        "targets": [
+          "journey-viewport",
+          "journey-viewport"
+        ]
+      },
+      "initial": {
+        "x": 12,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "final": {
+        "x": -171,
+        "y": 56,
+        "scale": 0.153459,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "ratio": 1.9999973934439905,
+      "snapshots": [
+        {
+          "x": -14.1429,
+          "y": 306.084,
+          "scale": 0.0876909,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -40.2857,
+          "y": 264.345,
+          "scale": 0.0986523,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -66.4286,
+          "y": 222.606,
+          "scale": 0.109614,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -92.5714,
+          "y": 180.866,
+          "scale": 0.120575,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -118.714,
+          "y": 139.127,
+          "scale": 0.131536,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -144.857,
+          "y": 97.3872,
+          "scale": 0.142498,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -171,
+          "y": 55.6478,
+          "scale": 0.153459,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        }
+      ],
+      "events": [
+        {
+          "type": "pointermove",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 2,
+          "x": 160,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 3,
+          "x": 230,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 235,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 155,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 240,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 150,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 245,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 145,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 250,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 140,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 255,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 135,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 260,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 130,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        }
+      ],
+      "error": null,
+      "status": "PASS",
+      "minimapStatus": "EXPECTED_CSS_HIDDEN"
+    }
+  ]
+}
