@@ -1,0 +1,3986 @@
+{
+  "initial": [
+    {
+      "version": "original",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "wheel-pan",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -165,
+        "y": 178,
+        "scale": 0.371069,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "37%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -250,
+        "y": 141,
+        "scale": 0.371069,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "37%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 46,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000273,
+        "peakCameraVelocity": 5.558971620168763,
+        "lastObservedCameraChangeMs": 193.200000000003,
+        "animationCalls": 0,
+        "uniqueCameraStates": 3
+      },
+      "trace": "recovery/v5/captures/original-1440-wheel-pan.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "wheel-zoom-anchor",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -250,
+        "y": 141,
+        "scale": 0.371069,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "37%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -564,
+        "y": 24,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 64,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000273,
+        "peakCameraVelocity": 2.4798852522690678,
+        "lastObservedCameraChangeMs": 469.90000000001146,
+        "animationCalls": 0,
+        "uniqueCameraStates": 27
+      },
+      "trace": "recovery/v5/captures/original-1440-wheel-zoom-anchor.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "mouse-drag-inertia",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -564,
+        "y": 24,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -875,
+        "y": -53,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 8,
+        "pointerdown": 1,
+        "pointerup": 1
+      },
+      "metrics": {
+        "frames": 112,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.800000000000182,
+        "peakCameraVelocity": 0.7452958312029354,
+        "lastObservedCameraChangeMs": 1832.900000000006,
+        "animationCalls": 0,
+        "uniqueCameraStates": 108
+      },
+      "trace": "recovery/v5/captures/original-1440-mouse-drag-inertia.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "minimap",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -875,
+        "y": -53,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -1335,
+        "y": 89,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "pointerdown": 1,
+        "pointerup": 1
+      },
+      "metrics": {
+        "frames": 32,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.800000000000182,
+        "peakCameraVelocity": 28.827469260621946,
+        "lastObservedCameraChangeMs": 20.100000000000364,
+        "animationCalls": 0,
+        "uniqueCameraStates": 2
+      },
+      "trace": "recovery/v5/captures/original-1440-minimap.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "detail-wheel",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": 210,
+        "y": 64,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "100%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": "welcome",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          547.890625,
+          43,
+          344.203125,
+          746
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Welcome to Offloop",
+        "viewTransition": null
+      },
+      "final": {
+        "x": 210,
+        "y": 64,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1970
+        },
+        "zoom": "100%",
+        "nodes": 21,
+        "edges": 25,
+        "branches": 1,
+        "detail": "auth-error",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          547.890625,
+          43,
+          344.203125,
+          746
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Sign-in error",
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 52,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000273,
+        "peakCameraVelocity": 0,
+        "lastObservedCameraChangeMs": 0,
+        "animationCalls": 1,
+        "uniqueCameraStates": 1
+      },
+      "trace": "recovery/v5/captures/original-1440-detail-wheel.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "wheel-pan",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -165,
+        "y": 178,
+        "scale": 0.371069,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "37%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -250,
+        "y": 141,
+        "scale": 0.371069,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "37%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 46,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.800000000000182,
+        "peakCameraVelocity": 5.558971620168763,
+        "lastObservedCameraChangeMs": 196.4000000000001,
+        "animationCalls": 0,
+        "uniqueCameraStates": 3
+      },
+      "trace": "recovery/v5/captures/frozen-v3-1440-wheel-pan.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "wheel-zoom-anchor",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -250,
+        "y": 141,
+        "scale": 0.371069,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "37%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -564,
+        "y": 24,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 64,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.699999999999818,
+        "peakCameraVelocity": 2.4946509562654624,
+        "lastObservedCameraChangeMs": 471.30000000000564,
+        "animationCalls": 0,
+        "uniqueCameraStates": 27
+      },
+      "trace": "recovery/v5/captures/frozen-v3-1440-wheel-zoom-anchor.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "mouse-drag-inertia",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -564,
+        "y": 24,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -864,
+        "y": -51,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 8,
+        "pointerdown": 1,
+        "pointerup": 1
+      },
+      "metrics": {
+        "frames": 112,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 0.7497855651258201,
+        "lastObservedCameraChangeMs": 1802.0000000000055,
+        "animationCalls": 0,
+        "uniqueCameraStates": 107
+      },
+      "trace": "recovery/v5/captures/frozen-v3-1440-mouse-drag-inertia.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "minimap",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -864,
+        "y": -51,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -1335,
+        "y": 89,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "pointerdown": 1,
+        "pointerup": 1
+      },
+      "metrics": {
+        "frames": 31,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 38.99733825568641,
+        "lastObservedCameraChangeMs": 12.60000000000855,
+        "animationCalls": 0,
+        "uniqueCameraStates": 2
+      },
+      "trace": "recovery/v5/captures/frozen-v3-1440-minimap.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "detail-wheel",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": 210,
+        "y": 64,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "100%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": "welcome",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          547.890625,
+          43,
+          344.203125,
+          746
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Welcome to Offloop",
+        "viewTransition": null
+      },
+      "final": {
+        "x": 210,
+        "y": 64,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1970
+        },
+        "zoom": "100%",
+        "nodes": 21,
+        "edges": 25,
+        "branches": 1,
+        "detail": "auth-error",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          547.890625,
+          43,
+          344.203125,
+          746
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Sign-in error",
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 52,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.799999999999727,
+        "peakCameraVelocity": 0,
+        "lastObservedCameraChangeMs": 0,
+        "animationCalls": 1,
+        "uniqueCameraStates": 1
+      },
+      "trace": "recovery/v5/captures/frozen-v3-1440-detail-wheel.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "wheel-pan",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -165,
+        "y": 178,
+        "scale": 0.371069,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "37%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -250,
+        "y": 141,
+        "scale": 0.371069,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "37%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 46,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000273,
+        "peakCameraVelocity": 5.558971620168763,
+        "lastObservedCameraChangeMs": 196.80000000000018,
+        "animationCalls": 0,
+        "uniqueCameraStates": 3
+      },
+      "trace": "recovery/v5/captures/react-v5-1440-wheel-pan.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "wheel-zoom-anchor",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -250,
+        "y": 141,
+        "scale": 0.371069,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "37%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -564,
+        "y": 24,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 64,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 2.494085385525561,
+        "lastObservedCameraChangeMs": 471.10000000000036,
+        "animationCalls": 0,
+        "uniqueCameraStates": 27
+      },
+      "trace": "recovery/v5/captures/react-v5-1440-wheel-zoom-anchor.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "mouse-drag-inertia",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -564,
+        "y": 24,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -859,
+        "y": -49,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 8,
+        "pointerdown": 1,
+        "pointerup": 1
+      },
+      "metrics": {
+        "frames": 112,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 0.7497855651258201,
+        "lastObservedCameraChangeMs": 1801.700000000009,
+        "animationCalls": 0,
+        "uniqueCameraStates": 107
+      },
+      "trace": "recovery/v5/captures/react-v5-1440-mouse-drag-inertia.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "minimap",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -859,
+        "y": -49,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -1335,
+        "y": 89,
+        "scale": 0.500891,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "50%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "pointerdown": 1,
+        "pointerup": 1
+      },
+      "metrics": {
+        "frames": 31,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.699999999999818,
+        "peakCameraVelocity": 38.123126590864175,
+        "lastObservedCameraChangeMs": 13.000000000009095,
+        "animationCalls": 0,
+        "uniqueCameraStates": 2
+      },
+      "trace": "recovery/v5/captures/react-v5-1440-minimap.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "name": "detail-wheel",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": 210,
+        "y": 64,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "100%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": "welcome",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          547.890625,
+          43,
+          344.203125,
+          746
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Welcome to Offloop",
+        "viewTransition": null
+      },
+      "final": {
+        "x": 210,
+        "y": 64,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 40,
+          "width": 1440,
+          "height": 860
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1970
+        },
+        "zoom": "100%",
+        "nodes": 21,
+        "edges": 25,
+        "branches": 1,
+        "detail": "auth-error",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          547.890625,
+          43,
+          344.203125,
+          746
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Sign-in error",
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 51,
+        "intervalMedian": 16.700000000000045,
+        "intervalP95": 16.700000000000045,
+        "peakCameraVelocity": 0,
+        "lastObservedCameraChangeMs": 0,
+        "animationCalls": 1,
+        "uniqueCameraStates": 1
+      },
+      "trace": "recovery/v5/captures/react-v5-1440-detail-wheel.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "wheel-pan",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -34,
+        "y": 335,
+        "scale": 0.0959119,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "10%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -119,
+        "y": 298,
+        "scale": 0.0959119,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "10%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 47,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000273,
+        "peakCameraVelocity": 5.542688766236849,
+        "lastObservedCameraChangeMs": 199.7999999999911,
+        "animationCalls": 0,
+        "uniqueCameraStates": 3
+      },
+      "trace": "recovery/v5/captures/original-390-wheel-pan.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "wheel-zoom-anchor",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -119,
+        "y": 298,
+        "scale": 0.0959119,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "10%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -222,
+        "y": 248,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 64,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 0.8500715133903405,
+        "lastObservedCameraChangeMs": 470.6999999999971,
+        "animationCalls": 0,
+        "uniqueCameraStates": 27
+      },
+      "trace": "recovery/v5/captures/original-390-wheel-zoom-anchor.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "mouse-drag-inertia",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -222,
+        "y": 248,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -520,
+        "y": 172,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 8,
+        "pointerdown": 1,
+        "pointerup": 1
+      },
+      "metrics": {
+        "frames": 111,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 0.7451395708947823,
+        "lastObservedCameraChangeMs": 1667.999999999991,
+        "animationCalls": 0,
+        "uniqueCameraStates": 99
+      },
+      "trace": "recovery/v5/captures/original-390-mouse-drag-inertia.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "minimap",
+      "status": "HOLD",
+      "initial": {
+        "t": 0,
+        "x": -520,
+        "y": 172,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -520,
+        "y": 172,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {},
+      "metrics": {
+        "frames": 2,
+        "intervalMedian": null,
+        "intervalP95": null,
+        "peakCameraVelocity": 0,
+        "lastObservedCameraChangeMs": 0,
+        "animationCalls": 0,
+        "uniqueCameraStates": 1
+      },
+      "trace": "recovery/v5/captures/original-390-minimap.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "touch-pinch-cdp",
+      "status": "HOLD",
+      "initial": {
+        "t": 0,
+        "x": 12,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "8%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": false,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": 22,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "8%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": false,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointerdown": 2,
+        "pointermove": 14,
+        "pointerup": 2
+      },
+      "metrics": {
+        "frames": 76,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.799999999999272,
+        "peakCameraVelocity": 0.6025029325348964,
+        "lastObservedCameraChangeMs": 161.30000000000018,
+        "animationCalls": 0,
+        "uniqueCameraStates": 3
+      },
+      "trace": "recovery/v5/captures/original-390-touch-pinch-cdp.json"
+    },
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "detail-wheel",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -315,
+        "y": 32,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "100%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": "welcome",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          35.78125,
+          43,
+          318.4375,
+          690
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Welcome to Offloop",
+        "viewTransition": null
+      },
+      "final": {
+        "x": -315,
+        "y": 32,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1970
+        },
+        "zoom": "100%",
+        "nodes": 21,
+        "edges": 25,
+        "branches": 1,
+        "detail": "google-inflight",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          35.78125,
+          43,
+          318.4375,
+          690
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Google in flight",
+        "viewTransition": null
+      },
+      "eventCounts": {},
+      "metrics": {
+        "frames": 48,
+        "intervalMedian": 16.700000000000045,
+        "intervalP95": 16.799999999999955,
+        "peakCameraVelocity": 0,
+        "lastObservedCameraChangeMs": 0,
+        "animationCalls": 1,
+        "uniqueCameraStates": 1
+      },
+      "trace": "recovery/v5/captures/original-390-detail-wheel.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "wheel-pan",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -34,
+        "y": 335,
+        "scale": 0.0959119,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "10%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -119,
+        "y": 298,
+        "scale": 0.0959119,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "10%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 46,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000273,
+        "peakCameraVelocity": 5.542688766236849,
+        "lastObservedCameraChangeMs": 197.29999999998245,
+        "animationCalls": 0,
+        "uniqueCameraStates": 3
+      },
+      "trace": "recovery/v5/captures/frozen-v3-390-wheel-pan.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "wheel-zoom-anchor",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -119,
+        "y": 298,
+        "scale": 0.0959119,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "10%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -222,
+        "y": 248,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 64,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 0.8502844942608156,
+        "lastObservedCameraChangeMs": 470.9000000000001,
+        "animationCalls": 0,
+        "uniqueCameraStates": 27
+      },
+      "trace": "recovery/v5/captures/frozen-v3-390-wheel-zoom-anchor.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "mouse-drag-inertia",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -222,
+        "y": 248,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -520,
+        "y": 172,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 8,
+        "pointerdown": 1,
+        "pointerup": 1
+      },
+      "metrics": {
+        "frames": 112,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 0.7451395708947431,
+        "lastObservedCameraChangeMs": 1585.699999999988,
+        "animationCalls": 0,
+        "uniqueCameraStates": 94
+      },
+      "trace": "recovery/v5/captures/frozen-v3-390-mouse-drag-inertia.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "minimap",
+      "status": "HOLD",
+      "initial": {
+        "t": 0,
+        "x": -520,
+        "y": 172,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -520,
+        "y": 172,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {},
+      "metrics": {
+        "frames": 2,
+        "intervalMedian": null,
+        "intervalP95": null,
+        "peakCameraVelocity": 0,
+        "lastObservedCameraChangeMs": 0,
+        "animationCalls": 0,
+        "uniqueCameraStates": 1
+      },
+      "trace": "recovery/v5/captures/frozen-v3-390-minimap.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "touch-pinch-cdp",
+      "status": "HOLD",
+      "initial": {
+        "t": 0,
+        "x": 12,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "8%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": false,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": 22,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "8%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": false,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointerdown": 2,
+        "pointermove": 14,
+        "pointerup": 2
+      },
+      "metrics": {
+        "frames": 76,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 0.5988951305436891,
+        "lastObservedCameraChangeMs": 160.79999999999382,
+        "animationCalls": 0,
+        "uniqueCameraStates": 3
+      },
+      "trace": "recovery/v5/captures/frozen-v3-390-touch-pinch-cdp.json"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "detail-wheel",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -315,
+        "y": 32,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "100%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": "welcome",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          35.78125,
+          43,
+          318.4375,
+          690
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Welcome to Offloop",
+        "viewTransition": null
+      },
+      "final": {
+        "x": -315,
+        "y": 32,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1970
+        },
+        "zoom": "100%",
+        "nodes": 21,
+        "edges": 25,
+        "branches": 1,
+        "detail": "google-inflight",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          35.78125,
+          43,
+          318.4375,
+          690
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Google in flight",
+        "viewTransition": null
+      },
+      "eventCounts": {},
+      "metrics": {
+        "frames": 48,
+        "intervalMedian": 16.700000000000045,
+        "intervalP95": 16.799999999999727,
+        "peakCameraVelocity": 0,
+        "lastObservedCameraChangeMs": 0,
+        "animationCalls": 1,
+        "uniqueCameraStates": 1
+      },
+      "trace": "recovery/v5/captures/frozen-v3-390-detail-wheel.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "wheel-pan",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -34,
+        "y": 335,
+        "scale": 0.0959119,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "10%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -119,
+        "y": 298,
+        "scale": 0.0959119,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "10%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 46,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.799999999999727,
+        "peakCameraVelocity": 5.509696571199754,
+        "lastObservedCameraChangeMs": 197.79999999998836,
+        "animationCalls": 0,
+        "uniqueCameraStates": 3
+      },
+      "trace": "recovery/v5/captures/react-v5-390-wheel-pan.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "wheel-zoom-anchor",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -119,
+        "y": 298,
+        "scale": 0.0959119,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "10%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -222,
+        "y": 248,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 1,
+        "wheel": 1
+      },
+      "metrics": {
+        "frames": 64,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.799999999999272,
+        "peakCameraVelocity": 0.8552177764771179,
+        "lastObservedCameraChangeMs": 470.69999999999436,
+        "animationCalls": 0,
+        "uniqueCameraStates": 27
+      },
+      "trace": "recovery/v5/captures/react-v5-390-wheel-zoom-anchor.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "mouse-drag-inertia",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -222,
+        "y": 248,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -515,
+        "y": 175,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointermove": 8,
+        "pointerdown": 1,
+        "pointerup": 1
+      },
+      "metrics": {
+        "frames": 112,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 0.7451395708947823,
+        "lastObservedCameraChangeMs": 1818.1999999999998,
+        "animationCalls": 0,
+        "uniqueCameraStates": 107
+      },
+      "trace": "recovery/v5/captures/react-v5-390-mouse-drag-inertia.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "minimap",
+      "status": "HOLD",
+      "initial": {
+        "t": 0,
+        "x": -515,
+        "y": 175,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": -515,
+        "y": 175,
+        "scale": 0.129468,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "13%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {},
+      "metrics": {
+        "frames": 2,
+        "intervalMedian": null,
+        "intervalP95": null,
+        "peakCameraVelocity": 0,
+        "lastObservedCameraChangeMs": 0,
+        "animationCalls": 0,
+        "uniqueCameraStates": 1
+      },
+      "trace": "recovery/v5/captures/react-v5-390-minimap.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "touch-pinch-cdp",
+      "status": "HOLD",
+      "initial": {
+        "t": 0,
+        "x": 12,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "8%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": false,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "final": {
+        "x": 22,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "8%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": null,
+        "dialog": false,
+        "theme": "light",
+        "minimap": false,
+        "ghosts": 0,
+        "detailRect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "detailTransform": "none",
+        "activeOutline": null,
+        "viewTransition": null
+      },
+      "eventCounts": {
+        "pointerdown": 2,
+        "pointermove": 14,
+        "pointerup": 2
+      },
+      "metrics": {
+        "frames": 77,
+        "intervalMedian": 16.699999999999818,
+        "intervalP95": 16.700000000000728,
+        "peakCameraVelocity": 0.6025029325348964,
+        "lastObservedCameraChangeMs": 161.3999999999769,
+        "animationCalls": 0,
+        "uniqueCameraStates": 3
+      },
+      "trace": "recovery/v5/captures/react-v5-390-touch-pinch-cdp.json"
+    },
+    {
+      "version": "react-v5",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "detail-wheel",
+      "status": "PASS",
+      "initial": {
+        "t": 0,
+        "x": -315,
+        "y": 32,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1360
+        },
+        "zoom": "100%",
+        "nodes": 17,
+        "edges": 21,
+        "branches": 0,
+        "detail": "welcome",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          35.78125,
+          43,
+          318.4375,
+          690
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Welcome to Offloop",
+        "viewTransition": null
+      },
+      "final": {
+        "x": -315,
+        "y": 32,
+        "scale": 1,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 800
+        },
+        "canvas": {
+          "width": 4770,
+          "height": 1970
+        },
+        "zoom": "100%",
+        "nodes": 21,
+        "edges": 25,
+        "branches": 1,
+        "detail": "google-inflight",
+        "dialog": true,
+        "theme": "light",
+        "minimap": true,
+        "ghosts": 0,
+        "detailRect": [
+          35.78125,
+          43,
+          318.4375,
+          690
+        ],
+        "detailTransform": "none",
+        "activeOutline": "Google in flight",
+        "viewTransition": null
+      },
+      "eventCounts": {},
+      "metrics": {
+        "frames": 48,
+        "intervalMedian": 16.700000000000045,
+        "intervalP95": 16.700000000000045,
+        "peakCameraVelocity": 0,
+        "lastObservedCameraChangeMs": 0,
+        "animationCalls": 1,
+        "uniqueCameraStates": 1
+      },
+      "trace": "recovery/v5/captures/react-v5-390-detail-wheel.json"
+    }
+  ],
+  "focused": [
+    {
+      "version": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "pinch-empty-canvas",
+      "coords": {
+        "x": 195,
+        "y": 684,
+        "targets": [
+          "journey-viewport",
+          "journey-viewport"
+        ]
+      },
+      "initial": {
+        "x": 12,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "final": {
+        "x": -171,
+        "y": 56,
+        "scale": 0.153459,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "ratio": 1.9999973934439905,
+      "snapshots": [
+        {
+          "x": -14.1429,
+          "y": 306.084,
+          "scale": 0.0876909,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -40.2857,
+          "y": 264.345,
+          "scale": 0.0986523,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -66.4286,
+          "y": 222.606,
+          "scale": 0.109614,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -92.5714,
+          "y": 180.866,
+          "scale": 0.120575,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -118.714,
+          "y": 139.127,
+          "scale": 0.131536,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -144.857,
+          "y": 97.3872,
+          "scale": 0.142498,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -171,
+          "y": 55.6478,
+          "scale": 0.153459,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        }
+      ],
+      "events": [
+        {
+          "type": "pointermove",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 2,
+          "x": 160,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 3,
+          "x": 230,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 235,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 155,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 240,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 150,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 245,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 145,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 250,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 140,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 255,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 135,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 260,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 130,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        }
+      ],
+      "error": null,
+      "status": "PASS",
+      "minimapStatus": "EXPECTED_CSS_HIDDEN"
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "pinch-empty-canvas",
+      "coords": {
+        "x": 195,
+        "y": 684,
+        "targets": [
+          "journey-viewport",
+          "journey-viewport"
+        ]
+      },
+      "initial": {
+        "x": 12,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "final": {
+        "x": -171,
+        "y": 56,
+        "scale": 0.153459,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "ratio": 1.9999973934439905,
+      "snapshots": [
+        {
+          "x": -14.1429,
+          "y": 306.084,
+          "scale": 0.0876909,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -40.2857,
+          "y": 264.345,
+          "scale": 0.0986523,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -66.4286,
+          "y": 222.606,
+          "scale": 0.109614,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -92.5714,
+          "y": 180.866,
+          "scale": 0.120575,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -118.714,
+          "y": 139.127,
+          "scale": 0.131536,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -144.857,
+          "y": 97.3872,
+          "scale": 0.142498,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -171,
+          "y": 55.6478,
+          "scale": 0.153459,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        }
+      ],
+      "events": [
+        {
+          "type": "pointermove",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 2,
+          "x": 160,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 3,
+          "x": 230,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 235,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 155,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 240,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 150,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 245,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 145,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 250,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 140,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 255,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 135,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 260,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 130,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        }
+      ],
+      "error": null,
+      "status": "PASS",
+      "minimapStatus": "EXPECTED_CSS_HIDDEN"
+    },
+    {
+      "version": "react-v5-fixed",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scenario": "pinch-empty-canvas",
+      "coords": {
+        "x": 195,
+        "y": 684,
+        "targets": [
+          "journey-viewport",
+          "journey-viewport"
+        ]
+      },
+      "initial": {
+        "x": 12,
+        "y": 348,
+        "scale": 0.0767296,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "final": {
+        "x": -171,
+        "y": 56,
+        "scale": 0.153459,
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "w": 390,
+          "h": 800
+        },
+        "minimapDisplay": "none",
+        "hidden": "true"
+      },
+      "ratio": 1.9999973934439905,
+      "snapshots": [
+        {
+          "x": -14.1429,
+          "y": 306.084,
+          "scale": 0.0876909,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -40.2857,
+          "y": 264.345,
+          "scale": 0.0986523,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -66.4286,
+          "y": 222.606,
+          "scale": 0.109614,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -92.5714,
+          "y": 180.866,
+          "scale": 0.120575,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -118.714,
+          "y": 139.127,
+          "scale": 0.131536,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -144.857,
+          "y": 97.3872,
+          "scale": 0.142498,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        },
+        {
+          "x": -171,
+          "y": 55.6478,
+          "scale": 0.153459,
+          "viewport": {
+            "x": 0,
+            "y": 44,
+            "w": 390,
+            "h": 800
+          },
+          "minimapDisplay": "none",
+          "hidden": "true"
+        }
+      ],
+      "events": [
+        {
+          "type": "pointermove",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 1,
+          "x": 360,
+          "y": 814,
+          "target": "svg",
+          "className": "[object SVGAnimatedString]",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 2,
+          "x": 160,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "id": 3,
+          "x": 230,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 235,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 155,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 240,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 150,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 245,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 145,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 250,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 140,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 255,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 135,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 260,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 130,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 2,
+          "x": 125,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport is-panning",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "id": 3,
+          "x": 265,
+          "y": 684,
+          "target": "section",
+          "className": "journey-viewport",
+          "trusted": true
+        }
+      ],
+      "error": null,
+      "status": "PASS",
+      "minimapStatus": "EXPECTED_CSS_HIDDEN"
+    }
+  ],
+  "acceptance": [
+    {
+      "scenario": "mobile minimap",
+      "status": "EXPECTED_CSS_HIDDEN",
+      "evidence": "original CSS @media(max-width:768px) .canvas-minimap display:none; all 3 computed styles none"
+    },
+    {
+      "scenario": "pinch-empty-canvas",
+      "status": "PASS_CDP",
+      "evidence": "two sequential trusted touch contacts on verified empty viewport; ratio 1.9999973934439905 and identical final camera all 3"
+    },
+    {
+      "scenario": "initial center pinch",
+      "status": "HOLD_TEST_CONDITION",
+      "evidence": "initial trusted events but no scale change; exact target/capture mechanism not isolated; retain historical result"
+    },
+    {
+      "scenario": "real device and Safari pinch",
+      "status": "HOLD"
+    },
+    {
+      "scenario": "mobile detail wheel",
+      "status": "HOLD",
+      "evidence": "keyboard fallback only, desktop actual wheel PASS"
+    }
+  ]
+}

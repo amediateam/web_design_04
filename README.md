@@ -22,3 +22,6 @@ Evidence: RECOVERY_V1.md, RECOVERY_V2.md, recovery/v2/*.json, recovery/upstream/
 
 ## V4 React UI
 Native React structural shell, graph and portal overlays with typed runtime ownership contracts. Default full mode; NEXT_PUBLIC_RECOVERY_STAGE=shell or baseline selects comparison controls at build time. V4 CI 49476775392 passed; see RECOVERY_V4.md and recovery/v4/visual-parity-matrix.json. Full DOM equality and complete lifecycle/typed-state acceptance remain HOLD. The V3 generator is historical and must not overwrite V4 runtime.
+
+## V5 runtime diagnostics
+Independent frozen V3 checkout, normal-motion trace comparison, deterministic physics tests, DOM/pixel diagnosis and focused CDP touch/radius probe. CI runs 49478451695 and 49479156982 passed. Initial palette hidden literal fixed; physics and CSS unchanged. See RECOVERY_V5.md and recovery/v5/acceptance-gates.json for scoped PASS and remaining HOLD.

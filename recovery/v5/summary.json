@@ -1,0 +1,23 @@
+{
+  "motionRows": 87,
+  "motionPass": 81,
+  "motionHold": 6,
+  "traces": 81,
+  "frameSamples": 4451,
+  "inputEvents": 273,
+  "animationCalls": 120,
+  "domPairs": 24,
+  "domExact": 12,
+  "pixelPairs": 24,
+  "pixelExact": 20,
+  "focusedRecords": 15,
+  "focusedPinchPass": 3,
+  "focusedRadiusProfiles": 12,
+  "unitTestExecutions": 52,
+  "productionBuilds": 4,
+  "typechecks": 3,
+  "mainRun": 49478451695,
+  "focusedRun": 49479156982,
+  "publicDeployment": "NOT_RUN",
+  "productionChange": "initial palette hidden literal only"
+}

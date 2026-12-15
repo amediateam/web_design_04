@@ -4,5 +4,9 @@
   "upstream": "522a5a8006d6dcfe9707a9bf5523d845c16cbc79",
   "v4Run": 49476775392,
   "method": "separate actions/checkout exact commit, separate npm ci/build/typecheck, distinct local ports",
-  "status": "PENDING_CI"
+  "status": "PASS",
+  "runs": [
+    49478451695,
+    49479156982
+  ]
 }

@@ -1,0 +1,72 @@
+{
+  "runs": [
+    49478451695,
+    49479156982
+  ],
+  "gates": [
+    {
+      "name": "Independent frozen V3",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic physics tests",
+      "status": "PASS"
+    },
+    {
+      "name": "Normal-motion functional matrix",
+      "status": "PASS_SCOPED"
+    },
+    {
+      "name": "Animation descriptor equality",
+      "status": "PASS_SCOPED"
+    },
+    {
+      "name": "Inertia exact trajectory",
+      "status": "HOLD"
+    },
+    {
+      "name": "Desktop minimap",
+      "status": "PASS"
+    },
+    {
+      "name": "Mobile minimap hidden",
+      "status": "EXPECTED_CSS_HIDDEN"
+    },
+    {
+      "name": "CDP pinch empty canvas",
+      "status": "PASS_SCOPED"
+    },
+    {
+      "name": "Original center pinch failure cause",
+      "status": "HOLD"
+    },
+    {
+      "name": "Real device Safari multi-touch",
+      "status": "HOLD"
+    },
+    {
+      "name": "Hidden literal mismatch",
+      "status": "FIXED_FOCUSED_PASS"
+    },
+    {
+      "name": "Radius root cause",
+      "status": "REPRODUCED"
+    },
+    {
+      "name": "Cached radius remedy / exact cold DOM",
+      "status": "HOLD"
+    },
+    {
+      "name": "Pixel exact all repetitions",
+      "status": "HOLD"
+    },
+    {
+      "name": "Full post-fix static DOM and normal motion rerun",
+      "status": "HOLD"
+    },
+    {
+      "name": "Lifecycle/memory stress",
+      "status": "HOLD"
+    }
+  ]
+}

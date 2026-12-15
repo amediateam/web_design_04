@@ -1,0 +1,569 @@
+{
+  "artifactId": 16848783349,
+  "artifactSHA256": "0baeaa7585c1b4130c9b76680233e60035f40484b9f342d6cbaa986712b3e497",
+  "method": "Actual archived V4 JSON and PNG extracted and compared; V5 live comparison and controlled delay independently verify mechanisms",
+  "historicalProfiles": [
+    {
+      "width": 1440,
+      "kind": "home",
+      "differences": [
+        {
+          "attribute": "hidden",
+          "path": "root[2]/div",
+          "original": "true",
+          "react": ""
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "kind": "detail",
+      "differences": [
+        {
+          "attribute": "hidden",
+          "path": "root[2]/div",
+          "original": "true",
+          "react": ""
+        },
+        {
+          "attribute": "data-last-radius",
+          "path": "root[1]/dialog[4]/div[0]/div",
+          "original": "68.8px",
+          "react": "0.4px"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "kind": "branch",
+      "differences": [
+        {
+          "attribute": "hidden",
+          "path": "root[2]/div",
+          "original": "true",
+          "react": ""
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "kind": "dark",
+      "differences": [
+        {
+          "attribute": "hidden",
+          "path": "root[2]/div",
+          "original": "true",
+          "react": ""
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "kind": "home",
+      "differences": [
+        {
+          "attribute": "hidden",
+          "path": "root[2]/div",
+          "original": "true",
+          "react": ""
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "kind": "detail",
+      "differences": [
+        {
+          "attribute": "hidden",
+          "path": "root[2]/div",
+          "original": "true",
+          "react": ""
+        },
+        {
+          "attribute": "data-last-radius",
+          "path": "root[1]/dialog[4]/div[0]/div",
+          "original": "63.6px",
+          "react": "0.4px"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "kind": "branch",
+      "differences": [
+        {
+          "attribute": "hidden",
+          "path": "root[2]/div",
+          "original": "true",
+          "react": ""
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "kind": "dark",
+      "differences": [
+        {
+          "attribute": "hidden",
+          "path": "root[2]/div",
+          "original": "true",
+          "react": ""
+        }
+      ]
+    }
+  ],
+  "rootCauses": [
+    {
+      "id": "DOM-01",
+      "status": "FIXED_FOCUSED_PASS",
+      "cause": "React boolean hidden serialization; runtime owns visibility",
+      "fix": "Set original literal before runtime binding in react-surface.tsx",
+      "validation": "Four post-fix focused detail profiles assert hidden=true; functional smoke passed. Full normalized DOM matrix post-fix not rerun."
+    },
+    {
+      "id": "DOM-02",
+      "status": "CAUSE_REPRODUCED_REMEDIATION_HOLD",
+      "cause": "showDetail stores border radius before image intrinsic size is available; ResizeObserver later updates detail-scale without updating cached radius. 400ms response delay reproduces 2px width and 0.4px radius on original. Undelayed local versions also reproduce. Exact scheduling/preload contributor not isolated.",
+      "profiles": [
+        {
+          "version": "original",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "delayMs": 0,
+          "first": {
+            "t": 128.29999999998836,
+            "width": 344,
+            "rectWidth": 344.203125,
+            "scale": "1.72",
+            "radius": "68.8px",
+            "cached": "68.8px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "final": {
+            "t": 870.7999999999884,
+            "width": 344,
+            "rectWidth": 344.203125,
+            "scale": "1.72",
+            "radius": "68.8px",
+            "cached": "68.8px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "original",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "delayMs": 400,
+          "first": {
+            "t": 111.09999999997672,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 1101.2999999999884,
+            "width": 344,
+            "rectWidth": 344.203125,
+            "scale": "1.72",
+            "radius": "68.8px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "original",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "delayMs": 0,
+          "first": {
+            "t": 124.60000000003492,
+            "width": 318,
+            "rectWidth": 318.4375,
+            "scale": "1.59",
+            "radius": "63.6px",
+            "cached": "63.6px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "final": {
+            "t": 850.3000000000466,
+            "width": 318,
+            "rectWidth": 318.4375,
+            "scale": "1.59",
+            "radius": "63.6px",
+            "cached": "63.6px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "original",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "delayMs": 400,
+          "first": {
+            "t": 131.90000000002328,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 1110.600000000035,
+            "width": 318,
+            "rectWidth": 318.4375,
+            "scale": "1.59",
+            "radius": "63.6px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "frozen-v3",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "delayMs": 0,
+          "first": {
+            "t": 165.5,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 870.7000000000116,
+            "width": 344,
+            "rectWidth": 344.203125,
+            "scale": "1.72",
+            "radius": "68.8px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "frozen-v3",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "delayMs": 400,
+          "first": {
+            "t": 196.09999999997672,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 1637.399999999965,
+            "width": 344,
+            "rectWidth": 344.203125,
+            "scale": "1.72",
+            "radius": "68.8px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "frozen-v3",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "delayMs": 0,
+          "first": {
+            "t": 136.29999999998836,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 827.1999999999534,
+            "width": 318,
+            "rectWidth": 318.4375,
+            "scale": "1.59",
+            "radius": "63.6px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "frozen-v3",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "delayMs": 400,
+          "first": {
+            "t": 140.69999999995343,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 1596.399999999965,
+            "width": 318,
+            "rectWidth": 318.4375,
+            "scale": "1.59",
+            "radius": "63.6px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "react-v5-fixed",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "delayMs": 0,
+          "first": {
+            "t": 171.19999999995343,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 871.3999999999651,
+            "width": 344,
+            "rectWidth": 344.203125,
+            "scale": "1.72",
+            "radius": "68.8px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "react-v5-fixed",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "delayMs": 400,
+          "first": {
+            "t": 156.89999999996508,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 1604.0999999999767,
+            "width": 344,
+            "rectWidth": 344.203125,
+            "scale": "1.72",
+            "radius": "68.8px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "react-v5-fixed",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "delayMs": 0,
+          "first": {
+            "t": 154,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 807.5,
+            "width": 318,
+            "rectWidth": 318.4375,
+            "scale": "1.59",
+            "radius": "63.6px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        },
+        {
+          "version": "react-v5-fixed",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "delayMs": 400,
+          "first": {
+            "t": 154.5,
+            "width": 2,
+            "rectWidth": 2,
+            "scale": "0.01",
+            "radius": "0.4px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": false,
+            "naturalWidth": 0,
+            "open": true
+          },
+          "final": {
+            "t": 1621.0999999999767,
+            "width": 318,
+            "rectWidth": 318.4375,
+            "scale": "1.59",
+            "radius": "63.6px",
+            "cached": "0.4px",
+            "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+            "complete": true,
+            "naturalWidth": 804,
+            "open": true
+          },
+          "initialHidden": "true"
+        }
+      ]
+    }
+  ],
+  "historicalPixel": {
+    "width": 390,
+    "height": 844,
+    "points": [
+      {
+        "x": 76,
+        "y": 726,
+        "original": [
+          244,
+          244,
+          244
+        ],
+        "react": [
+          245,
+          245,
+          245
+        ]
+      },
+      {
+        "x": 77,
+        "y": 727,
+        "original": [
+          248,
+          248,
+          248
+        ],
+        "react": [
+          249,
+          249,
+          249
+        ]
+      }
+    ],
+    "branchBounds": [
+      67,
+      122,
+      1006,
+      609
+    ],
+    "status": "VARIABILITY_REPRODUCED_BOTH_ENGINES_EXACT_HOLD",
+    "note": "Repeated captures flip original and local RGB values, including frozen V3. Rasterization mechanism not isolated."
+  }
+}
