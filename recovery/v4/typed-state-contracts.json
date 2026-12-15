@@ -12,5 +12,11 @@
     "DetailSequenceEntry"
   ],
   "snapshot": "on demand, read-only view of original lexical state, not a new store",
-  "dynamicState": "HOLD full typing of internal gestures, cache, physics and timers"
+  "dynamicState": "HOLD full typing of internal gestures, cache, physics and timers",
+  "acceptance": {
+    "typecheck": "PASS",
+    "sequenceUnitTest": "PASS",
+    "snapshotRuntimeContract": "IMPLEMENTED_NOT_INDEPENDENTLY_EXERCISED",
+    "internalTypedState": "PARTIAL"
+  }
 }

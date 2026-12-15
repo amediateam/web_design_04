@@ -19,3 +19,6 @@ Evidence: RECOVERY_V1.md, RECOVERY_V2.md, recovery/v2/*.json, recovery/upstream/
 
 ## V3 modular runtime
 15 subsystem factories extracted with scope-aware AST transformation; typed React lifecycle hook. Run `node scripts/modularize-runtime.mjs full` to regenerate from frozen V2 coordinator. V3 staged CI 49475460008 passed. See RECOVERY_V3.md and recovery/v3/functional-parity-matrix.json. Full JSX conversion and pixel parity remain HOLD.
+
+## V4 React UI
+Native React structural shell, graph and portal overlays with typed runtime ownership contracts. Default full mode; NEXT_PUBLIC_RECOVERY_STAGE=shell or baseline selects comparison controls at build time. V4 CI 49476775392 passed; see RECOVERY_V4.md and recovery/v4/visual-parity-matrix.json. Full DOM equality and complete lifecycle/typed-state acceptance remain HOLD. The V3 generator is historical and must not overwrite V4 runtime.

@@ -1,0 +1,21 @@
+{
+  "from": "910fc0518d293c3e10ab393aafd3ca9fe90b03bc",
+  "to": "d8cd12f448239f98387c6792f088cf2aee1c5e3b",
+  "method": "Git blob SHA comparison",
+  "media": {
+    "total": 47,
+    "unchanged": 47
+  },
+  "css": {
+    "total": 1,
+    "unchanged": 1
+  },
+  "data": {
+    "total": 1,
+    "unchanged": 1
+  },
+  "historical": {
+    "total": 27,
+    "unchanged": 27
+  }
+}
