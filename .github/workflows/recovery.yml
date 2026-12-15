@@ -17,6 +17,7 @@ jobs:
       - run: node scripts/audit-production.mjs
       - run: npm install --no-audit --no-fund
       - run: node scripts/inspect-structure.mjs
+      - run: node scripts/deep-audit.mjs
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
