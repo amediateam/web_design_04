@@ -10,6 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
+    if: "!contains(github.event.head_commit.message, '[v6-strict]')"
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
@@ -114,4 +115,63 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "recovery(v6): persist lifecycle heap and post-fix evidence"
+          git push origin HEAD:refs/heads/recovery/production-audit
+
+  strict-focused:
+    if: "contains(github.event.head_commit.message, '[v6-strict]')"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      RECOVERY_V6_HARNESS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: |
+          node_modules/.bin/next dev --hostname 127.0.0.1 --port 3003 >/tmp/v6-dev.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 40); do if curl -fsS "http://127.0.0.1:3003/recovery-v6-probe" >/dev/null; then break; fi; sleep 1; done
+          curl -fsS "http://127.0.0.1:3003/recovery-v6-probe" >/dev/null
+          node tests/browser-strict-v6.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-v6-strict
+          path: recovery/v6/strict-mode-evidence.json
+  persist-measured:
+    needs: strict-focused
+    if: "always() && contains(github.event.head_commit.message, '[v6-strict]') && github.ref == 'refs/heads/recovery/production-audit'"
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: recovery-v6-evidence
+          run-id: 49481194920
+          github-token: ${{ github.token }}
+          path: recovery/v6/ci-artifact
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: recovery-v6-strict
+          path: recovery/v6/strict-artifact
+      - run: |
+          for f in memory-retention-matrix.json runtime-parity-evidence.json dom-difference-registry.json mobile-pixel-investigation.json focused-diagnostics.json functional-parity-v6.json; do
+            find recovery/v6/ci-artifact -name "$f" -exec cp '{}' recovery/v6/ ';'
+            test -f "recovery/v6/$f"
+          done
+          find recovery/v6/ci-artifact -name strict-mode-evidence.json -exec cp '{}' recovery/v6/strict-mode-initial-failure.json ';'
+          find recovery/v6/strict-artifact -name strict-mode-evidence.json -exec cp '{}' recovery/v6/ ';' || true
+          git add recovery/v6/*.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet || git commit -m "recovery(v6): preserve completed measured evidence and strict diagnostics"
           git push origin HEAD:refs/heads/recovery/production-audit
