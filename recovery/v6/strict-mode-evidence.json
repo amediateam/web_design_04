@@ -1,0 +1,20 @@
+{
+  "rows": [
+    {
+      "setups": 2,
+      "cleanups": 2,
+      "overlays": 0
+    },
+    {
+      "setups": 4,
+      "cleanups": 4,
+      "overlays": 0
+    },
+    {
+      "setups": 6,
+      "cleanups": 6,
+      "overlays": 0
+    }
+  ],
+  "errors": []
+}

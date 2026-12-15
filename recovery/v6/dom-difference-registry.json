@@ -1,0 +1,333 @@
+{
+  "method": "V4 canonical tree with recursive attribute and text/child comparison; adjacent text partition recorded; no hidden normalization of mismatch",
+  "rows": [
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "home",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "comparedSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "home",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "comparedSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "detail",
+      "repeat": 0,
+      "equal": false,
+      "originalSHA": "afa77b0073c40fb350610107b77bb7101a61686139515cbb6a584338d0a6d60b",
+      "comparedSHA": "71ee6effc57274f7bb0bf3c3d6ab751b55bfad39de413b955c0688135055e054",
+      "differences": [
+        {
+          "path": "root[1]/dialog[4]/div[0]/div",
+          "kind": "attribute",
+          "attribute": "data-last-radius",
+          "original": "68.8px",
+          "compared": "0.4px"
+        }
+      ]
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "detail",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "afa77b0073c40fb350610107b77bb7101a61686139515cbb6a584338d0a6d60b",
+      "comparedSHA": "afa77b0073c40fb350610107b77bb7101a61686139515cbb6a584338d0a6d60b",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "branch",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "comparedSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "branch",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "comparedSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "palette",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "comparedSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "palette",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "comparedSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "dark",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "comparedSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "dark",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "comparedSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "home",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "comparedSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "home",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "comparedSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "detail",
+      "repeat": 0,
+      "equal": false,
+      "originalSHA": "9ddd3c88efd7af84d67179f0f7079791bdf66d0ad1503061c905f3cfb6dc3e16",
+      "comparedSHA": "71ee6effc57274f7bb0bf3c3d6ab751b55bfad39de413b955c0688135055e054",
+      "differences": [
+        {
+          "path": "root[1]/dialog[4]/div[0]/div",
+          "kind": "attribute",
+          "attribute": "data-last-radius",
+          "original": "63.6px",
+          "compared": "0.4px"
+        }
+      ]
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "detail",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "9ddd3c88efd7af84d67179f0f7079791bdf66d0ad1503061c905f3cfb6dc3e16",
+      "comparedSHA": "9ddd3c88efd7af84d67179f0f7079791bdf66d0ad1503061c905f3cfb6dc3e16",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "comparedSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "comparedSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "palette",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "comparedSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "palette",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "comparedSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "dark",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "comparedSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "dark",
+      "repeat": 0,
+      "equal": true,
+      "originalSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "comparedSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 1,
+      "equal": true,
+      "originalSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "comparedSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 1,
+      "equal": true,
+      "originalSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "comparedSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "differences": []
+    },
+    {
+      "version": "frozen-v3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 2,
+      "equal": true,
+      "originalSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "comparedSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "differences": []
+    },
+    {
+      "version": "react-v6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "repeat": 2,
+      "equal": true,
+      "originalSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "comparedSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "differences": []
+    }
+  ]
+}
