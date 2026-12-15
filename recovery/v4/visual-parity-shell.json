@@ -1,0 +1,356 @@
+{
+  "stage": "shell",
+  "threshold": "RGB max channel difference > 8, baseline non-regression <= 1% of viewport pixels",
+  "profiles": [
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "home",
+      "originalDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": true,
+      "geometryEqual": true,
+      "originalDOMSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "nextDOMSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "baselineDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    },
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "detail",
+      "originalDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": false,
+      "geometryEqual": true,
+      "originalDOMSHA": "afa77b0073c40fb350610107b77bb7101a61686139515cbb6a584338d0a6d60b",
+      "nextDOMSHA": "71ee6effc57274f7bb0bf3c3d6ab751b55bfad39de413b955c0688135055e054",
+      "baselineDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    },
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "branch",
+      "originalDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": true,
+      "geometryEqual": true,
+      "originalDOMSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "nextDOMSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "baselineDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    },
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "palette",
+      "originalDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": true,
+      "geometryEqual": true,
+      "originalDOMSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "nextDOMSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "baselineDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    },
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "kind": "dark",
+      "originalDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": true,
+      "geometryEqual": true,
+      "originalDOMSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "nextDOMSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "baselineDiff": {
+        "width": 1440,
+        "height": 900,
+        "pixels": 1296000,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    },
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "home",
+      "originalDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": true,
+      "geometryEqual": true,
+      "originalDOMSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "nextDOMSHA": "c75fb6c88b4aecc36a5a027dac056a9fd943294a88d975b98f0fda8ad1870649",
+      "baselineDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    },
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "detail",
+      "originalDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": false,
+      "geometryEqual": true,
+      "originalDOMSHA": "9ddd3c88efd7af84d67179f0f7079791bdf66d0ad1503061c905f3cfb6dc3e16",
+      "nextDOMSHA": "71ee6effc57274f7bb0bf3c3d6ab751b55bfad39de413b955c0688135055e054",
+      "baselineDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    },
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "branch",
+      "originalDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": true,
+      "geometryEqual": true,
+      "originalDOMSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "nextDOMSHA": "085724ab1849b626da50ab89f386b7bd4355143d4e58b8067f2c3710c6bd3f10",
+      "baselineDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    },
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "palette",
+      "originalDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": true,
+      "geometryEqual": true,
+      "originalDOMSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "nextDOMSHA": "fd78141a4baa461d1027dc6bccaef756f465d43d79d9178f7a22276b5c161a85",
+      "baselineDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    },
+    {
+      "stage": "shell",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "kind": "dark",
+      "originalDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "domEqual": true,
+      "geometryEqual": true,
+      "originalDOMSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "nextDOMSHA": "587a2ced981b361e8ae2db9b35f101e159ad927be959788197419602eefd477a",
+      "baselineDiff": {
+        "width": 390,
+        "height": 844,
+        "pixels": 329160,
+        "exactDifferent": 0,
+        "threshold8Different": 0,
+        "exactPercent": 0,
+        "threshold8Percent": 0,
+        "meanAbsRGB": 0
+      },
+      "baselineDOMEqual": true,
+      "baselineGeometryEqual": true,
+      "gate": "PASS"
+    }
+  ]
+}
