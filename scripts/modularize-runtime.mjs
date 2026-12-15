@@ -79,8 +79,7 @@ function getCapture(n,fn){
  if(!d)return null;
  const name=n.text,kind=bindingKind(d);
  // Only bindings visible in the mount lexical scope or imported at file level.
- const anchor=d.name??d;
- const owner=ownerOf(anchor);
+ const owner=ownerOf(d);
  assert(owner.name==='mountJourney'||kind==='import','unexpected nested capture '+name+' @ '+line(n));
  const writable=kind==='let'||kind==='var'||kind==='parameter'||kind==='function';
  const write=writeAccess(n);

@@ -23,7 +23,7 @@ jobs:
       - name: V2 baseline checks
         run: |
           cp recovery/v3/baseline-mount.js src/features/journey/runtime/mount-journey.js
-          git show 1272fcf44524148726c9392bb4ddf7e055fe0431:src/features/journey/components/journey-host.tsx > src/features/journey/components/journey-host.tsx
+          cp recovery/v3/baseline-host.tsx.txt src/features/journey/components/journey-host.tsx
           npm test
           npm run build
           npm run typecheck
