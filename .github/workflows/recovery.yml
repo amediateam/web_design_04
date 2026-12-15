@@ -1,4 +1,4 @@
-name: Recovery evidence and build
+name: Recovery V3 staged acceptance
 on:
   push:
     branches: [recovery/production-audit]
@@ -6,12 +6,12 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: recovery-v2-${{ github.ref }}
+  group: recovery-v3-${{ github.ref }}
   cancel-in-progress: false
 jobs:
-  verify:
+  staged:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -19,53 +19,46 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Install pinned dependencies
+      - run: npm ci --no-audit --no-fund
+      - name: V2 baseline checks
         run: |
-          if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
-      - run: node scripts/audit-production.mjs
-      - run: node scripts/deep-audit.mjs
-      - run: node scripts/prepare-snapshot.mjs
-      - run: npm test
-      - run: npm run build
-      - run: npm run typecheck
+          cp recovery/v3/baseline-mount.js src/features/journey/runtime/mount-journey.js
+          git show 1272fcf44524148726c9392bb4ddf7e055fe0431:src/features/journey/components/journey-host.tsx > src/features/journey/components/journey-host.tsx
+          npm test
+          npm run build
+          npm run typecheck
+          bash scripts/check-browser-stage.sh baseline
+      - name: Stage A camera and spring extraction
+        run: |
+          node scripts/modularize-runtime.mjs camera
+          npm test
+          node --test tests/modular-runtime.mjs
+          npm run build
+          npm run typecheck
+          bash scripts/check-browser-stage.sh camera
+      - name: Stage B all subsystem factories and typed React lifecycle hook
+        run: |
+          git restore src/features/journey/components/journey-host.tsx
+          node scripts/modularize-runtime.mjs full
+          npm test
+          node --test tests/modular-runtime.mjs
+          npm run build
+          npm run typecheck
+          bash scripts/check-browser-stage.sh full
       - uses: actions/upload-artifact@v4
         with:
-          name: verified-recovery-v2
+          name: verified-recovery-v3
           path: |
-            package-lock.json
-            src/data/journey.json
-            src/features/journey/runtime/*.js
-            public/journey.css
-            public/mona-sans.woff2
-            public/assets/*.webp
-            recovery/v2/*.json
+            src/features/journey/runtime/mount-journey.js
+            src/features/journey/runtime/modules/*.js
+            recovery/v3/*registry.json
+            recovery/v3/*map.json
+            recovery/v3/*graph.json
+            recovery/v3/summary.json
+            recovery/v3/functional-parity-*.json
           if-no-files-found: error
-          retention-days: 7
-  browser:
-    needs: verify
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - uses: actions/download-artifact@v4
-        with:
-          name: verified-recovery-v2
-          path: .
-      - run: npm ci --no-audit --no-fund
-      - run: npm run build
-      - run: google-chrome --version
-      - name: Compare original and Next.js smoke profiles
-        run: |
-          npm run start -- --hostname 127.0.0.1 > /tmp/next.log 2>&1 &
-          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:3000/ >/dev/null && break; sleep 1; done
-          npm run test:browser
   persist:
-    needs: verify
+    needs: staged
     if: github.ref == 'refs/heads/recovery/production-audit'
     runs-on: ubuntu-24.04
     permissions:
@@ -74,13 +67,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: verified-recovery-v2
+          name: verified-recovery-v3
           path: .
-      - name: Commit build-verified generated source and lockfile
-        run: |
-          git add package-lock.json src/data/journey.json src/features/journey/runtime/*.js public/journey.css public/mona-sans.woff2 public/assets/*.webp recovery/v2/*.json
+      - run: |
+          git add src/features/journey/runtime/mount-journey.js src/features/journey/runtime/modules recovery/v3/*.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "recovery(v2): persist build-verified runtime, data, assets, registries and lockfile"
+          git commit -m "recovery(v3): persist staged modular runtime and parity evidence"
           git push origin HEAD:refs/heads/recovery/production-audit

@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+const summary=JSON.parse(await readFile('recovery/v3/summary.json','utf8'));
+const rows=JSON.parse(await readFile('recovery/v3/module-migration-registry.json','utf8'));
+const states=JSON.parse(await readFile('recovery/v3/state-ownership-map.json','utf8'));
+test('all direct declarations tracked and extraction counts agree',()=>{assert.equal(rows.length,summary.directFunctions);assert.equal(rows.filter(r=>r.status==='EXTRACTED').length,summary.extracted);assert.equal(new Set(rows.map(r=>r.name)).size,rows.length);});
+test('all captured binding accesses have a single lexical owner',()=>{const names=new Set(states.bindings.map(x=>x.name));assert.equal(names.size,states.bindings.length);for(const r of rows)for(const n of r.captures??[])assert(names.has(n));for(const s of states.bindings)assert.equal(s.owner,'mount lexical scope');});
+test('extracted camera rubber physics reversible and stable',async()=>{const {create_rubberBand,create_unrubberBand,create_applyRubber,create_invertRubber}=await import('../src/features/journey/runtime/modules/spring-physics.js');const ctx={RUBBER_COEFF:.55};ctx.rubberBand=create_rubberBand(ctx);ctx.unrubberBand=create_unrubberBand(ctx);const apply=create_applyRubber(ctx),invert=create_invertRubber(ctx);assert.equal(apply(50,0,100,200),50);for(const x of [-40,0,20,100,150])assert(Math.abs(invert(apply(x,0,100,200),0,100,200)-x)<1e-8);});
+test('original CSS preserved byte-for-byte',async()=>{assert.equal(createHash('sha256').update(await readFile('public/journey.css')).digest('hex'),'f10d17f7a3aa46b1024c8e8cbb9f37ae4f6a530cace7e23f676ad34a33db6956');});
