@@ -1,0 +1,82 @@
+{
+  "baseline": "a03077442b8cc0239a1289219f56fb72180821d3",
+  "runs": [
+    49480901166,
+    49481194920,
+    49482079696
+  ],
+  "rows": [
+    {
+      "gate": "Independent frozen builds",
+      "status": "PASS"
+    },
+    {
+      "gate": "Candidate unit/build/typecheck",
+      "status": "PASS"
+    },
+    {
+      "gate": "Lifecycle stress",
+      "status": "PASS_SCOPED"
+    },
+    {
+      "gate": "StrictMode development replay",
+      "status": "PASS_SCOPED"
+    },
+    {
+      "gate": "Retaining path for observed detached probe",
+      "status": "DIAGNOSED"
+    },
+    {
+      "gate": "Marker-host retention",
+      "status": "NOT_OBSERVED_SCOPED"
+    },
+    {
+      "gate": "Memory reduction / long-run leak closure",
+      "status": "HOLD"
+    },
+    {
+      "gate": "Stale detail radius after decode",
+      "status": "FIXED_TESTED_4_OF_4"
+    },
+    {
+      "gate": "Normalized DOM V6",
+      "status": "PASS_12_OF_12"
+    },
+    {
+      "gate": "Exact screenshot V6",
+      "status": "PASS_11_OF_12_EXACT_OTHER_HOLD"
+    },
+    {
+      "gate": "Normal motion",
+      "status": "PASS_SCOPED_81_OF_87"
+    },
+    {
+      "gate": "Focused CDP pinch",
+      "status": "PASS_3_OF_3"
+    },
+    {
+      "gate": "Real-device / Safari / center pinch failure",
+      "status": "HOLD"
+    },
+    {
+      "gate": "Mobile minimap",
+      "status": "EXPECTED_CSS_HIDDEN"
+    },
+    {
+      "gate": "Inertia exact trajectory",
+      "status": "HOLD"
+    },
+    {
+      "gate": "Internal state strict typing",
+      "status": "PARTIAL"
+    },
+    {
+      "gate": "All RAF/timer/async stress and controller post-destroy direct tests",
+      "status": "HOLD"
+    },
+    {
+      "gate": "Public deployment",
+      "status": "NOT_RUN"
+    }
+  ]
+}

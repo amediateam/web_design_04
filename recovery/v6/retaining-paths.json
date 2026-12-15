@@ -1,0 +1,89 @@
+{
+  "artifact": 16851258359,
+  "sha256": "866d3032feb709a6c50f51c8d7b8c4fa14767bf1111a20793ccb1b23a4b61d48",
+  "method": "Independent inspection of four raw CDP heaps; shortest path over non-weak edges from synthetic root. Zero detached nodes at cycle 0 in both versions.",
+  "paths": [
+    {
+      "label": "frozen-v5",
+      "cycle": 6,
+      "detachedNodes": 1,
+      "target": "<button id=\"probe-exercise\">",
+      "strongPath": [
+        "synthetic root",
+        "(GC roots)",
+        "(Global handles)",
+        "InjectedScript",
+        "Object._markedElements",
+        "Set.elements",
+        "internal table",
+        "HTMLButtonElement",
+        "native cppgc_object"
+      ],
+      "injectedScriptEdge": "internal:16 / DevTools console",
+      "classification": "TEST_INSTRUMENTATION_RETAINED_NODE"
+    },
+    {
+      "label": "frozen-v5",
+      "cycle": 12,
+      "detachedNodes": 1,
+      "target": "<button id=\"probe-exercise\">",
+      "strongPath": [
+        "synthetic root",
+        "(GC roots)",
+        "(Global handles)",
+        "InjectedScript",
+        "Object._markedElements",
+        "Set.elements",
+        "internal table",
+        "HTMLButtonElement",
+        "native cppgc_object"
+      ],
+      "injectedScriptEdge": "internal:16 / DevTools console",
+      "classification": "TEST_INSTRUMENTATION_RETAINED_NODE"
+    },
+    {
+      "label": "candidate",
+      "cycle": 6,
+      "detachedNodes": 1,
+      "target": "<button id=\"probe-exercise\">",
+      "strongPath": [
+        "synthetic root",
+        "(GC roots)",
+        "(Global handles)",
+        "InjectedScript",
+        "Object._markedElements",
+        "Set.elements",
+        "internal table",
+        "HTMLButtonElement",
+        "native cppgc_object"
+      ],
+      "injectedScriptEdge": "internal:15 / DevTools console",
+      "classification": "TEST_INSTRUMENTATION_RETAINED_NODE"
+    },
+    {
+      "label": "candidate",
+      "cycle": 12,
+      "detachedNodes": 1,
+      "target": "<button id=\"probe-exercise\">",
+      "strongPath": [
+        "synthetic root",
+        "(GC roots)",
+        "(Global handles)",
+        "InjectedScript",
+        "Object._markedElements",
+        "Set.elements",
+        "internal table",
+        "HTMLButtonElement",
+        "native cppgc_object"
+      ],
+      "injectedScriptEdge": "internal:15 / DevTools console",
+      "classification": "TEST_INSTRUMENTATION_RETAINED_NODE"
+    }
+  ],
+  "hold": [
+    "Handle-free matched controls",
+    "Longer repeated GC distributions",
+    "Full dominator and retained-size analysis",
+    "Positive control for host marker detection"
+  ]
+}

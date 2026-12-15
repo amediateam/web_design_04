@@ -1,6 +1,6 @@
 {
   "baseline": "a03077442b8cc0239a1289219f56fb72180821d3",
-  "status": "IMPLEMENTED_PENDING_CI",
+  "status": "IMPLEMENTED_SCOPED_ACCEPTANCE",
   "resources": [
     {
       "resource": "Stable DOM listeners",
@@ -72,5 +72,11 @@
       "owner": "viewport / image frame",
       "cleanup": "release tracked pointer IDs, cancel detail pan"
     }
+  ],
+  "historicalV3Sites": 104,
+  "stableListenerRewrites": 32,
+  "runs": [
+    49481194920,
+    49482079696
   ]
 }

@@ -25,3 +25,6 @@ Native React structural shell, graph and portal overlays with typed runtime owne
 
 ## V5 runtime diagnostics
 Independent frozen V3 checkout, normal-motion trace comparison, deterministic physics tests, DOM/pixel diagnosis and focused CDP touch/radius probe. CI runs 49478451695 and 49479156982 passed. Initial palette hidden literal fixed; physics and CSS unchanged. See RECOVERY_V5.md and recovery/v5/acceptance-gates.json for scoped PASS and remaining HOLD.
+
+## V6 lifecycle hardening
+Scoped teardown, late cache/bitmap ownership and decoded radius fixes. 24 production cycles, six CDP snapshots, 3 StrictMode cycles. Main measured stages in 49481194920 passed; strict harness timed out, then focused 49482079696 and cross-run persistence passed. See RECOVERY_V6.md. Overall memory and full release acceptance remain HOLD. Test-only recovery-v6-probe requires RECOVERY_V6_HARNESS=1.

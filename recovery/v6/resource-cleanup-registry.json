@@ -1,0 +1,71 @@
+{
+  "run": 49481194920,
+  "strictRun": 49482079696,
+  "rows": [
+    {
+      "resource": "Attached host/portals",
+      "status": "PASS_SCOPED",
+      "evidence": "0 after 12 candidate teardown cycles; 6/6 strict effect cleanup"
+    },
+    {
+      "resource": "ResizeObserver",
+      "status": "PASS_SCOPED",
+      "evidence": "24 created, 24 disconnected; 0 live undisconnected after GC"
+    },
+    {
+      "resource": "ImageBitmap",
+      "status": "PASS_SCOPED",
+      "evidence": "25 created, 25 closed; 0 live unclosed after GC; V5 30/30"
+    },
+    {
+      "resource": "Decoded Cache",
+      "status": "PASS_UNIT",
+      "evidence": "5 focused ownership/late decode/fallback cancellation tests; native decode cannot be physically cancelled"
+    },
+    {
+      "resource": "Global listeners",
+      "status": "PASS_SCOPED",
+      "evidence": "314→473→473 CDP total listeners; 150→163→163 instrumented global live un-aborted in both versions"
+    },
+    {
+      "resource": "Stable DOM listeners",
+      "status": "IMPLEMENTED_SCOPED",
+      "evidence": "32 registration sites moved to signal; no detached JourneyHost marker observed"
+    },
+    {
+      "resource": "RAF/timers",
+      "status": "PARTIAL",
+      "evidence": "Original cancellation retained; no independent exhaustive pending RAF/timer counter"
+    },
+    {
+      "resource": "WAAPI",
+      "status": "PASS_SCOPED",
+      "evidence": "No leftover overlay/JS errors in tested teardown; exact timing and all cancel callbacks not independently covered"
+    },
+    {
+      "resource": "View transition",
+      "status": "PARTIAL",
+      "evidence": "Sequence and abort guards; rapid interrupted switches and embedded mode not independently tested"
+    },
+    {
+      "resource": "Pointer capture",
+      "status": "PARTIAL",
+      "evidence": "Tracked viewport releases and detail pan cancellation; all pointer states not independently asserted"
+    },
+    {
+      "resource": "React roots",
+      "status": "PASS_SCOPED",
+      "evidence": "24 production cycles across V5 and V6; 3 development strict cycles, balanced 6/6 setup/cleanup"
+    },
+    {
+      "resource": "Detached node",
+      "status": "DIAGNOSED",
+      "evidence": "Four raw heap retaining paths: DevTools _markedElements keeps probe-exercise button; not an application host"
+    },
+    {
+      "resource": "Overall memory",
+      "status": "HOLD",
+      "evidence": "V5 +2429288 bytes vs candidate +2453936 bytes; no measured improvement; instrumentation and warm-up confound, one run each"
+    }
+  ]
+}
