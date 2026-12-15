@@ -1,0 +1,14 @@
+{
+  "stage": "full",
+  "modules": 15,
+  "extracted": 91,
+  "directFunctions": 91,
+  "retained": 0,
+  "bindings": 206,
+  "scopeResolvedCallSites": 534,
+  "stateDeclarations": 166,
+  "lifecycleSites": 104,
+  "baselineBytes": 120084,
+  "mountBytes": 73133,
+  "reversibleIdentifierEdits": 1297
+}

@@ -1,0 +1,1850 @@
+[
+  {
+    "name": "syncViewportMetrics",
+    "group": "camera-engine",
+    "sourceLine": 511,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 7,
+    "captures": [
+      "viewport",
+      "vpWidth",
+      "vpHeight",
+      "vpLeft",
+      "vpTop"
+    ],
+    "bindingWrites": [
+      "vpWidth",
+      "vpHeight",
+      "vpLeft",
+      "vpTop"
+    ],
+    "sourceSHA256": "fc6224b0cb839d268a35c6a16b4174a8a0713b6f78852fb95e4a99caa7129a12"
+  },
+  {
+    "name": "cameraBounds",
+    "group": "camera-engine",
+    "sourceLine": 520,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 7,
+    "captures": [
+      "cam",
+      "view",
+      "vpWidth",
+      "vpHeight"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "448cdae6d1695ece3e96df7328cce0dc811676a5268e85130f29dae6091cc629"
+  },
+  {
+    "name": "commitCamera",
+    "group": "camera-engine",
+    "sourceLine": 891,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 20,
+    "captures": [
+      "cam",
+      "canvas",
+      "lastZoomText",
+      "zoomValue",
+      "MIN_SCALE",
+      "MAX_SCALE",
+      "lastZoomOutDisabled",
+      "zoomOut",
+      "lastZoomInDisabled",
+      "zoomIn",
+      "drawMinimap"
+    ],
+    "bindingWrites": [
+      "lastZoomText",
+      "lastZoomOutDisabled",
+      "lastZoomInDisabled"
+    ],
+    "sourceSHA256": "ad3975f982fb5ff158473efe4d350ba286bd2352ff43ed279857cf44416e01c6"
+  },
+  {
+    "name": "stopMotion",
+    "group": "camera-engine",
+    "sourceLine": 1312,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 3,
+    "captures": [
+      "motion",
+      "wheelSettleTimer"
+    ],
+    "bindingWrites": [
+      "motion",
+      "wheelSettleTimer"
+    ],
+    "sourceSHA256": "48ddcf06e3a6b8711dfe7d75fb30c8afe086065e5999e9794fa9b5f9e54352e9"
+  },
+  {
+    "name": "scheduleFrame",
+    "group": "camera-engine",
+    "sourceLine": 1318,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 3,
+    "captures": [
+      "rafId",
+      "onFrame"
+    ],
+    "bindingWrites": [
+      "rafId"
+    ],
+    "sourceSHA256": "469d7dd6f3d08fc38ade27d1fbd02560244a0991276b43488ca2b2f04974d041"
+  },
+  {
+    "name": "onFrame",
+    "group": "camera-engine",
+    "sourceLine": 1323,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 7,
+    "captures": [
+      "rafId",
+      "motion",
+      "stepMotion",
+      "commitCamera",
+      "scheduleFrame"
+    ],
+    "bindingWrites": [
+      "rafId"
+    ],
+    "sourceSHA256": "71498e3fe6c6ffe95a3c726ff8825b3cc8fa4d5c76e70ce944de254efb04449c"
+  },
+  {
+    "name": "stepMotion",
+    "group": "camera-engine",
+    "sourceLine": 1332,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 86,
+    "captures": [
+      "motion",
+      "cam",
+      "FLY_RHO",
+      "clamp",
+      "MIN_SCALE",
+      "MAX_SCALE",
+      "cameraBounds",
+      "DECEL",
+      "LN_DECEL",
+      "stepSpring",
+      "BOUND_OMEGA",
+      "settleBoundsIfNeeded"
+    ],
+    "bindingWrites": [
+      "motion"
+    ],
+    "sourceSHA256": "17e6063a9a2da8d1428ceb85fcb52f32da3bd09a23927fe61f977d3de4a76d01"
+  },
+  {
+    "name": "isOutOfBounds",
+    "group": "camera-engine",
+    "sourceLine": 1423,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 6,
+    "captures": [
+      "cameraBounds",
+      "cam"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "935b7fb4a9362093c8f970d9f75ae7d5d42bcde8b71f9ccac2eccc6f4908147d"
+  },
+  {
+    "name": "settleBoundsIfNeeded",
+    "group": "camera-engine",
+    "sourceLine": 1428,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 13,
+    "captures": [
+      "isOutOfBounds",
+      "reducedMotion",
+      "cameraBounds",
+      "cam",
+      "clamp",
+      "commitCamera",
+      "motion",
+      "scheduleFrame"
+    ],
+    "bindingWrites": [
+      "motion"
+    ],
+    "sourceSHA256": "6826582c89acffe830eb460a8bf7742630d6fe84e5c20b72db7a217379f4d7e5"
+  },
+  {
+    "name": "startInertia",
+    "group": "camera-engine",
+    "sourceLine": 1441,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 6,
+    "captures": [
+      "reducedMotion",
+      "settleBoundsIfNeeded",
+      "isOutOfBounds",
+      "FLING_MIN_SPEED",
+      "motion",
+      "scheduleFrame"
+    ],
+    "bindingWrites": [
+      "motion"
+    ],
+    "sourceSHA256": "75e4114c71305b744c65fa093dc36f2ae2c3aa224f7db37e14c345cacab24fb2"
+  },
+  {
+    "name": "flyTo",
+    "group": "camera-engine",
+    "sourceLine": 1452,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 30,
+    "captures": [
+      "syncViewportMetrics",
+      "stopMotion",
+      "clamp",
+      "MIN_SCALE",
+      "MAX_SCALE",
+      "cam",
+      "reducedMotion",
+      "vpWidth",
+      "vpHeight",
+      "commitCamera",
+      "FLY_RHO",
+      "motion",
+      "scheduleFrame"
+    ],
+    "bindingWrites": [
+      "motion"
+    ],
+    "sourceSHA256": "c9a828a8d90632850d076a5dc124fb16088921fe65c8f005d5ea0ce0452ca3f2"
+  },
+  {
+    "name": "springPanBy",
+    "group": "camera-engine",
+    "sourceLine": 1499,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 27,
+    "captures": [
+      "fitting",
+      "cameraBounds",
+      "cam",
+      "motion",
+      "clamp",
+      "reducedMotion",
+      "stopMotion",
+      "commitCamera",
+      "PAN_OMEGA",
+      "scheduleFrame"
+    ],
+    "bindingWrites": [
+      "fitting",
+      "motion"
+    ],
+    "sourceSHA256": "6abf88b4a0f4d8eece55e923e5204d0c56798e870daba4bb038d88e6689e4a32"
+  },
+  {
+    "name": "zoomAroundSpring",
+    "group": "camera-engine",
+    "sourceLine": 1518,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 26,
+    "captures": [
+      "fitting",
+      "clamp",
+      "MIN_SCALE",
+      "MAX_SCALE",
+      "vpWidth",
+      "vpHeight",
+      "cam",
+      "reducedMotion",
+      "stopMotion",
+      "commitCamera",
+      "motion",
+      "ZOOM_OMEGA",
+      "scheduleFrame"
+    ],
+    "bindingWrites": [
+      "fitting",
+      "motion"
+    ],
+    "sourceSHA256": "5c61f77774355e9d40d01be2c024897684080c29e37b8ff71d536ed9be95b49f"
+  },
+  {
+    "name": "zoomAroundImmediate",
+    "group": "camera-engine",
+    "sourceLine": 1543,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 20,
+    "captures": [
+      "fitting",
+      "stopMotion",
+      "clamp",
+      "vpWidth",
+      "vpHeight",
+      "cam",
+      "MIN_SCALE",
+      "MAX_SCALE",
+      "commitCamera",
+      "scheduleWheelSettle"
+    ],
+    "bindingWrites": [
+      "fitting"
+    ],
+    "sourceSHA256": "d518f62aa105bd3a9f38c049034fd1f82809036cb3e3b65cc1fce0661a29d4ee"
+  },
+  {
+    "name": "scheduleWheelSettle",
+    "group": "camera-engine",
+    "sourceLine": 1557,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 8,
+    "captures": [
+      "wheelSettleTimer",
+      "pointers",
+      "motion",
+      "isOutOfBounds",
+      "settleBoundsIfNeeded",
+      "commitCamera"
+    ],
+    "bindingWrites": [
+      "wheelSettleTimer"
+    ],
+    "sourceSHA256": "71c6a6dde11b26ea5ef2147bde29c821b6e2dd77fe339fab4bb3c1d794366098"
+  },
+  {
+    "name": "targetScaleForStep",
+    "group": "camera-engine",
+    "sourceLine": 1568,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 9,
+    "captures": [
+      "motion",
+      "cam",
+      "ZOOM_STEP",
+      "clamp",
+      "MIN_SCALE",
+      "MAX_SCALE"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "24c13b4b4f9613bd16509619096c581fc2cd2b58cc03486c032cf9d7b7c3b105"
+  },
+  {
+    "name": "fitMetrics",
+    "group": "camera-engine",
+    "sourceLine": 1575,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 12,
+    "captures": [
+      "syncViewportMetrics",
+      "clamp",
+      "vpWidth",
+      "view",
+      "vpHeight",
+      "MIN_SCALE",
+      "MAX_SCALE"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "1f0a1e5b0d5e3af995804f527387f1999f0ddac828dc92d7f2151922b48881f3"
+  },
+  {
+    "name": "fitCanvas",
+    "group": "camera-engine",
+    "sourceLine": 1585,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 3,
+    "captures": [
+      "fitting",
+      "fitMetrics",
+      "flyTo"
+    ],
+    "bindingWrites": [
+      "fitting"
+    ],
+    "sourceSHA256": "c42b7a0321948641085f7fe929ee5e7dc363411e78afbab3b47627feab33174d"
+  },
+  {
+    "name": "focusBounds",
+    "group": "camera-engine",
+    "sourceLine": 1591,
+    "destination": "src/features/journey/runtime/modules/camera-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 14,
+    "captures": [
+      "syncViewportMetrics",
+      "fitting",
+      "clamp",
+      "vpWidth",
+      "vpHeight",
+      "MIN_SCALE",
+      "MAX_SCALE",
+      "view",
+      "flyTo"
+    ],
+    "bindingWrites": [
+      "fitting"
+    ],
+    "sourceSHA256": "f47480ce012976b6bd801eabba292d97540fb148099404649e088bdc7fdb2938"
+  },
+  {
+    "name": "rubberBand",
+    "group": "spring-physics",
+    "sourceLine": 534,
+    "destination": "src/features/journey/runtime/modules/spring-physics.js",
+    "status": "EXTRACTED",
+    "captureSites": 2,
+    "captures": [
+      "RUBBER_COEFF"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "9e153283a71e117d5a8c9347c43ac296a316bf016c6260162ba3524eb1228b66"
+  },
+  {
+    "name": "unrubberBand",
+    "group": "spring-physics",
+    "sourceLine": 538,
+    "destination": "src/features/journey/runtime/modules/spring-physics.js",
+    "status": "EXTRACTED",
+    "captureSites": 1,
+    "captures": [
+      "RUBBER_COEFF"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "b75e7f26531e8c7c582ffe252b4007b7404b6bbc55ef7206588c81c88c3f439c"
+  },
+  {
+    "name": "applyRubber",
+    "group": "spring-physics",
+    "sourceLine": 543,
+    "destination": "src/features/journey/runtime/modules/spring-physics.js",
+    "status": "EXTRACTED",
+    "captureSites": 2,
+    "captures": [
+      "rubberBand"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "6ba5782dc6f4ac524db4770bae02075e73acaf7905fe19570ee00462f46ff741"
+  },
+  {
+    "name": "invertRubber",
+    "group": "spring-physics",
+    "sourceLine": 548,
+    "destination": "src/features/journey/runtime/modules/spring-physics.js",
+    "status": "EXTRACTED",
+    "captureSites": 2,
+    "captures": [
+      "unrubberBand"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "354abeb18e60cbd1ff249e4fa4ec7b57921deb5137576a1c18bfcdcfd1844b99"
+  },
+  {
+    "name": "createLayerImage",
+    "group": "theme-engine",
+    "sourceLine": 122,
+    "destination": "src/features/journey/runtime/modules/theme-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 6,
+    "captures": [
+      "variantFor",
+      "make",
+      "theme",
+      "markBindingFailed"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "a92ce5c9aea471e6883a67af58054433bd3c2f21ebba7e54ca857ac2bb9bfdc8"
+  },
+  {
+    "name": "markBindingFailed",
+    "group": "theme-engine",
+    "sourceLine": 153,
+    "destination": "src/features/journey/runtime/modules/theme-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 0,
+    "captures": [],
+    "bindingWrites": [],
+    "sourceSHA256": "7e3000fc0205d9517203236a5944ee1878bdcef4a4996ea2c20e614a9c451bc8"
+  },
+  {
+    "name": "restoreBindingLayers",
+    "group": "theme-engine",
+    "sourceLine": 160,
+    "destination": "src/features/journey/runtime/modules/theme-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 2,
+    "captures": [
+      "theme"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "0990ba84eff6fabacb8f9ccc40f71d87a14f50a78d953c7cc9a405c28b492547"
+  },
+  {
+    "name": "switchBindingToTheme",
+    "group": "theme-engine",
+    "sourceLine": 169,
+    "destination": "src/features/journey/runtime/modules/theme-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 5,
+    "captures": [
+      "variantFor",
+      "setLqip",
+      "createLayerImage",
+      "isNodeInViewport",
+      "restoreBindingLayers"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "e57175674893f83d525c902301c3950e4b454119fbd2bc1e46c4055d7010d8de"
+  },
+  {
+    "name": "themeSwitch",
+    "group": "theme-engine",
+    "sourceLine": 192,
+    "destination": "src/features/journey/runtime/modules/theme-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 8,
+    "captures": [
+      "make",
+      "theme",
+      "setTheme",
+      "icon",
+      "themeButtons",
+      "escalateOppositeThemeWarmup"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "33e7be2d46e8e191d7f85da5294570ccd000c6668a62dd15361d4693e0b66457"
+  },
+  {
+    "name": "applyTheme",
+    "group": "theme-engine",
+    "sourceLine": 212,
+    "destination": "src/features/journey/runtime/modules/theme-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 26,
+    "captures": [
+      "theme",
+      "themeHost",
+      "persistTheme",
+      "themeButtons",
+      "imageBindings",
+      "switchBindingToTheme",
+      "detail",
+      "variantFor",
+      "data",
+      "setLqip",
+      "imageFrame",
+      "fullImage",
+      "drawMinimap",
+      "options",
+      "scheduleOppositeThemeWarmup"
+    ],
+    "bindingWrites": [
+      "theme"
+    ],
+    "sourceSHA256": "2facd9aee9265de1a6469950dcf556031839a869165a44b108bfa5b5ed0fd09b"
+  },
+  {
+    "name": "skipActiveThemeTransition",
+    "group": "theme-engine",
+    "sourceLine": 233,
+    "destination": "src/features/journey/runtime/modules/theme-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 3,
+    "captures": [
+      "activeThemeTransition"
+    ],
+    "bindingWrites": [
+      "activeThemeTransition"
+    ],
+    "sourceSHA256": "c314b0bf812227881e86b2ee8b352f39e8209793e2cbca8085aeb23d8ca72262"
+  },
+  {
+    "name": "animateThemeIcon",
+    "group": "theme-engine",
+    "sourceLine": 239,
+    "destination": "src/features/journey/runtime/modules/theme-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 3,
+    "captures": [
+      "reducedMotion",
+      "themeButtons",
+      "SPRING_SNAPPY"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "854a539deb50791408eea68bae42a4eb413c0ff50d2efd3bc227b36feed096d7"
+  },
+  {
+    "name": "setTheme",
+    "group": "theme-engine",
+    "sourceLine": 250,
+    "destination": "src/features/journey/runtime/modules/theme-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 36,
+    "captures": [
+      "theme",
+      "themeSwitchSeq",
+      "skipActiveThemeTransition",
+      "reducedMotion",
+      "applyTheme",
+      "animateThemeIcon",
+      "standalone",
+      "root",
+      "themeButtons",
+      "imageBindings",
+      "isNodeInViewport",
+      "createLayerImage",
+      "decodeImage",
+      "detail",
+      "variantFor",
+      "data",
+      "warmUrlToCache",
+      "activeThemeTransition",
+      "themeHost"
+    ],
+    "bindingWrites": [
+      "themeSwitchSeq",
+      "activeThemeTransition"
+    ],
+    "sourceSHA256": "275969398a62d200d65507ab17b7e9e1a648a5fb59ac77019eecedb6f174379b"
+  },
+  {
+    "name": "finishInitialLoader",
+    "group": "loader-engine",
+    "sourceLine": 378,
+    "destination": "src/features/journey/runtime/modules/loader-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 15,
+    "captures": [
+      "initialLoadSettled",
+      "initialLoadCapTimer",
+      "loaderProgress",
+      "root",
+      "scheduleOppositeThemeWarmup",
+      "reducedMotion",
+      "loaderEl",
+      "EASE_OUT"
+    ],
+    "bindingWrites": [
+      "initialLoadSettled",
+      "initialLoadCapTimer"
+    ],
+    "sourceSHA256": "b67e0fa0996ef1b474c729e424ebd82f4d83885fc451bba2c94206f2607dc673"
+  },
+  {
+    "name": "trackInitialLoad",
+    "group": "loader-engine",
+    "sourceLine": 395,
+    "destination": "src/features/journey/runtime/modules/loader-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 14,
+    "captures": [
+      "syncViewportMetrics",
+      "imageBindings",
+      "isNodeInViewport",
+      "theme",
+      "finishInitialLoader",
+      "root",
+      "initialLoadCapTimer",
+      "loaderProgress"
+    ],
+    "bindingWrites": [
+      "initialLoadCapTimer"
+    ],
+    "sourceSHA256": "50e11ef17c329bba26c93e8517b82276192ddf0dcc1ec5ec49b11f461f6d2369"
+  },
+  {
+    "name": "maxWheelIndex",
+    "group": "detail-wheel",
+    "sourceLine": 582,
+    "destination": "src/features/journey/runtime/modules/detail-wheel.js",
+    "status": "EXTRACTED",
+    "captureSites": 1,
+    "captures": [
+      "sequence"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "079b57f04457a690d83f2b9fc868ce209215cc108889755cf27144740129f0db"
+  },
+  {
+    "name": "renderWheel",
+    "group": "detail-wheel",
+    "sourceLine": 584,
+    "destination": "src/features/journey/runtime/modules/detail-wheel.js",
+    "status": "EXTRACTED",
+    "captureSites": 8,
+    "captures": [
+      "sequence",
+      "wheel",
+      "WHEEL_GAP",
+      "WHEEL_STEP",
+      "wheelEntries"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "b61b8a33d4ef9423e7e04781cf5d1114ceb5de9d89e6cb589f8ba1d28f0f7279"
+  },
+  {
+    "name": "stopWheelMotion",
+    "group": "detail-wheel",
+    "sourceLine": 599,
+    "destination": "src/features/journey/runtime/modules/detail-wheel.js",
+    "status": "EXTRACTED",
+    "captureSites": 7,
+    "captures": [
+      "wheel"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "c47c931cc6a32f1041d67b2e9c7158c68d6b9dedf67f510b0887abb6c5cd8614"
+  },
+  {
+    "name": "scheduleWheelFrame",
+    "group": "detail-wheel",
+    "sourceLine": 607,
+    "destination": "src/features/journey/runtime/modules/detail-wheel.js",
+    "status": "EXTRACTED",
+    "captureSites": 3,
+    "captures": [
+      "wheel",
+      "stepWheel"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "390d8b882b7769a26b91397008625dda0b9c4bc2865763e49d135b993851ae9b"
+  },
+  {
+    "name": "syncDetailToWheelIndex",
+    "group": "detail-wheel",
+    "sourceLine": 612,
+    "destination": "src/features/journey/runtime/modules/detail-wheel.js",
+    "status": "EXTRACTED",
+    "captureSites": 6,
+    "captures": [
+      "clamp",
+      "maxWheelIndex",
+      "sequence",
+      "dialog",
+      "detail",
+      "switchDetail"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "209ef9f3e04a52f103d899034e72a4c3d24cddbcc244fd60789c066d0b0fc7fe"
+  },
+  {
+    "name": "springWheelTo",
+    "group": "detail-wheel",
+    "sourceLine": 620,
+    "destination": "src/features/journey/runtime/modules/detail-wheel.js",
+    "status": "EXTRACTED",
+    "captureSites": 22,
+    "captures": [
+      "clamp",
+      "maxWheelIndex",
+      "wheel",
+      "reducedMotion",
+      "stopWheelMotion",
+      "renderWheel",
+      "WHEEL_SETTLE_K",
+      "scheduleWheelFrame"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "6e1a6023f6c8e33b6ff32df79e2abf54b7c3d5d749762ecdac616c2c62da5af7"
+  },
+  {
+    "name": "stepWheel",
+    "group": "detail-wheel",
+    "sourceLine": 641,
+    "destination": "src/features/journey/runtime/modules/detail-wheel.js",
+    "status": "EXTRACTED",
+    "captureSites": 62,
+    "captures": [
+      "wheel",
+      "clamp",
+      "maxWheelIndex",
+      "WHEEL_SETTLE_K",
+      "WHEEL_DECEL",
+      "LN_WHEEL_DECEL",
+      "syncDetailToWheelIndex",
+      "renderWheel",
+      "scheduleWheelFrame"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "d9bb379104ab2ee94a17441ede01cbec4b987be104b205b9b4cd12c12d9b6959"
+  },
+  {
+    "name": "scrubWheelBy",
+    "group": "detail-wheel",
+    "sourceLine": 693,
+    "destination": "src/features/journey/runtime/modules/detail-wheel.js",
+    "status": "EXTRACTED",
+    "captureSites": 47,
+    "captures": [
+      "wheel",
+      "maxWheelIndex",
+      "clamp",
+      "rubberBand",
+      "WHEEL_RUBBER",
+      "reducedMotion",
+      "syncDetailToWheelIndex",
+      "renderWheel",
+      "WHEEL_FOLLOW_K",
+      "scheduleWheelFrame",
+      "WHEEL_SETTLE_K"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "c44ee9be3db4a71145309a7121e05d63abf83449786a0936f1079e42dbc66360"
+  },
+  {
+    "name": "clearFlipGhost",
+    "group": "detail-motion",
+    "sourceLine": 804,
+    "destination": "src/features/journey/runtime/modules/detail-motion.js",
+    "status": "EXTRACTED",
+    "captureSites": 3,
+    "captures": [
+      "activeGhost"
+    ],
+    "bindingWrites": [
+      "activeGhost"
+    ],
+    "sourceSHA256": "df2b8bdeccb5d5d06e7110adad0103232576b464d1d3bb08da01a6b8ba427c99"
+  },
+  {
+    "name": "animateDetailOpen",
+    "group": "detail-motion",
+    "sourceLine": 810,
+    "destination": "src/features/journey/runtime/modules/detail-motion.js",
+    "status": "EXTRACTED",
+    "captureSites": 25,
+    "captures": [
+      "clearFlipGhost",
+      "reducedMotion",
+      "lastDetailRect",
+      "imageFrame",
+      "detailVeil",
+      "outline",
+      "bar",
+      "EASE_OUT",
+      "clamp",
+      "detailFlipActive",
+      "SPRING_SNAPPY",
+      "updateDetailScale"
+    ],
+    "bindingWrites": [
+      "lastDetailRect",
+      "detailFlipActive"
+    ],
+    "sourceSHA256": "14f8030fd45e966989e8ccba369022656f311b22084c366a64eefb6c2cdb2938"
+  },
+  {
+    "name": "animateDetailClose",
+    "group": "detail-motion",
+    "sourceLine": 846,
+    "destination": "src/features/journey/runtime/modules/detail-motion.js",
+    "status": "EXTRACTED",
+    "captureSites": 20,
+    "captures": [
+      "clearFlipGhost",
+      "reducedMotion",
+      "triggerFor",
+      "vpLeft",
+      "vpWidth",
+      "vpTop",
+      "vpHeight",
+      "make",
+      "overlayHost",
+      "activeGhost",
+      "EASE_OUT",
+      "clamp"
+    ],
+    "bindingWrites": [
+      "activeGhost"
+    ],
+    "sourceSHA256": "b778b6d781c55b3daf0c79efd2d0ca8f0d9870a2e5e3ecbdfc63525912babad7"
+  },
+  {
+    "name": "updateMinimapVisibility",
+    "group": "minimap",
+    "sourceLine": 916,
+    "destination": "src/features/journey/runtime/modules/minimap.js",
+    "status": "EXTRACTED",
+    "captureSites": 8,
+    "captures": [
+      "view",
+      "cam",
+      "vpWidth",
+      "vpHeight",
+      "minimap",
+      "minimapUserHidden"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "2c906a13e924fef9849e3f468707f09087596f5bdb7c8681dcc2dae2ff56b2ae"
+  },
+  {
+    "name": "drawMinimap",
+    "group": "minimap",
+    "sourceLine": 921,
+    "destination": "src/features/journey/runtime/modules/minimap.js",
+    "status": "EXTRACTED",
+    "captureSites": 55,
+    "captures": [
+      "minimapCtx",
+      "view",
+      "updateMinimapVisibility",
+      "minimap",
+      "minimapCanvas",
+      "minimapGeom",
+      "theme",
+      "branchRegionRects",
+      "data",
+      "variantFor",
+      "cam",
+      "vpWidth",
+      "vpHeight"
+    ],
+    "bindingWrites": [
+      "minimapGeom"
+    ],
+    "sourceSHA256": "596eeb9a934c60284158113885150862b3992cbb614bff40b797326a8659e2cc"
+  },
+  {
+    "name": "panToMinimapPoint",
+    "group": "minimap",
+    "sourceLine": 991,
+    "destination": "src/features/journey/runtime/modules/minimap.js",
+    "status": "EXTRACTED",
+    "captureSites": 20,
+    "captures": [
+      "minimapCanvas",
+      "minimapGeom",
+      "fitting",
+      "cameraBounds",
+      "cam",
+      "clamp",
+      "vpWidth",
+      "vpHeight",
+      "flyTo",
+      "stopMotion",
+      "commitCamera"
+    ],
+    "bindingWrites": [
+      "fitting"
+    ],
+    "sourceSHA256": "5822069f4fadfd30efe022857c8b7f570a05caec88a899f945caeb5c74af87b0"
+  },
+  {
+    "name": "paletteEntries",
+    "group": "command-palette",
+    "sourceLine": 1042,
+    "destination": "src/features/journey/runtime/modules/command-palette.js",
+    "status": "EXTRACTED",
+    "captureSites": 23,
+    "captures": [
+      "data",
+      "fitCanvas",
+      "syncViewportMetrics",
+      "fitting",
+      "vpWidth",
+      "cam",
+      "vpHeight",
+      "flyTo",
+      "theme",
+      "setTheme",
+      "minimapUserHidden",
+      "drawMinimap",
+      "installButton"
+    ],
+    "bindingWrites": [
+      "fitting",
+      "minimapUserHidden"
+    ],
+    "sourceSHA256": "7e26aa4859c53a1b33344cc1e511379753bf7a03b95843830dc8db233c9942b6"
+  },
+  {
+    "name": "renderPalette",
+    "group": "command-palette",
+    "sourceLine": 1065,
+    "destination": "src/features/journey/runtime/modules/command-palette.js",
+    "status": "EXTRACTED",
+    "captureSites": 22,
+    "captures": [
+      "paletteInput",
+      "paletteMatches",
+      "paletteEntries",
+      "fuzzyScore",
+      "paletteIndex",
+      "clamp",
+      "paletteList",
+      "make",
+      "updatePaletteSelection",
+      "executePaletteItem"
+    ],
+    "bindingWrites": [
+      "paletteMatches",
+      "paletteIndex"
+    ],
+    "sourceSHA256": "421e9a3ca3a764dc78042c4e1329052484bf734126a1d8cf82aa6639df93e586"
+  },
+  {
+    "name": "updatePaletteSelection",
+    "group": "command-palette",
+    "sourceLine": 1085,
+    "destination": "src/features/journey/runtime/modules/command-palette.js",
+    "status": "EXTRACTED",
+    "captureSites": 3,
+    "captures": [
+      "paletteList",
+      "paletteIndex"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "9f1fd5d547550eca82426ec71b3763a5b2c8e26af552ce22ed2bffbedd82e09e"
+  },
+  {
+    "name": "openPalette",
+    "group": "command-palette",
+    "sourceLine": 1091,
+    "destination": "src/features/journey/runtime/modules/command-palette.js",
+    "status": "EXTRACTED",
+    "captureSites": 15,
+    "captures": [
+      "paletteOpen",
+      "dialog",
+      "paletteReturnFocus",
+      "getActiveElement",
+      "paletteInput",
+      "paletteIndex",
+      "paletteOverlay",
+      "renderPalette",
+      "reducedMotion",
+      "EASE_OUT",
+      "paletteCard",
+      "SPRING_SNAPPY"
+    ],
+    "bindingWrites": [
+      "paletteReturnFocus",
+      "paletteOpen",
+      "paletteIndex"
+    ],
+    "sourceSHA256": "98a9d2df42573bf7d3f0e6cf1693274807a6e3f276ccd52dd88605afb0dd9568"
+  },
+  {
+    "name": "closePalette",
+    "group": "command-palette",
+    "sourceLine": 1109,
+    "destination": "src/features/journey/runtime/modules/command-palette.js",
+    "status": "EXTRACTED",
+    "captureSites": 6,
+    "captures": [
+      "paletteOpen",
+      "paletteOverlay",
+      "paletteReturnFocus"
+    ],
+    "bindingWrites": [
+      "paletteOpen",
+      "paletteReturnFocus"
+    ],
+    "sourceSHA256": "bcd61ec2b535606d24d989cd8086516f24d4162eaaf813f2c1674643c3c5150f"
+  },
+  {
+    "name": "executePaletteItem",
+    "group": "command-palette",
+    "sourceLine": 1117,
+    "destination": "src/features/journey/runtime/modules/command-palette.js",
+    "status": "EXTRACTED",
+    "captureSites": 6,
+    "captures": [
+      "closePalette",
+      "viewport",
+      "resolveNode",
+      "openScreen",
+      "locateNode",
+      "nodeEls"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "1fe1dfe170d8bb9ae60a4516cd5075da9573707e78f82daef8348ac97fdd1d4c"
+  },
+  {
+    "name": "isNodeInViewport",
+    "group": "image-cache",
+    "sourceLine": 1146,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 12,
+    "captures": [
+      "data",
+      "variantFor",
+      "cam",
+      "vpWidth",
+      "vpHeight"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "0a4718623bf7410233b87bb99880e7839c837f464d237dafafe9c0a2be0d0d1d"
+  },
+  {
+    "name": "distanceToViewportCenter",
+    "group": "image-cache",
+    "sourceLine": 1161,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 6,
+    "captures": [
+      "vpWidth",
+      "vpHeight",
+      "cam"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "5938bf16685483f2aa9634b37c6f3aca8bace6c2139e1ce2caddcaa864958c47"
+  },
+  {
+    "name": "retainDecoded",
+    "group": "image-cache",
+    "sourceLine": 1171,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 8,
+    "captures": [
+      "decodedCache",
+      "MAX_DECODE_CACHE"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "73403e94e540cda589eed58984a98f7f4edcd4bcf72c96d3cc6a9ce635ea6988"
+  },
+  {
+    "name": "warmUrlToCache",
+    "group": "image-cache",
+    "sourceLine": 1182,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 4,
+    "captures": [
+      "decodedCache",
+      "decodeImage",
+      "retainDecoded"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "191f86705fbfc13cad60166e8db5d8c290180a3d6f1dac77392f0b3ad9a5c366"
+  },
+  {
+    "name": "warmBindingStandby",
+    "group": "image-cache",
+    "sourceLine": 1204,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 4,
+    "captures": [
+      "createLayerImage",
+      "theme",
+      "decodeImage",
+      "signal"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "b38e70d265d238fe8bb98baec1a613df1bc8cc045f505f263697fcf8c9326060"
+  },
+  {
+    "name": "prefetchDetailNeighbors",
+    "group": "image-cache",
+    "sourceLine": 1218,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 8,
+    "captures": [
+      "theme",
+      "sequence",
+      "data",
+      "warmUrlToCache",
+      "variantFor"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "2d166ad2e01f8845e9a60425227945a2871fabf24d73fbddf6309ab897d3c3bd"
+  },
+  {
+    "name": "runPostTask",
+    "group": "image-cache",
+    "sourceLine": 1230,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 0,
+    "captures": [],
+    "bindingWrites": [],
+    "sourceSHA256": "95cef5e44119e5369ac1f0b8d25e2a79786c7405412ed42930bcb99bb531d6bb"
+  },
+  {
+    "name": "cancelWarmup",
+    "group": "image-cache",
+    "sourceLine": 1243,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 5,
+    "captures": [
+      "warmTimer",
+      "warmRunId",
+      "warmTaskController"
+    ],
+    "bindingWrites": [
+      "warmTimer",
+      "warmRunId",
+      "warmTaskController"
+    ],
+    "sourceSHA256": "6c799da658c597d700bd544cfe02ef1cd4d77c6accd3a46d976bd2e18c1a3894"
+  },
+  {
+    "name": "scheduleOppositeThemeWarmup",
+    "group": "image-cache",
+    "sourceLine": 1251,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 7,
+    "captures": [
+      "signal",
+      "initialLoadSettled",
+      "cancelWarmup",
+      "warmTimer",
+      "startOppositeThemeWarmup"
+    ],
+    "bindingWrites": [
+      "warmTimer"
+    ],
+    "sourceSHA256": "b3132b11a5989d7d6044ef46cf8df0b899f7f0b0026d3d699de0c2dbecee1d06"
+  },
+  {
+    "name": "startOppositeThemeWarmup",
+    "group": "image-cache",
+    "sourceLine": 1261,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 13,
+    "captures": [
+      "warmRunId",
+      "theme",
+      "warmTaskController",
+      "imageBindings",
+      "isNodeInViewport",
+      "distanceToViewportCenter",
+      "signal",
+      "runPostTask",
+      "warmBindingStandby"
+    ],
+    "bindingWrites": [
+      "warmRunId",
+      "warmTaskController"
+    ],
+    "sourceSHA256": "0a35961e870605b748efbbc9fb5adf694fe3ab343cf689b7048be3f076160041"
+  },
+  {
+    "name": "escalateOppositeThemeWarmup",
+    "group": "image-cache",
+    "sourceLine": 1290,
+    "destination": "src/features/journey/runtime/modules/image-cache.js",
+    "status": "EXTRACTED",
+    "captureSites": 12,
+    "captures": [
+      "signal",
+      "theme",
+      "warmTaskController",
+      "imageBindings",
+      "isNodeInViewport",
+      "warmBindingStandby",
+      "detail",
+      "warmUrlToCache",
+      "variantFor",
+      "data"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "a8f5297fd93012e4af14a2f3c3d8049fcec399db6d989665f41e42e14c5ae539"
+  },
+  {
+    "name": "rebuildView",
+    "group": "branch-engine",
+    "sourceLine": 1606,
+    "destination": "src/features/journey/runtime/modules/branch-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 8,
+    "captures": [
+      "data",
+      "expanded",
+      "view"
+    ],
+    "bindingWrites": [
+      "view"
+    ],
+    "sourceSHA256": "38a7f4cc53722e6563ed35a719e1eb1dd5a0e5b30ccb311416b4977ebc371459"
+  },
+  {
+    "name": "toggleBranch",
+    "group": "branch-engine",
+    "sourceLine": 1614,
+    "destination": "src/features/journey/runtime/modules/branch-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 25,
+    "captures": [
+      "expanded",
+      "closeDetail",
+      "returnViews",
+      "cam",
+      "fitting",
+      "freshlyExpandedBranch",
+      "rebuildView",
+      "render",
+      "branchRegionRects",
+      "focusBounds",
+      "nodeEls",
+      "view",
+      "fitCanvas",
+      "flyTo"
+    ],
+    "bindingWrites": [
+      "freshlyExpandedBranch",
+      "fitting"
+    ],
+    "sourceSHA256": "b50aa4039ce0fd887dd2ef0bb9d6d0ca84ae900934430ac4fcb5d1146a96b8da"
+  },
+  {
+    "name": "branchButton",
+    "group": "branch-engine",
+    "sourceLine": 1646,
+    "destination": "src/features/journey/runtime/modules/branch-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 4,
+    "captures": [
+      "make",
+      "expanded",
+      "toggleBranch",
+      "icon"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "612b57c7e3da68333a4020b4052ad4e05d848d6c9b3e7e1dbd4c862d14975ed3"
+  },
+  {
+    "name": "openScreen",
+    "group": "detail-viewer",
+    "sourceLine": 1662,
+    "destination": "src/features/journey/runtime/modules/detail-viewer.js",
+    "status": "EXTRACTED",
+    "captureSites": 10,
+    "captures": [
+      "triggerFor",
+      "dialog",
+      "finishDetail",
+      "syncUrl",
+      "awaitingPop",
+      "queuedOpen",
+      "showDetail",
+      "page",
+      "detailURL"
+    ],
+    "bindingWrites": [
+      "queuedOpen"
+    ],
+    "sourceSHA256": "3cafb6bf2f4873b4a9baa8ff0d49b6b55743c12ed43bb65cfd08f4fee73f5fe2"
+  },
+  {
+    "name": "closeDetail",
+    "group": "detail-viewer",
+    "sourceLine": 1668,
+    "destination": "src/features/journey/runtime/modules/detail-viewer.js",
+    "status": "EXTRACTED",
+    "captureSites": 6,
+    "captures": [
+      "dialog",
+      "imageFrame",
+      "lastDetailRect",
+      "finishDetail"
+    ],
+    "bindingWrites": [
+      "lastDetailRect"
+    ],
+    "sourceSHA256": "cce4a546d9e249b7f77aa687dca704143798ef275daa2e2482931ae5cef25e02"
+  },
+  {
+    "name": "finishDetail",
+    "group": "detail-viewer",
+    "sourceLine": 1674,
+    "destination": "src/features/journey/runtime/modules/detail-viewer.js",
+    "status": "EXTRACTED",
+    "captureSites": 27,
+    "captures": [
+      "detail",
+      "lastDetailRect",
+      "fullImage",
+      "imageFrame",
+      "dialog",
+      "stopWheelMotion",
+      "resetDetailZoom",
+      "syncViewportMetrics",
+      "cam",
+      "vpWidth",
+      "vpHeight",
+      "stopMotion",
+      "commitCamera",
+      "animateDetailClose",
+      "syncUrl",
+      "page",
+      "awaitingPop",
+      "settleTimer",
+      "settleHistory",
+      "detailURL"
+    ],
+    "bindingWrites": [
+      "awaitingPop",
+      "settleTimer"
+    ],
+    "sourceSHA256": "99fb020dad51dcd3000e8a266271eef5e1784174ff2203125babb388226644a7"
+  },
+  {
+    "name": "showDetail",
+    "group": "detail-viewer",
+    "sourceLine": 1709,
+    "destination": "src/features/journey/runtime/modules/detail-viewer.js",
+    "status": "EXTRACTED",
+    "captureSites": 72,
+    "captures": [
+      "data",
+      "variantFor",
+      "dialog",
+      "cancelGesture",
+      "stopMotion",
+      "clearFlipGhost",
+      "syncViewportMetrics",
+      "detail",
+      "cam",
+      "vpWidth",
+      "vpHeight",
+      "resetDetailZoom",
+      "dialogTitle",
+      "dialogStatus",
+      "outlineItems",
+      "caption",
+      "make",
+      "sequence",
+      "prefetchDetailNeighbors",
+      "getActiveElement",
+      "previous",
+      "next",
+      "imageFrame",
+      "platformFor",
+      "setLqip",
+      "fullImage",
+      "dialogActions",
+      "branchButton",
+      "updateDetailScale",
+      "wheel",
+      "springWheelTo",
+      "animateDetailOpen",
+      "lastDetailRect",
+      "renderWheel",
+      "reducedMotion",
+      "EASE_OUT",
+      "options"
+    ],
+    "bindingWrites": [
+      "lastDetailRect"
+    ],
+    "sourceSHA256": "e863a153ace057f939ac4004e21254715f3111c3a0c2ed9ffa855b91b6c5b339"
+  },
+  {
+    "name": "switchDetail",
+    "group": "detail-viewer",
+    "sourceLine": 1774,
+    "destination": "src/features/journey/runtime/modules/detail-viewer.js",
+    "status": "EXTRACTED",
+    "captureSites": 19,
+    "captures": [
+      "dialog",
+      "detail",
+      "sequence",
+      "data",
+      "expanded",
+      "returnViews",
+      "fitting",
+      "resolveNode",
+      "triggerFor",
+      "showDetail",
+      "syncUrl",
+      "page",
+      "detailURL"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "3480295ccc8b6ab97783c301f9ff6213f0585a68c6b3f143883106d01b72c4c3"
+  },
+  {
+    "name": "cancelDetailPan",
+    "group": "detail-viewer",
+    "sourceLine": 2367,
+    "destination": "src/features/journey/runtime/modules/detail-viewer.js",
+    "status": "EXTRACTED",
+    "captureSites": 7,
+    "captures": [
+      "detailPan",
+      "imageFrame"
+    ],
+    "bindingWrites": [
+      "detailPan"
+    ],
+    "sourceSHA256": "f57b6580b079419e824890790da41129c019233acb8005affcb8b66352431226"
+  },
+  {
+    "name": "resetDetailZoom",
+    "group": "detail-viewer",
+    "sourceLine": 2374,
+    "destination": "src/features/journey/runtime/modules/detail-viewer.js",
+    "status": "EXTRACTED",
+    "captureSites": 5,
+    "captures": [
+      "cancelDetailPan",
+      "detailZoom",
+      "imageFrame",
+      "fullImage"
+    ],
+    "bindingWrites": [
+      "detailZoom"
+    ],
+    "sourceSHA256": "de508a6e44605a4d0e3d4404b06a007b36073eb255fc2cc84cd9f851e2a749e0"
+  },
+  {
+    "name": "zoomDetail",
+    "group": "detail-viewer",
+    "sourceLine": 2381,
+    "destination": "src/features/journey/runtime/modules/detail-viewer.js",
+    "status": "EXTRACTED",
+    "captureSites": 21,
+    "captures": [
+      "detailFlipActive",
+      "imageFrame",
+      "clamp",
+      "fullImage",
+      "detailZoom",
+      "detailWidth",
+      "resetDetailZoom"
+    ],
+    "bindingWrites": [
+      "detailFlipActive",
+      "detailWidth",
+      "detailZoom"
+    ],
+    "sourceSHA256": "e99c299ba26d720a3d5359b5de7180c40efb1a9c9f34c4bcb23e3c2d606bd5a9"
+  },
+  {
+    "name": "render",
+    "group": "graph-renderer",
+    "sourceLine": 1794,
+    "destination": "src/features/journey/runtime/modules/graph-renderer.js",
+    "status": "EXTRACTED",
+    "captureSites": 87,
+    "captures": [
+      "imageBindings",
+      "nodeEls",
+      "canvas",
+      "view",
+      "freshlyExpandedBranch",
+      "svg",
+      "connectorPath",
+      "make",
+      "data",
+      "variantFor",
+      "createLayerImage",
+      "theme",
+      "platformFor",
+      "restoreBindingLayers",
+      "openScreen",
+      "setLqip",
+      "expanded",
+      "toggleBranch",
+      "branchButton",
+      "reducedMotion",
+      "SPRING_SNAPPY",
+      "branchRegionRects",
+      "icon",
+      "EASE_OUT",
+      "commitCamera",
+      "initialLoadSettled",
+      "scheduleOppositeThemeWarmup",
+      "announcement"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "f283ec0c3bcccfb48955e267903dacad9ff1256f15c7584f4dd11252a1e831f5"
+  },
+  {
+    "name": "setTracedNode",
+    "group": "graph-renderer",
+    "sourceLine": 2225,
+    "destination": "src/features/journey/runtime/modules/graph-renderer.js",
+    "status": "EXTRACTED",
+    "captureSites": 5,
+    "captures": [
+      "tracedNodeId",
+      "canvas"
+    ],
+    "bindingWrites": [
+      "tracedNodeId"
+    ],
+    "sourceSHA256": "304621e84b59944120e21f9385a2e92db67e8d2888791eaa86470ea9577d6969"
+  },
+  {
+    "name": "settleHistory",
+    "group": "navigation",
+    "sourceLine": 1702,
+    "destination": "src/features/journey/runtime/modules/navigation.js",
+    "status": "EXTRACTED",
+    "captureSites": 4,
+    "captures": [
+      "awaitingPop",
+      "settleTimer",
+      "queuedOpen"
+    ],
+    "bindingWrites": [
+      "awaitingPop",
+      "queuedOpen"
+    ],
+    "sourceSHA256": "1890a2a2f92b6dc83e4f18690cbbc690d7272caa9c9036ed94bb8c176e233005"
+  },
+  {
+    "name": "resolveNode",
+    "group": "navigation",
+    "sourceLine": 1927,
+    "destination": "src/features/journey/runtime/modules/navigation.js",
+    "status": "EXTRACTED",
+    "captureSites": 7,
+    "captures": [
+      "data",
+      "expanded",
+      "rebuildView",
+      "render",
+      "view"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "276aa94312a3208101c2276bdef91597eb1a25a033a8a519cd13267d5d6eaeb0"
+  },
+  {
+    "name": "locateNode",
+    "group": "navigation",
+    "sourceLine": 1934,
+    "destination": "src/features/journey/runtime/modules/navigation.js",
+    "status": "EXTRACTED",
+    "captureSites": 4,
+    "captures": [
+      "fitting",
+      "flyTo",
+      "nodeEls",
+      "focusBounds"
+    ],
+    "bindingWrites": [
+      "fitting"
+    ],
+    "sourceSHA256": "2bf2e23311dc08119115b21e81d410ffd0b4cfbc721e73d694ccd6f542144822"
+  },
+  {
+    "name": "applyLocation",
+    "group": "navigation",
+    "sourceLine": 1941,
+    "destination": "src/features/journey/runtime/modules/navigation.js",
+    "status": "EXTRACTED",
+    "captureSites": 12,
+    "captures": [
+      "dialog",
+      "finishDetail",
+      "resolveNode",
+      "locatedID",
+      "closeDetail",
+      "locateNode",
+      "detailURL",
+      "detail",
+      "showDetail",
+      "triggerFor"
+    ],
+    "bindingWrites": [
+      "locatedID"
+    ],
+    "sourceSHA256": "9f63bab114d688cfc8f629306e26db1d81ed66339e29754048c07ef741b6b562"
+  },
+  {
+    "name": "recordSample",
+    "group": "gesture-engine",
+    "sourceLine": 1992,
+    "destination": "src/features/journey/runtime/modules/gesture-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 6,
+    "captures": [
+      "samples"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "8993c75e57f70c592b9601c6e0481303d4640c0f255c9f5102bb9b0ae436dfaf"
+  },
+  {
+    "name": "computeReleaseVelocity",
+    "group": "gesture-engine",
+    "sourceLine": 1999,
+    "destination": "src/features/journey/runtime/modules/gesture-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 15,
+    "captures": [
+      "samples",
+      "MAX_FLING_SPEED"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "5fed23eefa473df70e368d69040ce35aed80b34d7d235b3d906f5b9c3b5f498b"
+  },
+  {
+    "name": "releasePointer",
+    "group": "gesture-engine",
+    "sourceLine": 2024,
+    "destination": "src/features/journey/runtime/modules/gesture-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 2,
+    "captures": [
+      "viewport"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "a256ba4e1a714c2f9773732bb413b895a22f681f7f4d9c08e1ca1e567bf2d3d6"
+  },
+  {
+    "name": "cancelGesture",
+    "group": "gesture-engine",
+    "sourceLine": 2030,
+    "destination": "src/features/journey/runtime/modules/gesture-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 10,
+    "captures": [
+      "pointers",
+      "releasePointer",
+      "drag",
+      "pinch",
+      "samples",
+      "viewport",
+      "isOutOfBounds",
+      "motion",
+      "settleBoundsIfNeeded"
+    ],
+    "bindingWrites": [
+      "drag",
+      "pinch"
+    ],
+    "sourceSHA256": "e66046c584ba0aa312fe1ab44f6a25e2c47ce21c211964b2b5d5fefd6032291f"
+  },
+  {
+    "name": "beginSingleDrag",
+    "group": "gesture-engine",
+    "sourceLine": 2040,
+    "destination": "src/features/journey/runtime/modules/gesture-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 13,
+    "captures": [
+      "cameraBounds",
+      "cam",
+      "drag",
+      "invertRubber",
+      "vpWidth",
+      "vpHeight",
+      "samples",
+      "fitting",
+      "viewport"
+    ],
+    "bindingWrites": [
+      "drag",
+      "samples",
+      "fitting"
+    ],
+    "sourceSHA256": "f5b7faa5f06f74ef045c68dba4d1b6b54ab989181bb9cbef4490aea4c37990dc"
+  },
+  {
+    "name": "beginPinch",
+    "group": "gesture-engine",
+    "sourceLine": 2056,
+    "destination": "src/features/journey/runtime/modules/gesture-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 15,
+    "captures": [
+      "pointers",
+      "vpLeft",
+      "vpTop",
+      "drag",
+      "fitting",
+      "pinch",
+      "cam",
+      "samples",
+      "viewport"
+    ],
+    "bindingWrites": [
+      "drag",
+      "fitting",
+      "pinch",
+      "samples"
+    ],
+    "sourceSHA256": "5e607122e331f964c3744be7c3baab3adc5f6046a7dd8935ed3897f878705b78"
+  },
+  {
+    "name": "normalizeWheelDelta",
+    "group": "gesture-engine",
+    "sourceLine": 2484,
+    "destination": "src/features/journey/runtime/modules/gesture-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 2,
+    "captures": [
+      "vpWidth",
+      "vpHeight"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "f89df810d2b792f85ab3d4e6f4ef04562741bc9d32e3d014c1ab18dc685cb4b3"
+  },
+  {
+    "name": "zoomTarget",
+    "group": "gesture-engine",
+    "sourceLine": 2491,
+    "destination": "src/features/journey/runtime/modules/gesture-engine.js",
+    "status": "EXTRACTED",
+    "captureSites": 16,
+    "captures": [
+      "dialog",
+      "imageFrame",
+      "viewport",
+      "zoomDetail",
+      "detailZoom",
+      "syncViewportMetrics",
+      "vpLeft",
+      "vpTop",
+      "motion",
+      "cam",
+      "zoomAroundSpring",
+      "zoomAroundImmediate"
+    ],
+    "bindingWrites": [],
+    "sourceSHA256": "1351b331c1befb778d32b7ab7e34e7c509823df89bedc418184294f43c88b722"
+  },
+  {
+    "name": "destroy",
+    "group": "lifecycle",
+    "sourceLine": 2563,
+    "destination": "src/features/journey/runtime/modules/lifecycle.js",
+    "status": "EXTRACTED",
+    "captureSites": 22,
+    "captures": [
+      "ac",
+      "stopMotion",
+      "stopWheelMotion",
+      "clearFlipGhost",
+      "settleTimer",
+      "initialLoadCapTimer",
+      "skipActiveThemeTransition",
+      "cancelWarmup",
+      "decodedCache",
+      "themeHost",
+      "rafId",
+      "observers",
+      "dialog",
+      "paletteOverlay",
+      "root"
+    ],
+    "bindingWrites": [
+      "rafId"
+    ],
+    "sourceSHA256": "6e36d110c20a72a57b83705c6b0f7e95e365d9abdc87476301b8aff567c62022"
+  }
+]

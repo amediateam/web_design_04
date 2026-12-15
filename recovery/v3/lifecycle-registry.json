@@ -1,0 +1,940 @@
+{
+  "sites": [
+    {
+      "owner": {
+        "name": "make",
+        "line": 22
+      },
+      "line": 25,
+      "call": "element.addEventListener",
+      "argument": "key.slice(2).toLowerCase()"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 73,
+      "call": "root.classList.remove",
+      "argument": "'is-loading'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 75,
+      "call": "ac.abort"
+    },
+    {
+      "owner": {
+        "name": "switchBindingToTheme",
+        "line": 169
+      },
+      "line": 181,
+      "call": "nextImg.classList.remove",
+      "argument": "'is-standby'"
+    },
+    {
+      "owner": {
+        "name": "switchBindingToTheme",
+        "line": 169
+      },
+      "line": 185,
+      "call": "prevImg.classList.remove",
+      "argument": "'is-active'"
+    },
+    {
+      "owner": {
+        "name": "themeSwitch",
+        "line": 192
+      },
+      "line": 208,
+      "call": "group.addEventListener",
+      "argument": "'pointerenter'",
+      "options": "{passive:true}"
+    },
+    {
+      "owner": {
+        "name": "themeSwitch",
+        "line": 192
+      },
+      "line": 209,
+      "call": "group.addEventListener",
+      "argument": "'focusin'",
+      "options": "{passive:true}"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 292
+      },
+      "line": 292,
+      "call": "setTimeout",
+      "argument": "resolve"
+    },
+    {
+      "owner": {
+        "name": "swapLabel",
+        "line": 342
+      },
+      "line": 346,
+      "call": "requestAnimationFrame",
+      "argument": "() => status.classList.remove('is-swapping')"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 346
+      },
+      "line": 346,
+      "call": "status.classList.remove",
+      "argument": "'is-swapping'"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 348
+      },
+      "line": 349,
+      "call": "clearTimeout",
+      "argument": "button.timer"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 348
+      },
+      "line": 355,
+      "call": "setTimeout",
+      "argument": "() => swapLabel('Copy')"
+    },
+    {
+      "owner": {
+        "name": "finishInitialLoader",
+        "line": 378
+      },
+      "line": 381,
+      "call": "clearTimeout",
+      "argument": "initialLoadCapTimer"
+    },
+    {
+      "owner": {
+        "name": "finishInitialLoader",
+        "line": 378
+      },
+      "line": 384,
+      "call": "root.classList.remove",
+      "argument": "'is-loading'"
+    },
+    {
+      "owner": {
+        "name": "finishInitialLoader",
+        "line": 378
+      },
+      "line": 388,
+      "call": "loaderEl.remove"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 392
+      },
+      "line": 392,
+      "call": "loaderEl.remove"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 393
+      },
+      "line": 393,
+      "call": "loaderEl.remove"
+    },
+    {
+      "owner": {
+        "name": "trackInitialLoad",
+        "line": 395
+      },
+      "line": 408,
+      "call": "setTimeout",
+      "argument": "() => finishInitialLoader(false)"
+    },
+    {
+      "owner": {
+        "name": "trackInitialLoad",
+        "line": 395
+      },
+      "line": 418,
+      "call": "img.addEventListener",
+      "argument": "'load'",
+      "options": "{once:true}"
+    },
+    {
+      "owner": {
+        "name": "trackInitialLoad",
+        "line": 395
+      },
+      "line": 419,
+      "call": "img.addEventListener",
+      "argument": "'error'",
+      "options": "{once:true}"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 464,
+      "call": "dialog.addEventListener",
+      "argument": "'click'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 476,
+      "call": "detailResizeObs.observe",
+      "argument": "imageFrame"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 478,
+      "call": "fullImage.addEventListener",
+      "argument": "'load'"
+    },
+    {
+      "owner": {
+        "name": "stopWheelMotion",
+        "line": 599
+      },
+      "line": 602,
+      "call": "clearTimeout",
+      "argument": "wheel.snapTimer"
+    },
+    {
+      "owner": {
+        "name": "stopWheelMotion",
+        "line": 599
+      },
+      "line": 604,
+      "call": "cancelAnimationFrame",
+      "argument": "wheel.raf"
+    },
+    {
+      "owner": {
+        "name": "scheduleWheelFrame",
+        "line": 607
+      },
+      "line": 609,
+      "call": "requestAnimationFrame",
+      "argument": "stepWheel"
+    },
+    {
+      "owner": {
+        "name": "springWheelTo",
+        "line": 620
+      },
+      "line": 624,
+      "call": "clearTimeout",
+      "argument": "wheel.snapTimer"
+    },
+    {
+      "owner": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "line": 694,
+      "call": "clearTimeout",
+      "argument": "wheel.snapTimer"
+    },
+    {
+      "owner": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "line": 718,
+      "call": "setTimeout",
+      "argument": "() => {\n      wheel.snapTimer = 0;\n      const detent = clamp(Math.round(wheel.target), 0, maxWheelIndex());\n      wheel.target = "
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 733,
+      "call": "outline.addEventListener",
+      "argument": "'pointerdown'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 742,
+      "call": "outline.addEventListener",
+      "argument": "'pointermove'"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 742
+      },
+      "line": 745,
+      "call": "outline.classList.remove",
+      "argument": "'is-scrubbing'"
+    },
+    {
+      "owner": {
+        "name": "endWheelScrub",
+        "line": 766
+      },
+      "line": 773,
+      "call": "outline.classList.remove",
+      "argument": "'is-scrubbing'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 794,
+      "call": "outline.addEventListener",
+      "argument": "'pointerup'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 795,
+      "call": "outline.addEventListener",
+      "argument": "'pointercancel'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 796,
+      "call": "outline.addEventListener",
+      "argument": "'lostpointercapture'"
+    },
+    {
+      "owner": {
+        "name": "clearFlipGhost",
+        "line": 804
+      },
+      "line": 806,
+      "call": "el.remove"
+    },
+    {
+      "owner": {
+        "name": "cleanup",
+        "line": 879
+      },
+      "line": 881,
+      "call": "veil.remove"
+    },
+    {
+      "owner": {
+        "name": "cleanup",
+        "line": 879
+      },
+      "line": 881,
+      "call": "ghost.remove"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1005,
+      "call": "minimap.addEventListener",
+      "argument": "'pointerdown'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1013,
+      "call": "minimap.addEventListener",
+      "argument": "'pointermove'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1025,
+      "call": "minimap.addEventListener",
+      "argument": "'pointerup'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1026,
+      "call": "minimap.addEventListener",
+      "argument": "'pointercancel'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1027,
+      "call": "minimap.addEventListener",
+      "argument": "'lostpointercapture'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1127,
+      "call": "paletteOverlay.addEventListener",
+      "argument": "'click'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1128,
+      "call": "paletteInput.addEventListener",
+      "argument": "'input'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1129,
+      "call": "paletteInput.addEventListener",
+      "argument": "'keydown'"
+    },
+    {
+      "owner": {
+        "name": "retainDecoded",
+        "line": 1171
+      },
+      "line": 1177,
+      "call": "oldest?.bitmap?.close"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 1193
+      },
+      "line": 1196,
+      "call": "bitmap.close"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 1235
+      },
+      "line": 1235,
+      "call": "setTimeout",
+      "argument": "cb"
+    },
+    {
+      "owner": {
+        "name": "cancelWarmup",
+        "line": 1243
+      },
+      "line": 1244,
+      "call": "clearTimeout",
+      "argument": "warmTimer"
+    },
+    {
+      "owner": {
+        "name": "cancelWarmup",
+        "line": 1243
+      },
+      "line": 1247,
+      "call": "warmTaskController?.abort"
+    },
+    {
+      "owner": {
+        "name": "scheduleOppositeThemeWarmup",
+        "line": 1251
+      },
+      "line": 1254,
+      "call": "setTimeout",
+      "argument": "() => {\n      warmTimer = 0;\n      if (signal.aborted) return;\n      startOppositeThemeWarmup('background');\n    }"
+    },
+    {
+      "owner": {
+        "name": "stopMotion",
+        "line": 1312
+      },
+      "line": 1314,
+      "call": "clearTimeout",
+      "argument": "wheelSettleTimer"
+    },
+    {
+      "owner": {
+        "name": "scheduleFrame",
+        "line": 1318
+      },
+      "line": 1320,
+      "call": "requestAnimationFrame",
+      "argument": "onFrame"
+    },
+    {
+      "owner": {
+        "name": "scheduleWheelSettle",
+        "line": 1557
+      },
+      "line": 1558,
+      "call": "clearTimeout",
+      "argument": "wheelSettleTimer"
+    },
+    {
+      "owner": {
+        "name": "scheduleWheelSettle",
+        "line": 1557
+      },
+      "line": 1559,
+      "call": "setTimeout",
+      "argument": "() => {\n      wheelSettleTimer = 0;\n      if (pointers.size === 0 && !motion) {\n        if (isOutOfBounds()) settleBoundsIfNeeded("
+    },
+    {
+      "owner": {
+        "name": "closeDetail",
+        "line": 1668
+      },
+      "line": 1671,
+      "call": "dialog.close"
+    },
+    {
+      "owner": {
+        "name": "finishDetail",
+        "line": 1674
+      },
+      "line": 1699,
+      "call": "setTimeout",
+      "argument": "settleHistory"
+    },
+    {
+      "owner": {
+        "name": "settleHistory",
+        "line": 1702
+      },
+      "line": 1703,
+      "call": "clearTimeout",
+      "argument": "settleTimer"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1708,
+      "call": "dialog.addEventListener",
+      "argument": "'close'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1962,
+      "call": "zoomOut.addEventListener",
+      "argument": "'click'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1967,
+      "call": "zoomIn.addEventListener",
+      "argument": "'click'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1972,
+      "call": "fit.addEventListener",
+      "argument": "'click'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1978,
+      "call": "vpResizeObs.observe",
+      "argument": "viewport"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 1980,
+      "call": "window.addEventListener",
+      "argument": "'resize'",
+      "options": "{passive:true, signal}"
+    },
+    {
+      "owner": {
+        "name": "cancelGesture",
+        "line": 2030
+      },
+      "line": 2036,
+      "call": "viewport.classList.remove",
+      "argument": "'is-panning'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2078,
+      "call": "viewport.addEventListener",
+      "argument": "'pointerdown'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2111,
+      "call": "viewport.addEventListener",
+      "argument": "'pointermove'"
+    },
+    {
+      "owner": {
+        "name": "endPointer",
+        "line": 2161
+      },
+      "line": 2180,
+      "call": "viewport.classList.remove",
+      "argument": "'is-panning'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2188,
+      "call": "window.addEventListener",
+      "argument": "'pointerup'",
+      "options": "{capture:true, signal}"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2189,
+      "call": "window.addEventListener",
+      "argument": "'pointercancel'",
+      "options": "{capture:true, signal}"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2190,
+      "call": "viewport.addEventListener",
+      "argument": "'lostpointercapture'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2191,
+      "call": "window.addEventListener",
+      "argument": "'blur'",
+      "options": "{signal}"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 2191
+      },
+      "line": 2193,
+      "call": "viewport.classList.remove",
+      "argument": "'is-space-pan'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2197,
+      "call": "window.addEventListener",
+      "argument": "'pagehide'",
+      "options": "{signal}"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2199,
+      "call": "viewport.addEventListener",
+      "argument": "'click'",
+      "options": "true"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2205,
+      "call": "viewport.addEventListener",
+      "argument": "'dblclick'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2251,
+      "call": "canvas.addEventListener",
+      "argument": "'pointerover'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2258,
+      "call": "canvas.addEventListener",
+      "argument": "'pointerleave'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2268,
+      "call": "window.addEventListener",
+      "argument": "'keydown'",
+      "options": "{signal}"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2356,
+      "call": "window.addEventListener",
+      "argument": "'keyup'",
+      "options": "{signal}"
+    },
+    {
+      "owner": {
+        "name": "anonymous",
+        "line": 2356
+      },
+      "line": 2359,
+      "call": "viewport.classList.remove",
+      "argument": "'is-space-pan'"
+    },
+    {
+      "owner": {
+        "name": "cancelDetailPan",
+        "line": 2367
+      },
+      "line": 2372,
+      "call": "imageFrame.classList.remove",
+      "argument": "'is-panning'"
+    },
+    {
+      "owner": {
+        "name": "resetDetailZoom",
+        "line": 2374
+      },
+      "line": 2377,
+      "call": "imageFrame.classList.remove",
+      "argument": "'is-zoomed'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2404,
+      "call": "imageFrame.addEventListener",
+      "argument": "'dblclick'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2410,
+      "call": "imageFrame.addEventListener",
+      "argument": "'pointerdown'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2420,
+      "call": "imageFrame.addEventListener",
+      "argument": "'pointermove'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2477,
+      "call": "imageFrame.addEventListener",
+      "argument": "'pointerup'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2478,
+      "call": "imageFrame.addEventListener",
+      "argument": "'pointercancel'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2479,
+      "call": "imageFrame.addEventListener",
+      "argument": "'lostpointercapture'"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2506,
+      "call": "window.addEventListener",
+      "argument": "'wheel'",
+      "options": "{passive:false, signal}"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2549,
+      "call": "window.addEventListener",
+      "argument": "type",
+      "options": "{passive:false, signal}"
+    },
+    {
+      "owner": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "line": 2558,
+      "call": "window.addEventListener",
+      "argument": "'popstate'",
+      "options": "{signal}"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2564,
+      "call": "ac.abort"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2568,
+      "call": "clearTimeout",
+      "argument": "settleTimer"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2569,
+      "call": "clearTimeout",
+      "argument": "initialLoadCapTimer"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2572,
+      "call": "rec.bitmap?.close"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2575,
+      "call": "cancelAnimationFrame",
+      "argument": "rafId"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2576,
+      "call": "obs.disconnect"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2578,
+      "call": "dialog.close"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2579,
+      "call": "dialog.remove"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2580,
+      "call": "paletteOverlay.remove"
+    },
+    {
+      "owner": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "line": 2582,
+      "call": "root.classList.remove",
+      "argument": "'ujr-root'",
+      "options": "'is-loading'"
+    }
+  ],
+  "note": "Static call-site registry; not proof of leak-free behavior."
+}

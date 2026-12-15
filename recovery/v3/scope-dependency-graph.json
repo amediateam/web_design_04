@@ -1,0 +1,5345 @@
+{
+  "definition": "TypeScript checker resolved identifier call sites, including local callbacks; member calls not included. Target line identifies binding, not runtime dispatch.",
+  "edges": [
+    {
+      "from": {
+        "name": "icon",
+        "line": 52
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 54,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 55
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 55,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 74,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 88,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 89,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "icon",
+      "targetLine": 52,
+      "line": 89,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 90,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "icon",
+      "targetLine": 52,
+      "line": 90,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 91,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "icon",
+      "targetLine": 52,
+      "line": 91,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 92,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 93,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 95,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "done",
+        "line": 117
+      },
+      "to": "resolve",
+      "targetLine": 115,
+      "line": 117,
+      "targetKind": "Parameter"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 118
+      },
+      "to": "prevLoad",
+      "targetLine": 116,
+      "line": 118,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 118
+      },
+      "to": "done",
+      "targetLine": 117,
+      "line": 118,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 119
+      },
+      "to": "prevErr",
+      "targetLine": 116,
+      "line": 119,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 119
+      },
+      "to": "done",
+      "targetLine": 117,
+      "line": 119,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "createLayerImage",
+        "line": 122
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 124,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "createLayerImage",
+        "line": 122
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 125,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 141
+      },
+      "to": "reveal",
+      "targetLine": 139,
+      "line": 142,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 141
+      },
+      "to": "markBindingFailed",
+      "targetLine": 153,
+      "line": 143,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 146
+      },
+      "to": "markBindingFailed",
+      "targetLine": 153,
+      "line": 147,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "switchBindingToTheme",
+        "line": 169
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 171,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "switchBindingToTheme",
+        "line": 169
+      },
+      "to": "setLqip",
+      "targetLine": 106,
+      "line": 172,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "switchBindingToTheme",
+        "line": 169
+      },
+      "to": "createLayerImage",
+      "targetLine": 122,
+      "line": 173,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "switchBindingToTheme",
+        "line": 169
+      },
+      "to": "isNodeInViewport",
+      "targetLine": 1146,
+      "line": 173,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "switchBindingToTheme",
+        "line": 169
+      },
+      "to": "restoreBindingLayers",
+      "targetLine": 160,
+      "line": 176,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "option",
+        "line": 193
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 194,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 200
+      },
+      "to": "setTheme",
+      "targetLine": 250,
+      "line": 200,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "option",
+        "line": 193
+      },
+      "to": "icon",
+      "targetLine": 52,
+      "line": 201,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "themeSwitch",
+        "line": 192
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 205,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "themeSwitch",
+        "line": 192
+      },
+      "to": "option",
+      "targetLine": 193,
+      "line": 206,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "themeSwitch",
+        "line": 192
+      },
+      "to": "option",
+      "targetLine": 193,
+      "line": 206,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "escalate",
+        "line": 207
+      },
+      "to": "escalateOppositeThemeWarmup",
+      "targetLine": 1290,
+      "line": 207,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyTheme",
+        "line": 212
+      },
+      "to": "switchBindingToTheme",
+      "targetLine": 169,
+      "line": 218,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyTheme",
+        "line": 212
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 220,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyTheme",
+        "line": 212
+      },
+      "to": "setLqip",
+      "targetLine": 106,
+      "line": 221,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyTheme",
+        "line": 212
+      },
+      "to": "drawMinimap",
+      "targetLine": 921,
+      "line": 225,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyTheme",
+        "line": 212
+      },
+      "to": "scheduleOppositeThemeWarmup",
+      "targetLine": 1251,
+      "line": 228,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "setTheme",
+        "line": 250
+      },
+      "to": "skipActiveThemeTransition",
+      "targetLine": 233,
+      "line": 254,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "setTheme",
+        "line": 250
+      },
+      "to": "applyTheme",
+      "targetLine": 212,
+      "line": 257,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "setTheme",
+        "line": 250
+      },
+      "to": "animateThemeIcon",
+      "targetLine": 239,
+      "line": 260,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "setTheme",
+        "line": 250
+      },
+      "to": "applyTheme",
+      "targetLine": 212,
+      "line": 265,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "decodeBarrier",
+        "line": 278
+      },
+      "to": "isNodeInViewport",
+      "targetLine": 1146,
+      "line": 281,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "decodeBarrier",
+        "line": 278
+      },
+      "to": "createLayerImage",
+      "targetLine": 122,
+      "line": 282,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "decodeBarrier",
+        "line": 278
+      },
+      "to": "decodeImage",
+      "targetLine": 111,
+      "line": 283,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "decodeBarrier",
+        "line": 278
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 286,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "decodeBarrier",
+        "line": 278
+      },
+      "to": "warmUrlToCache",
+      "targetLine": 1182,
+      "line": 287,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "runUpdate",
+        "line": 302
+      },
+      "to": "decodeBarrier",
+      "targetLine": 278,
+      "line": 304,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "runUpdate",
+        "line": 302
+      },
+      "to": "applyTheme",
+      "targetLine": 212,
+      "line": 307,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "setTheme",
+        "line": 250
+      },
+      "to": "cleanupVt",
+      "targetLine": 296,
+      "line": 323,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "setTheme",
+        "line": 250
+      },
+      "to": "applyTheme",
+      "targetLine": 212,
+      "line": 324,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 339,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 340
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 341,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 340
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 348,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 348
+      },
+      "to": "swapLabel",
+      "targetLine": 342,
+      "line": 353,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 355
+      },
+      "to": "swapLabel",
+      "targetLine": 342,
+      "line": 355,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 340
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 356,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 360,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "themeSwitch",
+      "targetLine": 192,
+      "line": 362,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 363,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 363,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 363,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 363,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 364,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 365,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 366,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 367,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 368,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 368,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 370,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 371,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 372,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 373,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 374,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "finishInitialLoader",
+        "line": 378
+      },
+      "to": "scheduleOppositeThemeWarmup",
+      "targetLine": 1251,
+      "line": 386,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "trackInitialLoad",
+        "line": 395
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 396,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 398
+      },
+      "to": "isNodeInViewport",
+      "targetLine": 1146,
+      "line": 398,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "trackInitialLoad",
+        "line": 395
+      },
+      "to": "finishInitialLoader",
+      "targetLine": 378,
+      "line": 403,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "trackInitialLoad",
+        "line": 395
+      },
+      "to": "finishInitialLoader",
+      "targetLine": 378,
+      "line": 405,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 408
+      },
+      "to": "finishInitialLoader",
+      "targetLine": 378,
+      "line": 408,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "update",
+        "line": 409
+      },
+      "to": "finishInitialLoader",
+      "targetLine": 378,
+      "line": 412,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "trackInitialLoad",
+        "line": 395
+      },
+      "to": "update",
+      "targetLine": 409,
+      "line": 414,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "onDone",
+        "line": 417
+      },
+      "to": "update",
+      "targetLine": 409,
+      "line": 417,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 430,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 431,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 432,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 434,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 435,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 436,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 437,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 445
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 445,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 445
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 446,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 446
+      },
+      "to": "switchDetail",
+      "targetLine": 1774,
+      "line": 448,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 450,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 451,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "step",
+        "line": 452
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 453,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "step",
+        "line": 452
+      },
+      "to": "icon",
+      "targetLine": 52,
+      "line": 453,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "step",
+        "line": 452
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 453,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "step",
+        "line": 452
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 454,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 454
+      },
+      "to": "switchDetail",
+      "targetLine": 1774,
+      "line": 456,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "step",
+      "targetLine": 452,
+      "line": 459,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "step",
+      "targetLine": 452,
+      "line": 459,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 460,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 461,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 462,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 464
+      },
+      "to": "closeDetail",
+      "targetLine": 1668,
+      "line": 466,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 518,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyRubber",
+        "line": 543
+      },
+      "to": "rubberBand",
+      "targetLine": 534,
+      "line": 544,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyRubber",
+        "line": 543
+      },
+      "to": "rubberBand",
+      "targetLine": 534,
+      "line": 545,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "invertRubber",
+        "line": 548
+      },
+      "to": "unrubberBand",
+      "targetLine": 538,
+      "line": 549,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "invertRubber",
+        "line": 548
+      },
+      "to": "unrubberBand",
+      "targetLine": 538,
+      "line": 550,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "syncDetailToWheelIndex",
+        "line": 612
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 613,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "syncDetailToWheelIndex",
+        "line": 612
+      },
+      "to": "maxWheelIndex",
+      "targetLine": 582,
+      "line": 613,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "syncDetailToWheelIndex",
+        "line": 612
+      },
+      "to": "switchDetail",
+      "targetLine": 1774,
+      "line": 616,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "springWheelTo",
+        "line": 620
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 621,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "springWheelTo",
+        "line": 620
+      },
+      "to": "maxWheelIndex",
+      "targetLine": 582,
+      "line": 621,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "springWheelTo",
+        "line": 620
+      },
+      "to": "stopWheelMotion",
+      "targetLine": 599,
+      "line": 627,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "springWheelTo",
+        "line": 620
+      },
+      "to": "renderWheel",
+      "targetLine": 584,
+      "line": 630,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "springWheelTo",
+        "line": 620
+      },
+      "to": "scheduleWheelFrame",
+      "targetLine": 607,
+      "line": 638,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 644,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "maxWheelIndex",
+      "targetLine": 582,
+      "line": 646,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 652,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "syncDetailToWheelIndex",
+      "targetLine": 612,
+      "line": 662,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 664,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "syncDetailToWheelIndex",
+      "targetLine": 612,
+      "line": 665,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "renderWheel",
+      "targetLine": 584,
+      "line": 673,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "scheduleWheelFrame",
+      "targetLine": 607,
+      "line": 674,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "syncDetailToWheelIndex",
+      "targetLine": 612,
+      "line": 682,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "renderWheel",
+      "targetLine": 584,
+      "line": 688,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepWheel",
+        "line": 641
+      },
+      "to": "scheduleWheelFrame",
+      "targetLine": 607,
+      "line": 689,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "to": "maxWheelIndex",
+      "targetLine": 582,
+      "line": 695,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 698,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "to": "rubberBand",
+      "targetLine": 534,
+      "line": 700,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "to": "rubberBand",
+      "targetLine": 534,
+      "line": 701,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 704,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "to": "syncDetailToWheelIndex",
+      "targetLine": 612,
+      "line": 707,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "to": "renderWheel",
+      "targetLine": 584,
+      "line": 708,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "scrubWheelBy",
+        "line": 693
+      },
+      "to": "scheduleWheelFrame",
+      "targetLine": 607,
+      "line": 717,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 718
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 720,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 718
+      },
+      "to": "maxWheelIndex",
+      "targetLine": 582,
+      "line": 720,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 718
+      },
+      "to": "scheduleWheelFrame",
+      "targetLine": 607,
+      "line": 728,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 733
+      },
+      "to": "stopWheelMotion",
+      "targetLine": 599,
+      "line": 735,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 733
+      },
+      "to": "maxWheelIndex",
+      "targetLine": 582,
+      "line": 737,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 733
+      },
+      "to": "unrubberBand",
+      "targetLine": 538,
+      "line": 738,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 733
+      },
+      "to": "unrubberBand",
+      "targetLine": 538,
+      "line": 738,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 742
+      },
+      "to": "maxWheelIndex",
+      "targetLine": 582,
+      "line": 756,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 742
+      },
+      "to": "rubberBand",
+      "targetLine": 534,
+      "line": 757,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 742
+      },
+      "to": "rubberBand",
+      "targetLine": 534,
+      "line": 758,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 742
+      },
+      "to": "syncDetailToWheelIndex",
+      "targetLine": 612,
+      "line": 763,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 742
+      },
+      "to": "renderWheel",
+      "targetLine": 584,
+      "line": 764,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endWheelScrub",
+        "line": 766
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 780,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "endWheelScrub",
+        "line": 766
+      },
+      "to": "scheduleWheelFrame",
+      "targetLine": 607,
+      "line": 787,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endWheelScrub",
+        "line": 766
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 789,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "endWheelScrub",
+        "line": 766
+      },
+      "to": "maxWheelIndex",
+      "targetLine": 582,
+      "line": 789,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endWheelScrub",
+        "line": 766
+      },
+      "to": "syncDetailToWheelIndex",
+      "targetLine": 612,
+      "line": 790,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endWheelScrub",
+        "line": 766
+      },
+      "to": "springWheelTo",
+      "targetLine": 620,
+      "line": 791,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailOpen",
+        "line": 810
+      },
+      "to": "clearFlipGhost",
+      "targetLine": 804,
+      "line": 811,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailOpen",
+        "line": 810
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 828,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailOpen",
+        "line": 810
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 829,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "done",
+        "line": 835
+      },
+      "to": "updateDetailScale",
+      "targetLine": 469,
+      "line": 835,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailClose",
+        "line": 846
+      },
+      "to": "clearFlipGhost",
+      "targetLine": 804,
+      "line": 847,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailClose",
+        "line": 846
+      },
+      "to": "triggerFor",
+      "targetLine": 1661,
+      "line": 849,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailClose",
+        "line": 846
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 853,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailClose",
+        "line": 846
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 854,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailClose",
+        "line": 846
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 854,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailClose",
+        "line": 846
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 866,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "animateDetailClose",
+        "line": 846
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 867,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "commitCamera",
+        "line": 891
+      },
+      "to": "drawMinimap",
+      "targetLine": 921,
+      "line": 905,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "drawMinimap",
+        "line": 921
+      },
+      "to": "updateMinimapVisibility",
+      "targetLine": 916,
+      "line": 923,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "drawMinimap",
+        "line": 921
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 967,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "panToMinimapPoint",
+        "line": 991
+      },
+      "to": "cameraBounds",
+      "targetLine": 520,
+      "line": 998,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "panToMinimapPoint",
+        "line": 991
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 999,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "panToMinimapPoint",
+        "line": 991
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1000,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "panToMinimapPoint",
+        "line": 991
+      },
+      "to": "flyTo",
+      "targetLine": 1452,
+      "line": 1001,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "panToMinimapPoint",
+        "line": 991
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 1002,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "panToMinimapPoint",
+        "line": 991
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1002,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1005
+      },
+      "to": "panToMinimapPoint",
+      "targetLine": 991,
+      "line": 1011,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1013
+      },
+      "to": "panToMinimapPoint",
+      "targetLine": 991,
+      "line": 1017,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endMinimapScrub",
+        "line": 1019
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1023,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1032,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1033,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1034,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1035,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1035,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1037,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1054
+      },
+      "to": "fitCanvas",
+      "targetLine": 1585,
+      "line": 1054,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1055
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 1055,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1055
+      },
+      "to": "flyTo",
+      "targetLine": 1452,
+      "line": 1055,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1056
+      },
+      "to": "setTheme",
+      "targetLine": 250,
+      "line": 1056,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1057
+      },
+      "to": "drawMinimap",
+      "targetLine": 921,
+      "line": 1057,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "renderPalette",
+        "line": 1065
+      },
+      "to": "paletteEntries",
+      "targetLine": 1042,
+      "line": 1067,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1068
+      },
+      "to": "fuzzyScore",
+      "targetLine": 3,
+      "line": 1068,
+      "targetKind": "ImportSpecifier"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1068
+      },
+      "to": "fuzzyScore",
+      "targetLine": 3,
+      "line": 1068,
+      "targetKind": "ImportSpecifier"
+    },
+    {
+      "from": {
+        "name": "renderPalette",
+        "line": 1065
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1073,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "renderPalette",
+        "line": 1065
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1075,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1078
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1079,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1079
+      },
+      "to": "updatePaletteSelection",
+      "targetLine": 1085,
+      "line": 1079,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1079
+      },
+      "to": "executePaletteItem",
+      "targetLine": 1117,
+      "line": 1079,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1078
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1080,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1078
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1080,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1078
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1081,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "openPalette",
+        "line": 1091
+      },
+      "to": "getActiveElement",
+      "targetLine": 15,
+      "line": 1093,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "openPalette",
+        "line": 1091
+      },
+      "to": "renderPalette",
+      "targetLine": 1065,
+      "line": 1098,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "executePaletteItem",
+        "line": 1117
+      },
+      "to": "closePalette",
+      "targetLine": 1109,
+      "line": 1118,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "executePaletteItem",
+        "line": 1117
+      },
+      "to": "resolveNode",
+      "targetLine": 1927,
+      "line": 1120,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "executePaletteItem",
+        "line": 1117
+      },
+      "to": "openScreen",
+      "targetLine": 1662,
+      "line": 1122,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "executePaletteItem",
+        "line": 1117
+      },
+      "to": "locateNode",
+      "targetLine": 1934,
+      "line": 1123,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1127
+      },
+      "to": "closePalette",
+      "targetLine": 1109,
+      "line": 1127,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1128
+      },
+      "to": "renderPalette",
+      "targetLine": 1065,
+      "line": 1128,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1129
+      },
+      "to": "closePalette",
+      "targetLine": 1109,
+      "line": 1130,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1129
+      },
+      "to": "updatePaletteSelection",
+      "targetLine": 1085,
+      "line": 1131,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1129
+      },
+      "to": "updatePaletteSelection",
+      "targetLine": 1085,
+      "line": 1132,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1129
+      },
+      "to": "executePaletteItem",
+      "targetLine": 1117,
+      "line": 1133,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "isNodeInViewport",
+        "line": 1146
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 1150,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "warmUrlToCache",
+        "line": 1182
+      },
+      "to": "decodeImage",
+      "targetLine": 111,
+      "line": 1190,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "warmUrlToCache",
+        "line": 1182
+      },
+      "to": "retainDecoded",
+      "targetLine": 1171,
+      "line": 1200,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "warmBindingStandby",
+        "line": 1204
+      },
+      "to": "createLayerImage",
+      "targetLine": 122,
+      "line": 1208,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "warmBindingStandby",
+        "line": 1204
+      },
+      "to": "decodeImage",
+      "targetLine": 111,
+      "line": 1209,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "prefetchDetailNeighbors",
+        "line": 1218
+      },
+      "to": "warmUrlToCache",
+      "targetLine": 1182,
+      "line": 1225,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "prefetchDetailNeighbors",
+        "line": 1218
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 1225,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "prefetchDetailNeighbors",
+        "line": 1218
+      },
+      "to": "warmUrlToCache",
+      "targetLine": 1182,
+      "line": 1226,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "prefetchDetailNeighbors",
+        "line": 1218
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 1226,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1234
+      },
+      "to": "sched",
+      "targetLine": 1235,
+      "line": 1236,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1236
+      },
+      "to": "fn",
+      "targetLine": 1230,
+      "line": 1237,
+      "targetKind": "Parameter"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1236
+      },
+      "to": "resolve",
+      "targetLine": 1234,
+      "line": 1238,
+      "targetKind": "Parameter"
+    },
+    {
+      "from": {
+        "name": "scheduleOppositeThemeWarmup",
+        "line": 1251
+      },
+      "to": "cancelWarmup",
+      "targetLine": 1243,
+      "line": 1253,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1254
+      },
+      "to": "startOppositeThemeWarmup",
+      "targetLine": 1261,
+      "line": 1257,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1271
+      },
+      "to": "isNodeInViewport",
+      "targetLine": 1146,
+      "line": 1271,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1271
+      },
+      "to": "distanceToViewportCenter",
+      "targetLine": 1161,
+      "line": 1271,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "pump",
+        "line": 1275
+      },
+      "to": "runPostTask",
+      "targetLine": 1230,
+      "line": 1280,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1282
+      },
+      "to": "warmBindingStandby",
+      "targetLine": 1204,
+      "line": 1283,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1280
+      },
+      "to": "pump",
+      "targetLine": 1275,
+      "line": 1284,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "startOppositeThemeWarmup",
+        "line": 1261
+      },
+      "to": "pump",
+      "targetLine": 1275,
+      "line": 1287,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "escalateOppositeThemeWarmup",
+        "line": 1290
+      },
+      "to": "isNodeInViewport",
+      "targetLine": 1146,
+      "line": 1299,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "escalateOppositeThemeWarmup",
+        "line": 1290
+      },
+      "to": "warmBindingStandby",
+      "targetLine": 1204,
+      "line": 1300,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "escalateOppositeThemeWarmup",
+        "line": 1290
+      },
+      "to": "warmUrlToCache",
+      "targetLine": 1182,
+      "line": 1304,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "escalateOppositeThemeWarmup",
+        "line": 1290
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 1304,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "onFrame",
+        "line": 1323
+      },
+      "to": "stepMotion",
+      "targetLine": 1332,
+      "line": 1326,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "onFrame",
+        "line": 1323
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1327,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "onFrame",
+        "line": 1323
+      },
+      "to": "scheduleFrame",
+      "targetLine": 1318,
+      "line": 1328,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1356,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1362,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "cameraBounds",
+      "targetLine": 520,
+      "line": 1366,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "stepSpring",
+      "targetLine": 2,
+      "line": 1373,
+      "targetKind": "ImportSpecifier"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1373,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "stepSpring",
+      "targetLine": 2,
+      "line": 1379,
+      "targetKind": "ImportSpecifier"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1379,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1385,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1386,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1388,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1389,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "stepSpring",
+      "targetLine": 2,
+      "line": 1398,
+      "targetKind": "ImportSpecifier"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1400,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1404,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "settleBoundsIfNeeded",
+      "targetLine": 1428,
+      "line": 1408,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "stepSpring",
+      "targetLine": 2,
+      "line": 1412,
+      "targetKind": "ImportSpecifier"
+    },
+    {
+      "from": {
+        "name": "stepMotion",
+        "line": 1332
+      },
+      "to": "stepSpring",
+      "targetLine": 2,
+      "line": 1413,
+      "targetKind": "ImportSpecifier"
+    },
+    {
+      "from": {
+        "name": "isOutOfBounds",
+        "line": 1423
+      },
+      "to": "cameraBounds",
+      "targetLine": 520,
+      "line": 1424,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "settleBoundsIfNeeded",
+        "line": 1428
+      },
+      "to": "isOutOfBounds",
+      "targetLine": 1423,
+      "line": 1429,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "settleBoundsIfNeeded",
+        "line": 1428
+      },
+      "to": "cameraBounds",
+      "targetLine": 520,
+      "line": 1431,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "settleBoundsIfNeeded",
+        "line": 1428
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1432,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "settleBoundsIfNeeded",
+        "line": 1428
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1433,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "settleBoundsIfNeeded",
+        "line": 1428
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1434,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "settleBoundsIfNeeded",
+        "line": 1428
+      },
+      "to": "scheduleFrame",
+      "targetLine": 1318,
+      "line": 1438,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "startInertia",
+        "line": 1441
+      },
+      "to": "settleBoundsIfNeeded",
+      "targetLine": 1428,
+      "line": 1443,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "startInertia",
+        "line": 1441
+      },
+      "to": "isOutOfBounds",
+      "targetLine": 1423,
+      "line": 1446,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "startInertia",
+        "line": 1441
+      },
+      "to": "scheduleFrame",
+      "targetLine": 1318,
+      "line": 1448,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "flyTo",
+        "line": 1452
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 1453,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "flyTo",
+        "line": 1452
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 1454,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "flyTo",
+        "line": 1452
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1455,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "flyTo",
+        "line": 1452
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1459,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "flyTo",
+        "line": 1452
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1480,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "flyTo",
+        "line": 1452
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1492,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "flyTo",
+        "line": 1452
+      },
+      "to": "scheduleFrame",
+      "targetLine": 1318,
+      "line": 1496,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "springPanBy",
+        "line": 1499
+      },
+      "to": "cameraBounds",
+      "targetLine": 520,
+      "line": 1501,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "springPanBy",
+        "line": 1499
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1504,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "springPanBy",
+        "line": 1499
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1505,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "springPanBy",
+        "line": 1499
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 1507,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "springPanBy",
+        "line": 1499
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1509,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "springPanBy",
+        "line": 1499
+      },
+      "to": "scheduleFrame",
+      "targetLine": 1318,
+      "line": 1515,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundSpring",
+        "line": 1518
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1520,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundSpring",
+        "line": 1518
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1521,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundSpring",
+        "line": 1518
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1522,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundSpring",
+        "line": 1518
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 1526,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundSpring",
+        "line": 1518
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1530,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundSpring",
+        "line": 1518
+      },
+      "to": "scheduleFrame",
+      "targetLine": 1318,
+      "line": 1540,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundImmediate",
+        "line": 1543
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 1545,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundImmediate",
+        "line": 1543
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1546,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundImmediate",
+        "line": 1543
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1547,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundImmediate",
+        "line": 1543
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1550,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundImmediate",
+        "line": 1543
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1553,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomAroundImmediate",
+        "line": 1543
+      },
+      "to": "scheduleWheelSettle",
+      "targetLine": 1557,
+      "line": 1554,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1559
+      },
+      "to": "isOutOfBounds",
+      "targetLine": 1423,
+      "line": 1562,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1559
+      },
+      "to": "settleBoundsIfNeeded",
+      "targetLine": 1428,
+      "line": 1562,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1559
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1563,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "targetScaleForStep",
+        "line": 1568
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1572,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "fitMetrics",
+        "line": 1575
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 1576,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "fitMetrics",
+        "line": 1575
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1577,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "fitCanvas",
+        "line": 1585
+      },
+      "to": "fitMetrics",
+      "targetLine": 1575,
+      "line": 1587,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "fitCanvas",
+        "line": 1585
+      },
+      "to": "flyTo",
+      "targetLine": 1452,
+      "line": 1588,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "focusBounds",
+        "line": 1591
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 1592,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "focusBounds",
+        "line": 1591
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 1594,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "focusBounds",
+        "line": 1591
+      },
+      "to": "flyTo",
+      "targetLine": 1452,
+      "line": 1599,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "toggleBranch",
+        "line": 1614
+      },
+      "to": "closeDetail",
+      "targetLine": 1668,
+      "line": 1616,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "toggleBranch",
+        "line": 1614
+      },
+      "to": "rebuildView",
+      "targetLine": 1606,
+      "line": 1622,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "toggleBranch",
+        "line": 1614
+      },
+      "to": "render",
+      "targetLine": 1794,
+      "line": 1622,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "toggleBranch",
+        "line": 1614
+      },
+      "to": "focusBounds",
+      "targetLine": 1591,
+      "line": 1632,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "toggleBranch",
+        "line": 1614
+      },
+      "to": "fitCanvas",
+      "targetLine": 1585,
+      "line": 1639,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "toggleBranch",
+        "line": 1614
+      },
+      "to": "flyTo",
+      "targetLine": 1452,
+      "line": 1640,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "toggleBranch",
+        "line": 1614
+      },
+      "to": "focusBounds",
+      "targetLine": 1591,
+      "line": 1642,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "branchButton",
+        "line": 1646
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1647,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1647
+      },
+      "to": "toggleBranch",
+      "targetLine": 1614,
+      "line": 1647,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "branchButton",
+        "line": 1646
+      },
+      "to": "icon",
+      "targetLine": 52,
+      "line": 1647,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "openScreen",
+        "line": 1662
+      },
+      "to": "triggerFor",
+      "targetLine": 1661,
+      "line": 1662,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "openScreen",
+        "line": 1662
+      },
+      "to": "finishDetail",
+      "targetLine": 1674,
+      "line": 1663,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1664
+      },
+      "to": "openScreen",
+      "targetLine": 1662,
+      "line": 1664,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "openScreen",
+        "line": 1662
+      },
+      "to": "showDetail",
+      "targetLine": 1709,
+      "line": 1665,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "openScreen",
+        "line": 1662
+      },
+      "to": "detailURL",
+      "targetLine": 1656,
+      "line": 1666,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "closeDetail",
+        "line": 1668
+      },
+      "to": "finishDetail",
+      "targetLine": 1674,
+      "line": 1672,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "finishDetail",
+        "line": 1674
+      },
+      "to": "stopWheelMotion",
+      "targetLine": 599,
+      "line": 1682,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "finishDetail",
+        "line": 1674
+      },
+      "to": "resetDetailZoom",
+      "targetLine": 2374,
+      "line": 1683,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "finishDetail",
+        "line": 1674
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 1685,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "finishDetail",
+        "line": 1674
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 1687,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "finishDetail",
+        "line": 1674
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1689,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "finishDetail",
+        "line": 1674
+      },
+      "to": "animateDetailClose",
+      "targetLine": 846,
+      "line": 1693,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "finishDetail",
+        "line": 1674
+      },
+      "to": "detailURL",
+      "targetLine": 1656,
+      "line": 1700,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "settleHistory",
+        "line": 1702
+      },
+      "to": "next",
+      "targetLine": 1704,
+      "line": 1706,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1708
+      },
+      "to": "finishDetail",
+      "targetLine": 1674,
+      "line": 1708,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 1711,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "cancelGesture",
+      "targetLine": 2030,
+      "line": 1714,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 1715,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "clearFlipGhost",
+      "targetLine": 804,
+      "line": 1716,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 1718,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "resetDetailZoom",
+      "targetLine": 2374,
+      "line": 1722,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1728,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1728,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "prefetchDetailNeighbors",
+      "targetLine": 1218,
+      "line": 1730,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "getActiveElement",
+      "targetLine": 15,
+      "line": 1732,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "platformFor",
+      "targetLine": 105,
+      "line": 1738,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "setLqip",
+      "targetLine": 106,
+      "line": 1739,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "updateDetailScale",
+      "targetLine": 469,
+      "line": 1745,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "springWheelTo",
+      "targetLine": 620,
+      "line": 1749,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "animateDetailOpen",
+      "targetLine": 810,
+      "line": 1750,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "updateDetailScale",
+      "targetLine": 469,
+      "line": 1755,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "springWheelTo",
+      "targetLine": 620,
+      "line": 1758,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "showDetail",
+        "line": 1709
+      },
+      "to": "renderWheel",
+      "targetLine": 584,
+      "line": 1759,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "switchDetail",
+        "line": 1774
+      },
+      "to": "resolveNode",
+      "targetLine": 1927,
+      "line": 1781,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "switchDetail",
+        "line": 1774
+      },
+      "to": "triggerFor",
+      "targetLine": 1661,
+      "line": 1782,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "switchDetail",
+        "line": 1774
+      },
+      "to": "showDetail",
+      "targetLine": 1709,
+      "line": 1783,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "switchDetail",
+        "line": 1774
+      },
+      "to": "detailURL",
+      "targetLine": 1656,
+      "line": 1786,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 1801,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 1802,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1802
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 1803,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1802
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 1804,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1802
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 1805,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1802
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 1806,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 1812,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "connectorPath",
+      "targetLine": 4,
+      "line": 1812,
+      "targetKind": "ImportSpecifier"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1815,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1820,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 1823,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "createLayerImage",
+      "targetLine": 122,
+      "line": 1826,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1827,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "platformFor",
+      "targetLine": 105,
+      "line": 1827,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1827
+      },
+      "to": "createLayerImage",
+      "targetLine": 122,
+      "line": 1830,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1827
+      },
+      "to": "restoreBindingLayers",
+      "targetLine": 160,
+      "line": 1831,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1827
+      },
+      "to": "variantFor",
+      "targetLine": 103,
+      "line": 1832,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1827
+      },
+      "to": "openScreen",
+      "targetLine": 1662,
+      "line": 1833,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "setLqip",
+      "targetLine": 106,
+      "line": 1835,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1838,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1843,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1843
+      },
+      "to": "toggleBranch",
+      "targetLine": 1614,
+      "line": 1843,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1846,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1846,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 1849,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "svg",
+      "targetLine": 32,
+      "line": 1849,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1849,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1851,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1852,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1855,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1887,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1893,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1894,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1895,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1896,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "make",
+      "targetLine": 22,
+      "line": 1897,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1902
+      },
+      "to": "toggleBranch",
+      "targetLine": 1614,
+      "line": 1902,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "icon",
+      "targetLine": 52,
+      "line": 1903,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1923,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "render",
+        "line": 1794
+      },
+      "to": "scheduleOppositeThemeWarmup",
+      "targetLine": 1251,
+      "line": 1924,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "resolveNode",
+        "line": 1927
+      },
+      "to": "rebuildView",
+      "targetLine": 1606,
+      "line": 1931,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "resolveNode",
+        "line": 1927
+      },
+      "to": "render",
+      "targetLine": 1794,
+      "line": 1931,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "locateNode",
+        "line": 1934
+      },
+      "to": "flyTo",
+      "targetLine": 1452,
+      "line": 1935,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "locateNode",
+        "line": 1934
+      },
+      "to": "focusBounds",
+      "targetLine": 1591,
+      "line": 1938,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyLocation",
+        "line": 1941
+      },
+      "to": "finishDetail",
+      "targetLine": 1674,
+      "line": 1942,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyLocation",
+        "line": 1941
+      },
+      "to": "resolveNode",
+      "targetLine": 1927,
+      "line": 1945,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyLocation",
+        "line": 1941
+      },
+      "to": "closeDetail",
+      "targetLine": 1668,
+      "line": 1948,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyLocation",
+        "line": 1941
+      },
+      "to": "locateNode",
+      "targetLine": 1934,
+      "line": 1951,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyLocation",
+        "line": 1941
+      },
+      "to": "resolveNode",
+      "targetLine": 1927,
+      "line": 1951,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyLocation",
+        "line": 1941
+      },
+      "to": "detailURL",
+      "targetLine": 1656,
+      "line": 1954,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyLocation",
+        "line": 1941
+      },
+      "to": "showDetail",
+      "targetLine": 1709,
+      "line": 1955,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "applyLocation",
+        "line": 1941
+      },
+      "to": "triggerFor",
+      "targetLine": 1661,
+      "line": 1955,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1962
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 1963,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1962
+      },
+      "to": "zoomAroundSpring",
+      "targetLine": 1518,
+      "line": 1964,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1962
+      },
+      "to": "targetScaleForStep",
+      "targetLine": 1568,
+      "line": 1964,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1962
+      },
+      "to": "returnFocusAfterPointer",
+      "targetLine": 1961,
+      "line": 1965,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1967
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 1968,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1967
+      },
+      "to": "zoomAroundSpring",
+      "targetLine": 1518,
+      "line": 1969,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1967
+      },
+      "to": "targetScaleForStep",
+      "targetLine": 1568,
+      "line": 1969,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1967
+      },
+      "to": "returnFocusAfterPointer",
+      "targetLine": 1961,
+      "line": 1970,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1972
+      },
+      "to": "fitCanvas",
+      "targetLine": 1585,
+      "line": 1972,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1972
+      },
+      "to": "returnFocusAfterPointer",
+      "targetLine": 1961,
+      "line": 1972,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1973
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 1974,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1973
+      },
+      "to": "fitCanvas",
+      "targetLine": 1585,
+      "line": 1975,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 1973
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 1976,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "cancelGesture",
+        "line": 2030
+      },
+      "to": "releasePointer",
+      "targetLine": 2024,
+      "line": 2031,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "cancelGesture",
+        "line": 2030
+      },
+      "to": "isOutOfBounds",
+      "targetLine": 1423,
+      "line": 2037,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "cancelGesture",
+        "line": 2030
+      },
+      "to": "settleBoundsIfNeeded",
+      "targetLine": 1428,
+      "line": 2037,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "beginSingleDrag",
+        "line": 2040
+      },
+      "to": "cameraBounds",
+      "targetLine": 520,
+      "line": 2041,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "beginSingleDrag",
+        "line": 2040
+      },
+      "to": "invertRubber",
+      "targetLine": 548,
+      "line": 2045,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "beginSingleDrag",
+        "line": 2040
+      },
+      "to": "invertRubber",
+      "targetLine": 548,
+      "line": 2046,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2078
+      },
+      "to": "skipActiveThemeTransition",
+      "targetLine": 233,
+      "line": 2079,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2078
+      },
+      "to": "clearFlipGhost",
+      "targetLine": 804,
+      "line": 2081,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2078
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 2083,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2078
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 2084,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2078
+      },
+      "to": "releasePointer",
+      "targetLine": 2024,
+      "line": 2097,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2078
+      },
+      "to": "beginPinch",
+      "targetLine": 2056,
+      "line": 2104,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2078
+      },
+      "to": "beginSingleDrag",
+      "targetLine": 2040,
+      "line": 2108,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2111
+      },
+      "to": "cancelGesture",
+      "targetLine": 2030,
+      "line": 2114,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2111
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 2130,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2111
+      },
+      "to": "recordSample",
+      "targetLine": 1992,
+      "line": 2133,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2111
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 2134,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2111
+      },
+      "to": "recordSample",
+      "targetLine": 1992,
+      "line": 2153,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2111
+      },
+      "to": "cameraBounds",
+      "targetLine": 520,
+      "line": 2155,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2111
+      },
+      "to": "applyRubber",
+      "targetLine": 543,
+      "line": 2156,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2111
+      },
+      "to": "applyRubber",
+      "targetLine": 543,
+      "line": 2157,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2111
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 2158,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endPointer",
+        "line": 2161
+      },
+      "to": "releasePointer",
+      "targetLine": 2024,
+      "line": 2165,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endPointer",
+        "line": 2161
+      },
+      "to": "beginSingleDrag",
+      "targetLine": 2040,
+      "line": 2171,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endPointer",
+        "line": 2161
+      },
+      "to": "computeReleaseVelocity",
+      "targetLine": 1999,
+      "line": 2176,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endPointer",
+        "line": 2161
+      },
+      "to": "startInertia",
+      "targetLine": 1441,
+      "line": 2183,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endPointer",
+        "line": 2161
+      },
+      "to": "settleBoundsIfNeeded",
+      "targetLine": 1428,
+      "line": 2184,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endPointer",
+        "line": 2161
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 2185,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2191
+      },
+      "to": "cancelGesture",
+      "targetLine": 2030,
+      "line": 2194,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2205
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 2208,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2205
+      },
+      "to": "fitMetrics",
+      "targetLine": 1575,
+      "line": 2209,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2205
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 2212,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2205
+      },
+      "to": "flyTo",
+      "targetLine": 1452,
+      "line": 2217,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2205
+      },
+      "to": "fitCanvas",
+      "targetLine": 1585,
+      "line": 2219,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2251
+      },
+      "to": "setTracedNode",
+      "targetLine": 2225,
+      "line": 2254,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2258
+      },
+      "to": "setTracedNode",
+      "targetLine": 2225,
+      "line": 2258,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "isScopeActive",
+        "line": 2266
+      },
+      "to": "getActiveElement",
+      "targetLine": 15,
+      "line": 2266,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isScopeActive",
+      "targetLine": 2266,
+      "line": 2269,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "closePalette",
+      "targetLine": 1109,
+      "line": 2275,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "openPalette",
+      "targetLine": 1091,
+      "line": 2275,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isEditableTarget",
+      "targetLine": 2263,
+      "line": 2278,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isActivatableControl",
+      "targetLine": 2264,
+      "line": 2280,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "openPalette",
+      "targetLine": 1091,
+      "line": 2282,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isActivatableControl",
+      "targetLine": 2264,
+      "line": 2286,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "drawMinimap",
+      "targetLine": 921,
+      "line": 2289,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "switchDetail",
+      "targetLine": 1774,
+      "line": 2299,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "switchDetail",
+      "targetLine": 1774,
+      "line": 2301,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isActivatableControl",
+      "targetLine": 2264,
+      "line": 2306,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isActivatableControl",
+      "targetLine": 2264,
+      "line": 2315,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 2317,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "zoomAroundSpring",
+      "targetLine": 1518,
+      "line": 2318,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "targetScaleForStep",
+      "targetLine": 1568,
+      "line": 2318,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isActivatableControl",
+      "targetLine": 2264,
+      "line": 2323,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 2325,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "zoomAroundSpring",
+      "targetLine": 1518,
+      "line": 2326,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "targetScaleForStep",
+      "targetLine": 1568,
+      "line": 2326,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isActivatableControl",
+      "targetLine": 2264,
+      "line": 2331,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "fitCanvas",
+      "targetLine": 1585,
+      "line": 2333,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isActivatableControl",
+      "targetLine": 2264,
+      "line": 2337,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 2339,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "flyTo",
+      "targetLine": 1452,
+      "line": 2343,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "isActivatableControl",
+      "targetLine": 2264,
+      "line": 2348,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "springPanBy",
+      "targetLine": 1499,
+      "line": 2350,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "springPanBy",
+      "targetLine": 1499,
+      "line": 2351,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "springPanBy",
+      "targetLine": 1499,
+      "line": 2352,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2268
+      },
+      "to": "springPanBy",
+      "targetLine": 1499,
+      "line": 2353,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "resetDetailZoom",
+        "line": 2374
+      },
+      "to": "cancelDetailPan",
+      "targetLine": 2367,
+      "line": 2375,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomDetail",
+        "line": 2381
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 2387,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomDetail",
+        "line": 2381
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 2390,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomDetail",
+        "line": 2381
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 2391,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomDetail",
+        "line": 2381
+      },
+      "to": "resetDetailZoom",
+      "targetLine": 2374,
+      "line": 2396,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2404
+      },
+      "to": "zoomDetail",
+      "targetLine": 2381,
+      "line": 2406,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2410
+      },
+      "to": "cancelDetailPan",
+      "targetLine": 2367,
+      "line": 2412,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2420
+      },
+      "to": "cancelDetailPan",
+      "targetLine": 2367,
+      "line": 2422,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2420
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 2447,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "endDetailPointer",
+        "line": 2453
+      },
+      "to": "cancelDetailPan",
+      "targetLine": 2367,
+      "line": 2454,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "endDetailPointer",
+        "line": 2453
+      },
+      "to": "closeDetail",
+      "targetLine": 1668,
+      "line": 2465,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomTarget",
+        "line": 2491
+      },
+      "to": "zoomDetail",
+      "targetLine": 2381,
+      "line": 2496,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomTarget",
+        "line": 2491
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 2497,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomTarget",
+        "line": 2491
+      },
+      "to": "zoomAroundSpring",
+      "targetLine": 1518,
+      "line": 2501,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "zoomTarget",
+        "line": 2491
+      },
+      "to": "zoomAroundImmediate",
+      "targetLine": 1543,
+      "line": 2502,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "skipActiveThemeTransition",
+      "targetLine": 233,
+      "line": 2507,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "normalizeWheelDelta",
+      "targetLine": 2484,
+      "line": 2514,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 2516,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "zoomTarget",
+      "targetLine": 2491,
+      "line": 2517,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "normalizeWheelDelta",
+      "targetLine": 2484,
+      "line": 2525,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "scrubWheelBy",
+      "targetLine": 693,
+      "line": 2526,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "syncViewportMetrics",
+      "targetLine": 511,
+      "line": 2532,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 2533,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "normalizeWheelDelta",
+      "targetLine": 2484,
+      "line": 2535,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "cameraBounds",
+      "targetLine": 520,
+      "line": 2537,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 2542,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "clamp",
+      "targetLine": 84,
+      "line": 2543,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "commitCamera",
+      "targetLine": 891,
+      "line": 2544,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2506
+      },
+      "to": "scheduleWheelSettle",
+      "targetLine": 1557,
+      "line": 2545,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2549
+      },
+      "to": "zoomTarget",
+      "targetLine": 2491,
+      "line": 2555,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2558
+      },
+      "to": "applyLocation",
+      "targetLine": 1941,
+      "line": 2558,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2558
+      },
+      "to": "settleHistory",
+      "targetLine": 1702,
+      "line": 2558,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "rebuildView",
+      "targetLine": 1606,
+      "line": 2559,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "render",
+      "targetLine": 1794,
+      "line": 2559,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "applyLocation",
+      "targetLine": 1941,
+      "line": 2560,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "mountJourney",
+        "line": 5
+      },
+      "to": "trackInitialLoad",
+      "targetLine": 395,
+      "line": 2561,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "to": "stopMotion",
+      "targetLine": 1312,
+      "line": 2565,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "to": "stopWheelMotion",
+      "targetLine": 599,
+      "line": 2566,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "to": "clearFlipGhost",
+      "targetLine": 804,
+      "line": 2567,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "to": "skipActiveThemeTransition",
+      "targetLine": 233,
+      "line": 2570,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "destroy",
+        "line": 2563
+      },
+      "to": "cancelWarmup",
+      "targetLine": 1243,
+      "line": 2571,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2587
+      },
+      "to": "setTheme",
+      "targetLine": 250,
+      "line": 2587,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2589
+      },
+      "to": "fitCanvas",
+      "targetLine": 1585,
+      "line": 2589,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2590
+      },
+      "to": "resolveNode",
+      "targetLine": 1927,
+      "line": 2590,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2590
+      },
+      "to": "locateNode",
+      "targetLine": 1934,
+      "line": 2590,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2591
+      },
+      "to": "resolveNode",
+      "targetLine": 1927,
+      "line": 2591,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2591
+      },
+      "to": "showDetail",
+      "targetLine": 1709,
+      "line": 2591,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2591
+      },
+      "to": "triggerFor",
+      "targetLine": 1661,
+      "line": 2591,
+      "targetKind": "VariableDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2592
+      },
+      "to": "closeDetail",
+      "targetLine": 1668,
+      "line": 2592,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2593
+      },
+      "to": "toggleBranch",
+      "targetLine": 1614,
+      "line": 2593,
+      "targetKind": "FunctionDeclaration"
+    },
+    {
+      "from": {
+        "name": "anonymous",
+        "line": 2594
+      },
+      "to": "toggleBranch",
+      "targetLine": 1614,
+      "line": 2594,
+      "targetKind": "FunctionDeclaration"
+    }
+  ]
+}

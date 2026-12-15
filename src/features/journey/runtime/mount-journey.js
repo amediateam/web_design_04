@@ -1,8 +1,368 @@
+import { create_syncViewportMetrics, create_cameraBounds, create_commitCamera, create_stopMotion, create_scheduleFrame, create_onFrame, create_stepMotion, create_isOutOfBounds, create_settleBoundsIfNeeded, create_startInertia, create_flyTo, create_springPanBy, create_zoomAroundSpring, create_zoomAroundImmediate, create_scheduleWheelSettle, create_targetScaleForStep, create_fitMetrics, create_fitCanvas, create_focusBounds } from "./modules/camera-engine.js";
+import { create_rubberBand, create_unrubberBand, create_applyRubber, create_invertRubber } from "./modules/spring-physics.js";
+import { create_createLayerImage, create_markBindingFailed, create_restoreBindingLayers, create_switchBindingToTheme, create_themeSwitch, create_applyTheme, create_skipActiveThemeTransition, create_animateThemeIcon, create_setTheme } from "./modules/theme-engine.js";
+import { create_finishInitialLoader, create_trackInitialLoad } from "./modules/loader-engine.js";
+import { create_maxWheelIndex, create_renderWheel, create_stopWheelMotion, create_scheduleWheelFrame, create_syncDetailToWheelIndex, create_springWheelTo, create_stepWheel, create_scrubWheelBy } from "./modules/detail-wheel.js";
+import { create_clearFlipGhost, create_animateDetailOpen, create_animateDetailClose } from "./modules/detail-motion.js";
+import { create_updateMinimapVisibility, create_drawMinimap, create_panToMinimapPoint } from "./modules/minimap.js";
+import { create_paletteEntries, create_renderPalette, create_updatePaletteSelection, create_openPalette, create_closePalette, create_executePaletteItem } from "./modules/command-palette.js";
+import { create_isNodeInViewport, create_distanceToViewportCenter, create_retainDecoded, create_warmUrlToCache, create_warmBindingStandby, create_prefetchDetailNeighbors, create_runPostTask, create_cancelWarmup, create_scheduleOppositeThemeWarmup, create_startOppositeThemeWarmup, create_escalateOppositeThemeWarmup } from "./modules/image-cache.js";
+import { create_rebuildView, create_toggleBranch, create_branchButton } from "./modules/branch-engine.js";
+import { create_openScreen, create_closeDetail, create_finishDetail, create_showDetail, create_switchDetail, create_cancelDetailPan, create_resetDetailZoom, create_zoomDetail } from "./modules/detail-viewer.js";
+import { create_render, create_setTracedNode } from "./modules/graph-renderer.js";
+import { create_settleHistory, create_resolveNode, create_locateNode, create_applyLocation } from "./modules/navigation.js";
+import { create_recordSample, create_computeReleaseVelocity, create_releasePointer, create_cancelGesture, create_beginSingleDrag, create_beginPinch, create_normalizeWheelDelta, create_zoomTarget } from "./modules/gesture-engine.js";
+import { create_destroy } from "./modules/lifecycle.js";
 // Recovered from hash-matched readable upstream 522a5a8; MIT (BIAsia). See LICENSE.upstream.
 import { stepSpring } from "./spring.js";
 import { fuzzyScore } from "./search.js";
 import { connectorPath } from "./connectors.js";
 export function mountJourney(root, data, options = {}) {
+  // One per mount; lazy accessors preserve TDZ and mutable binding identity.
+  const __journeyScope = {
+    get ac() { return ac; },
+    get activeGhost() { return activeGhost; },
+    set activeGhost(value) { activeGhost = value; },
+    get activeThemeTransition() { return activeThemeTransition; },
+    set activeThemeTransition(value) { activeThemeTransition = value; },
+    get animateDetailClose() { return animateDetailClose; },
+    get animateDetailOpen() { return animateDetailOpen; },
+    get animateThemeIcon() { return animateThemeIcon; },
+    get announcement() { return announcement; },
+    get applyTheme() { return applyTheme; },
+    get awaitingPop() { return awaitingPop; },
+    set awaitingPop(value) { awaitingPop = value; },
+    get bar() { return bar; },
+    get BOUND_OMEGA() { return BOUND_OMEGA; },
+    get branchButton() { return branchButton; },
+    get branchRegionRects() { return branchRegionRects; },
+    get cam() { return cam; },
+    get cameraBounds() { return cameraBounds; },
+    get cancelDetailPan() { return cancelDetailPan; },
+    get cancelGesture() { return cancelGesture; },
+    get cancelWarmup() { return cancelWarmup; },
+    get canvas() { return canvas; },
+    get caption() { return caption; },
+    get clamp() { return clamp; },
+    get clearFlipGhost() { return clearFlipGhost; },
+    get closeDetail() { return closeDetail; },
+    get closePalette() { return closePalette; },
+    get commitCamera() { return commitCamera; },
+    get connectorPath() { return connectorPath; },
+    get createLayerImage() { return createLayerImage; },
+    get data() { return data; },
+    set data(value) { data = value; },
+    get DECEL() { return DECEL; },
+    get decodedCache() { return decodedCache; },
+    get decodeImage() { return decodeImage; },
+    get detail() { return detail; },
+    get detailFlipActive() { return detailFlipActive; },
+    set detailFlipActive(value) { detailFlipActive = value; },
+    get detailPan() { return detailPan; },
+    set detailPan(value) { detailPan = value; },
+    get detailURL() { return detailURL; },
+    get detailVeil() { return detailVeil; },
+    get detailWidth() { return detailWidth; },
+    set detailWidth(value) { detailWidth = value; },
+    get detailZoom() { return detailZoom; },
+    set detailZoom(value) { detailZoom = value; },
+    get dialog() { return dialog; },
+    get dialogActions() { return dialogActions; },
+    get dialogStatus() { return dialogStatus; },
+    get dialogTitle() { return dialogTitle; },
+    get distanceToViewportCenter() { return distanceToViewportCenter; },
+    get drag() { return drag; },
+    set drag(value) { drag = value; },
+    get drawMinimap() { return drawMinimap; },
+    get EASE_OUT() { return EASE_OUT; },
+    get escalateOppositeThemeWarmup() { return escalateOppositeThemeWarmup; },
+    get executePaletteItem() { return executePaletteItem; },
+    get expanded() { return expanded; },
+    get finishDetail() { return finishDetail; },
+    get finishInitialLoader() { return finishInitialLoader; },
+    get fitCanvas() { return fitCanvas; },
+    get fitMetrics() { return fitMetrics; },
+    get fitting() { return fitting; },
+    set fitting(value) { fitting = value; },
+    get FLING_MIN_SPEED() { return FLING_MIN_SPEED; },
+    get FLY_RHO() { return FLY_RHO; },
+    get flyTo() { return flyTo; },
+    get focusBounds() { return focusBounds; },
+    get freshlyExpandedBranch() { return freshlyExpandedBranch; },
+    set freshlyExpandedBranch(value) { freshlyExpandedBranch = value; },
+    get fullImage() { return fullImage; },
+    get fuzzyScore() { return fuzzyScore; },
+    get getActiveElement() { return getActiveElement; },
+    get icon() { return icon; },
+    get imageBindings() { return imageBindings; },
+    get imageFrame() { return imageFrame; },
+    get initialLoadCapTimer() { return initialLoadCapTimer; },
+    set initialLoadCapTimer(value) { initialLoadCapTimer = value; },
+    get initialLoadSettled() { return initialLoadSettled; },
+    set initialLoadSettled(value) { initialLoadSettled = value; },
+    get installButton() { return installButton; },
+    get invertRubber() { return invertRubber; },
+    get isNodeInViewport() { return isNodeInViewport; },
+    get isOutOfBounds() { return isOutOfBounds; },
+    get lastDetailRect() { return lastDetailRect; },
+    set lastDetailRect(value) { lastDetailRect = value; },
+    get lastZoomInDisabled() { return lastZoomInDisabled; },
+    set lastZoomInDisabled(value) { lastZoomInDisabled = value; },
+    get lastZoomOutDisabled() { return lastZoomOutDisabled; },
+    set lastZoomOutDisabled(value) { lastZoomOutDisabled = value; },
+    get lastZoomText() { return lastZoomText; },
+    set lastZoomText(value) { lastZoomText = value; },
+    get LN_DECEL() { return LN_DECEL; },
+    get LN_WHEEL_DECEL() { return LN_WHEEL_DECEL; },
+    get loaderEl() { return loaderEl; },
+    get loaderProgress() { return loaderProgress; },
+    get locatedID() { return locatedID; },
+    set locatedID(value) { locatedID = value; },
+    get locateNode() { return locateNode; },
+    get make() { return make; },
+    get markBindingFailed() { return markBindingFailed; },
+    get MAX_DECODE_CACHE() { return MAX_DECODE_CACHE; },
+    get MAX_FLING_SPEED() { return MAX_FLING_SPEED; },
+    get MAX_SCALE() { return MAX_SCALE; },
+    get maxWheelIndex() { return maxWheelIndex; },
+    get MIN_SCALE() { return MIN_SCALE; },
+    get minimap() { return minimap; },
+    get minimapCanvas() { return minimapCanvas; },
+    get minimapCtx() { return minimapCtx; },
+    get minimapGeom() { return minimapGeom; },
+    set minimapGeom(value) { minimapGeom = value; },
+    get minimapUserHidden() { return minimapUserHidden; },
+    set minimapUserHidden(value) { minimapUserHidden = value; },
+    get motion() { return motion; },
+    set motion(value) { motion = value; },
+    get next() { return next; },
+    get nodeEls() { return nodeEls; },
+    get observers() { return observers; },
+    get onFrame() { return onFrame; },
+    get openScreen() { return openScreen; },
+    get options() { return options; },
+    set options(value) { options = value; },
+    get outline() { return outline; },
+    get outlineItems() { return outlineItems; },
+    get overlayHost() { return overlayHost; },
+    get page() { return page; },
+    get paletteCard() { return paletteCard; },
+    get paletteEntries() { return paletteEntries; },
+    get paletteIndex() { return paletteIndex; },
+    set paletteIndex(value) { paletteIndex = value; },
+    get paletteInput() { return paletteInput; },
+    get paletteList() { return paletteList; },
+    get paletteMatches() { return paletteMatches; },
+    set paletteMatches(value) { paletteMatches = value; },
+    get paletteOpen() { return paletteOpen; },
+    set paletteOpen(value) { paletteOpen = value; },
+    get paletteOverlay() { return paletteOverlay; },
+    get paletteReturnFocus() { return paletteReturnFocus; },
+    set paletteReturnFocus(value) { paletteReturnFocus = value; },
+    get PAN_OMEGA() { return PAN_OMEGA; },
+    get persistTheme() { return persistTheme; },
+    get pinch() { return pinch; },
+    set pinch(value) { pinch = value; },
+    get platformFor() { return platformFor; },
+    get pointers() { return pointers; },
+    get prefetchDetailNeighbors() { return prefetchDetailNeighbors; },
+    get previous() { return previous; },
+    get queuedOpen() { return queuedOpen; },
+    set queuedOpen(value) { queuedOpen = value; },
+    get rafId() { return rafId; },
+    set rafId(value) { rafId = value; },
+    get rebuildView() { return rebuildView; },
+    get reducedMotion() { return reducedMotion; },
+    get releasePointer() { return releasePointer; },
+    get render() { return render; },
+    get renderPalette() { return renderPalette; },
+    get renderWheel() { return renderWheel; },
+    get resetDetailZoom() { return resetDetailZoom; },
+    get resolveNode() { return resolveNode; },
+    get restoreBindingLayers() { return restoreBindingLayers; },
+    get retainDecoded() { return retainDecoded; },
+    get returnViews() { return returnViews; },
+    get root() { return root; },
+    set root(value) { root = value; },
+    get RUBBER_COEFF() { return RUBBER_COEFF; },
+    get rubberBand() { return rubberBand; },
+    get runPostTask() { return runPostTask; },
+    get samples() { return samples; },
+    set samples(value) { samples = value; },
+    get scheduleFrame() { return scheduleFrame; },
+    get scheduleOppositeThemeWarmup() { return scheduleOppositeThemeWarmup; },
+    get scheduleWheelFrame() { return scheduleWheelFrame; },
+    get scheduleWheelSettle() { return scheduleWheelSettle; },
+    get sequence() { return sequence; },
+    get setLqip() { return setLqip; },
+    get setTheme() { return setTheme; },
+    get settleBoundsIfNeeded() { return settleBoundsIfNeeded; },
+    get settleHistory() { return settleHistory; },
+    get settleTimer() { return settleTimer; },
+    set settleTimer(value) { settleTimer = value; },
+    get showDetail() { return showDetail; },
+    get signal() { return signal; },
+    get skipActiveThemeTransition() { return skipActiveThemeTransition; },
+    get SPRING_SNAPPY() { return SPRING_SNAPPY; },
+    get springWheelTo() { return springWheelTo; },
+    get standalone() { return standalone; },
+    get startOppositeThemeWarmup() { return startOppositeThemeWarmup; },
+    get stepMotion() { return stepMotion; },
+    get stepSpring() { return stepSpring; },
+    get stepWheel() { return stepWheel; },
+    get stopMotion() { return stopMotion; },
+    get stopWheelMotion() { return stopWheelMotion; },
+    get svg() { return svg; },
+    get switchBindingToTheme() { return switchBindingToTheme; },
+    get switchDetail() { return switchDetail; },
+    get syncDetailToWheelIndex() { return syncDetailToWheelIndex; },
+    get syncUrl() { return syncUrl; },
+    get syncViewportMetrics() { return syncViewportMetrics; },
+    get theme() { return theme; },
+    set theme(value) { theme = value; },
+    get themeButtons() { return themeButtons; },
+    get themeHost() { return themeHost; },
+    get themeSwitchSeq() { return themeSwitchSeq; },
+    set themeSwitchSeq(value) { themeSwitchSeq = value; },
+    get toggleBranch() { return toggleBranch; },
+    get tracedNodeId() { return tracedNodeId; },
+    set tracedNodeId(value) { tracedNodeId = value; },
+    get triggerFor() { return triggerFor; },
+    get unrubberBand() { return unrubberBand; },
+    get updateDetailScale() { return updateDetailScale; },
+    get updateMinimapVisibility() { return updateMinimapVisibility; },
+    get updatePaletteSelection() { return updatePaletteSelection; },
+    get variantFor() { return variantFor; },
+    get view() { return view; },
+    set view(value) { view = value; },
+    get viewport() { return viewport; },
+    get vpHeight() { return vpHeight; },
+    set vpHeight(value) { vpHeight = value; },
+    get vpLeft() { return vpLeft; },
+    set vpLeft(value) { vpLeft = value; },
+    get vpTop() { return vpTop; },
+    set vpTop(value) { vpTop = value; },
+    get vpWidth() { return vpWidth; },
+    set vpWidth(value) { vpWidth = value; },
+    get warmBindingStandby() { return warmBindingStandby; },
+    get warmRunId() { return warmRunId; },
+    set warmRunId(value) { warmRunId = value; },
+    get warmTaskController() { return warmTaskController; },
+    set warmTaskController(value) { warmTaskController = value; },
+    get warmTimer() { return warmTimer; },
+    set warmTimer(value) { warmTimer = value; },
+    get warmUrlToCache() { return warmUrlToCache; },
+    get wheel() { return wheel; },
+    get WHEEL_DECEL() { return WHEEL_DECEL; },
+    get WHEEL_FOLLOW_K() { return WHEEL_FOLLOW_K; },
+    get WHEEL_GAP() { return WHEEL_GAP; },
+    get WHEEL_RUBBER() { return WHEEL_RUBBER; },
+    get WHEEL_SETTLE_K() { return WHEEL_SETTLE_K; },
+    get WHEEL_STEP() { return WHEEL_STEP; },
+    get wheelEntries() { return wheelEntries; },
+    get wheelSettleTimer() { return wheelSettleTimer; },
+    set wheelSettleTimer(value) { wheelSettleTimer = value; },
+    get ZOOM_OMEGA() { return ZOOM_OMEGA; },
+    get ZOOM_STEP() { return ZOOM_STEP; },
+    get zoomAroundImmediate() { return zoomAroundImmediate; },
+    get zoomAroundSpring() { return zoomAroundSpring; },
+    get zoomDetail() { return zoomDetail; },
+    get zoomIn() { return zoomIn; },
+    get zoomOut() { return zoomOut; },
+    get zoomValue() { return zoomValue; }
+  };
+  const syncViewportMetrics = create_syncViewportMetrics(__journeyScope);
+  const cameraBounds = create_cameraBounds(__journeyScope);
+  const commitCamera = create_commitCamera(__journeyScope);
+  const stopMotion = create_stopMotion(__journeyScope);
+  const scheduleFrame = create_scheduleFrame(__journeyScope);
+  const onFrame = create_onFrame(__journeyScope);
+  const stepMotion = create_stepMotion(__journeyScope);
+  const isOutOfBounds = create_isOutOfBounds(__journeyScope);
+  const settleBoundsIfNeeded = create_settleBoundsIfNeeded(__journeyScope);
+  const startInertia = create_startInertia(__journeyScope);
+  const flyTo = create_flyTo(__journeyScope);
+  const springPanBy = create_springPanBy(__journeyScope);
+  const zoomAroundSpring = create_zoomAroundSpring(__journeyScope);
+  const zoomAroundImmediate = create_zoomAroundImmediate(__journeyScope);
+  const scheduleWheelSettle = create_scheduleWheelSettle(__journeyScope);
+  const targetScaleForStep = create_targetScaleForStep(__journeyScope);
+  const fitMetrics = create_fitMetrics(__journeyScope);
+  const fitCanvas = create_fitCanvas(__journeyScope);
+  const focusBounds = create_focusBounds(__journeyScope);
+  const rubberBand = create_rubberBand(__journeyScope);
+  const unrubberBand = create_unrubberBand(__journeyScope);
+  const applyRubber = create_applyRubber(__journeyScope);
+  const invertRubber = create_invertRubber(__journeyScope);
+  const createLayerImage = create_createLayerImage(__journeyScope);
+  const markBindingFailed = create_markBindingFailed(__journeyScope);
+  const restoreBindingLayers = create_restoreBindingLayers(__journeyScope);
+  const switchBindingToTheme = create_switchBindingToTheme(__journeyScope);
+  const themeSwitch = create_themeSwitch(__journeyScope);
+  const applyTheme = create_applyTheme(__journeyScope);
+  const skipActiveThemeTransition = create_skipActiveThemeTransition(__journeyScope);
+  const animateThemeIcon = create_animateThemeIcon(__journeyScope);
+  const setTheme = create_setTheme(__journeyScope);
+  const finishInitialLoader = create_finishInitialLoader(__journeyScope);
+  const trackInitialLoad = create_trackInitialLoad(__journeyScope);
+  const maxWheelIndex = create_maxWheelIndex(__journeyScope);
+  const renderWheel = create_renderWheel(__journeyScope);
+  const stopWheelMotion = create_stopWheelMotion(__journeyScope);
+  const scheduleWheelFrame = create_scheduleWheelFrame(__journeyScope);
+  const syncDetailToWheelIndex = create_syncDetailToWheelIndex(__journeyScope);
+  const springWheelTo = create_springWheelTo(__journeyScope);
+  const stepWheel = create_stepWheel(__journeyScope);
+  const scrubWheelBy = create_scrubWheelBy(__journeyScope);
+  const clearFlipGhost = create_clearFlipGhost(__journeyScope);
+  const animateDetailOpen = create_animateDetailOpen(__journeyScope);
+  const animateDetailClose = create_animateDetailClose(__journeyScope);
+  const updateMinimapVisibility = create_updateMinimapVisibility(__journeyScope);
+  const drawMinimap = create_drawMinimap(__journeyScope);
+  const panToMinimapPoint = create_panToMinimapPoint(__journeyScope);
+  const paletteEntries = create_paletteEntries(__journeyScope);
+  const renderPalette = create_renderPalette(__journeyScope);
+  const updatePaletteSelection = create_updatePaletteSelection(__journeyScope);
+  const openPalette = create_openPalette(__journeyScope);
+  const closePalette = create_closePalette(__journeyScope);
+  const executePaletteItem = create_executePaletteItem(__journeyScope);
+  const isNodeInViewport = create_isNodeInViewport(__journeyScope);
+  const distanceToViewportCenter = create_distanceToViewportCenter(__journeyScope);
+  const retainDecoded = create_retainDecoded(__journeyScope);
+  const warmUrlToCache = create_warmUrlToCache(__journeyScope);
+  const warmBindingStandby = create_warmBindingStandby(__journeyScope);
+  const prefetchDetailNeighbors = create_prefetchDetailNeighbors(__journeyScope);
+  const runPostTask = create_runPostTask(__journeyScope);
+  const cancelWarmup = create_cancelWarmup(__journeyScope);
+  const scheduleOppositeThemeWarmup = create_scheduleOppositeThemeWarmup(__journeyScope);
+  const startOppositeThemeWarmup = create_startOppositeThemeWarmup(__journeyScope);
+  const escalateOppositeThemeWarmup = create_escalateOppositeThemeWarmup(__journeyScope);
+  const rebuildView = create_rebuildView(__journeyScope);
+  const toggleBranch = create_toggleBranch(__journeyScope);
+  const branchButton = create_branchButton(__journeyScope);
+  const openScreen = create_openScreen(__journeyScope);
+  const closeDetail = create_closeDetail(__journeyScope);
+  const finishDetail = create_finishDetail(__journeyScope);
+  const showDetail = create_showDetail(__journeyScope);
+  const switchDetail = create_switchDetail(__journeyScope);
+  const cancelDetailPan = create_cancelDetailPan(__journeyScope);
+  const resetDetailZoom = create_resetDetailZoom(__journeyScope);
+  const zoomDetail = create_zoomDetail(__journeyScope);
+  const render = create_render(__journeyScope);
+  const setTracedNode = create_setTracedNode(__journeyScope);
+  const settleHistory = create_settleHistory(__journeyScope);
+  const resolveNode = create_resolveNode(__journeyScope);
+  const locateNode = create_locateNode(__journeyScope);
+  const applyLocation = create_applyLocation(__journeyScope);
+  const recordSample = create_recordSample(__journeyScope);
+  const computeReleaseVelocity = create_computeReleaseVelocity(__journeyScope);
+  const releasePointer = create_releasePointer(__journeyScope);
+  const cancelGesture = create_cancelGesture(__journeyScope);
+  const beginSingleDrag = create_beginSingleDrag(__journeyScope);
+  const beginPinch = create_beginPinch(__journeyScope);
+  const normalizeWheelDelta = create_normalizeWheelDelta(__journeyScope);
+  const zoomTarget = create_zoomTarget(__journeyScope);
+  const destroy = create_destroy(__journeyScope);
+
   if (!root) throw new Error('mountJourney requires a mount container element');
   const standalone = options.standalone === true;
   const syncUrl = options.syncUrl ?? standalone;
@@ -119,223 +479,19 @@ export function mountJourney(root, data, options = {}) {
       img.onerror = e => { prevErr?.(e); done(); };
     });
   };
-  function createLayerImage(binding, targetTheme, {priority = 'low', standby = false} = {}) {
-    if (binding.layers[targetTheme]) return binding.layers[targetTheme];
-    const variant = variantFor(binding.screen, targetTheme);
-    const img = make('img', {
-      src: variant.src,
-      alt: standby ? '' : binding.node.title,
-      width: variant.width,
-      height: variant.height,
-      decoding: 'async',
-      fetchpriority: priority,
-      draggable: 'false',
-      class: standby ? 'screen-layer is-standby' : 'screen-layer is-active',
-      'data-layer': targetTheme,
-      ...(standby ? {'aria-hidden': 'true'} : {}),
-    });
-    if (!standby && !img.complete) {
-      img.dataset.loading = 'true';
-      const reveal = () => delete img.dataset.loading;
-      img.onload = reveal;
-      img.onerror = () => {
-        reveal();
-        if (theme === targetTheme) markBindingFailed(binding);
-      };
-    } else {
-      img.onerror = () => {
-        if (theme === targetTheme) markBindingFailed(binding);
-      };
-    }
-    binding.layers[targetTheme] = img;
-    return img;
-  }
-  function markBindingFailed(binding) {
-    if (!binding.button || binding.failed) return;
-    binding.failed = true;
-    binding.button.dataset.failed = 'true';
-    binding.button.setAttribute('aria-label', `Retry loading: ${binding.node.title}`);
-    binding.button.replaceChildren(document.createTextNode('Screenshot unavailable · Click to retry'));
-  }
-  function restoreBindingLayers(binding) {
-    if (!binding.button) return;
-    binding.failed = false;
-    binding.button.removeAttribute('data-failed');
-    binding.button.setAttribute('aria-label', `Enlarge: ${binding.node.title}`);
-    const ordered = [binding.layers[theme], binding.layers[theme === 'light' ? 'dark' : 'light']].filter(Boolean);
-    binding.button.replaceChildren(...ordered);
-  }
+  // createLayerImage moved to modules/theme-engine.js
+  // markBindingFailed moved to modules/theme-engine.js
+  // restoreBindingLayers moved to modules/theme-engine.js
   // Zero-DOM-churn dual-layer swap: never detaches mounted <img> elements or mutates .src during normal theme switches.
-  function switchBindingToTheme(binding, nextTheme) {
-    const prevTheme = nextTheme === 'light' ? 'dark' : 'light';
-    const nextVariant = variantFor(binding.screen, nextTheme);
-    setLqip(binding.button, nextVariant);
-    const nextImg = createLayerImage(binding, nextTheme, {priority: isNodeInViewport(binding.node, 160) ? 'high' : 'low', standby: false});
-    const prevImg = binding.layers[prevTheme];
-    if (binding.failed) {
-      restoreBindingLayers(binding);
-    } else if (binding.button && !nextImg.isConnected) {
-      binding.button.append(nextImg);
-    }
-    nextImg.classList.add('is-active');
-    nextImg.classList.remove('is-standby');
-    nextImg.alt = binding.node.title;
-    nextImg.removeAttribute('aria-hidden');
-    if (prevImg) {
-      prevImg.classList.remove('is-active');
-      prevImg.classList.add('is-standby');
-      prevImg.alt = '';
-      prevImg.setAttribute('aria-hidden', 'true');
-    }
-  }
+  // switchBindingToTheme moved to modules/theme-engine.js
   // Light / Dark as two pressed-state icon buttons in the header, with hover/focus intent escalation.
-  function themeSwitch() {
-    const option = (value, label, iconName) => {
-      const button = make('button', {
-        class: 'control theme-option',
-        type: 'button',
-        'aria-label': label,
-        title: label,
-        'aria-pressed': String(theme === value),
-        onClick: event => { if (theme !== value) setTheme(value, {animate:true, originEvent:event}); },
-      }, icon(iconName));
-      themeButtons.push({button, value});
-      return button;
-    };
-    const group = make('div', {class:'theme-switch', role:'group', 'aria-label':'Theme'},
-      option('light', 'Light', 'sun'), option('dark', 'Dark', 'moon'));
-    const escalate = () => escalateOppositeThemeWarmup();
-    group.addEventListener('pointerenter', escalate, {passive:true});
-    group.addEventListener('focusin', escalate, {passive:true});
-    return group;
-  }
-  function applyTheme(next) {
-    const prev = theme;
-    theme = next;
-    themeHost.dataset.theme = theme;
-    if (persistTheme) { try { localStorage.setItem('journey-theme', theme); } catch {} }
-    for (const {button, value} of themeButtons) button.setAttribute('aria-pressed', String(theme === value));
-    for (const binding of imageBindings) switchBindingToTheme(binding, theme);
-    if (detail.node) {
-      const variant = variantFor(data.screens[detail.node.screen], theme);
-      setLqip(imageFrame, variant);
-      fullImage.width = variant.width; fullImage.height = variant.height;
-      fullImage.src = variant.src;
-    }
-    drawMinimap();
-    if (prev !== theme) {
-      options.onThemeChange?.(theme);
-      scheduleOppositeThemeWarmup(220);
-    }
-  }
+  // themeSwitch moved to modules/theme-engine.js
+  // applyTheme moved to modules/theme-engine.js
   let themeSwitchSeq = 0;
   let activeThemeTransition = null;
-  function skipActiveThemeTransition() {
-    if (!activeThemeTransition) return;
-    const t = activeThemeTransition;
-    activeThemeTransition = null;
-    try { t.skipTransition?.(); } catch {}
-  }
-  function animateThemeIcon(next) {
-    if (reducedMotion.matches) return;
-    for (const {button, value} of themeButtons) {
-      if (value === next) {
-        button.querySelector('.icon')?.animate([
-          {transform:'scale(0.75) rotate(-18deg)'},
-          {transform:'scale(1) rotate(0deg)'},
-        ], {duration:320, easing:SPRING_SNAPPY});
-      }
-    }
-  }
-  function setTheme(next, {animate = false, originEvent = null} = {}) {
-    if (next !== 'light' && next !== 'dark') return;
-    if (next === theme) return;
-    const seq = ++themeSwitchSeq;
-    skipActiveThemeTransition();
-    // Non-animated or reduced-motion switches stay synchronous (important for programmatic callers & accessibility).
-    if (!animate || reducedMotion.matches) {
-      applyTheme(next);
-      return;
-    }
-    animateThemeIcon(next);
-    // Feature cascade: Chrome 147+ element-scoped View Transition (embedded) -> Document View Transition Level 2 (standalone).
-    const useScopedVt = !standalone && typeof root.startViewTransition === 'function';
-    const useDocVt = standalone && typeof document.startViewTransition === 'function';
-    if (!useScopedVt && !useDocVt) {
-      applyTheme(next);
-      return;
-    }
-    const vtTarget = useScopedVt ? root : document.documentElement;
-    const vtPseudo = useScopedVt ? '::view-transition-new(ujr-theme)' : '::view-transition-new(root)';
-    const originBtn = originEvent?.currentTarget || themeButtons.find(b => b.value === next)?.button;
-    const rect = originBtn?.getBoundingClientRect?.();
-    const hostRect = useScopedVt ? root.getBoundingClientRect() : {left:0, top:0, width:window.innerWidth, height:window.innerHeight};
-    const x = rect ? (rect.left + rect.width / 2 - hostRect.left) : hostRect.width - 28;
-    const y = rect ? (rect.top + rect.height / 2 - hostRect.top) : 20;
-    const endRadius = Math.ceil(Math.hypot(Math.max(x, hostRect.width - x), Math.max(y, hostRect.height - y)));
-
-    // Pre-decode currently visible cards (and open detail image) behind an 80ms barrier before capturing new snapshot.
-    const decodeBarrier = () => {
-      const pending = [];
-      for (const binding of imageBindings) {
-        if (!isNodeInViewport(binding.node, 160)) continue;
-        const img = createLayerImage(binding, next, {priority:'high', standby:true});
-        pending.push(decodeImage(img));
-      }
-      if (detail.node) {
-        const variant = variantFor(data.screens[detail.node.screen], next);
-        pending.push(warmUrlToCache(variant.src, 'high'));
-      }
-      if (!pending.length) return Promise.resolve();
-      return Promise.race([
-        Promise.all(pending),
-        new Promise(resolve => setTimeout(resolve, 80)),
-      ]);
-    };
-
-    const cleanupVt = () => {
-      if (activeThemeTransition === transition) activeThemeTransition = null;
-      delete themeHost.dataset.themeSwitching;
-      if (useScopedVt) root.style.removeProperty('view-transition-name');
-    };
-
-    const runUpdate = async () => {
-      if (seq !== themeSwitchSeq) return;
-      await decodeBarrier();
-      if (seq !== themeSwitchSeq) return;
-      themeHost.dataset.themeSwitching = '1';
-      applyTheme(next);
-    };
-
-    if (useScopedVt) root.style.viewTransitionName = 'ujr-theme';
-    let transition = null;
-    try {
-      if (useScopedVt) {
-        transition = root.startViewTransition(runUpdate);
-      } else {
-        try {
-          transition = document.startViewTransition({update: runUpdate, types: ['theme-switch']});
-        } catch {
-          transition = document.startViewTransition(runUpdate);
-        }
-      }
-    } catch {
-      cleanupVt();
-      applyTheme(next);
-      return;
-    }
-    activeThemeTransition = transition;
-    transition?.ready?.then(() => {
-      if (seq !== themeSwitchSeq || activeThemeTransition !== transition) return;
-      try {
-        vtTarget.animate(
-          {clipPath: [`circle(0px at ${x.toFixed(1)}px ${y.toFixed(1)}px)`, `circle(${endRadius}px at ${x.toFixed(1)}px ${y.toFixed(1)}px)`]},
-          {duration: 300, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', pseudoElement: vtPseudo},
-        );
-      } catch {}
-    }, () => {});
-    transition?.finished?.then(cleanupVt, cleanupVt);
-  }
+  // skipActiveThemeTransition moved to modules/theme-engine.js
+  // animateThemeIcon moved to modules/theme-engine.js
+  // setTheme moved to modules/theme-engine.js
   const headerActions = make('div', {class:'header-actions'});
   const installButton = data.install ? (() => {
     const status = make('span', {class:'header-install-status'}, 'Copy');
@@ -375,50 +531,8 @@ export function mountJourney(root, data, options = {}) {
   const loaderProgress = loaderEl.querySelector('.loader-progress');
   let initialLoadSettled = false;
   let initialLoadCapTimer = 0;
-  function finishInitialLoader(immediate = false) {
-    if (initialLoadSettled) return;
-    initialLoadSettled = true;
-    clearTimeout(initialLoadCapTimer);
-    initialLoadCapTimer = 0;
-    if (loaderProgress) loaderProgress.textContent = '100%';
-    root.classList.remove('is-loading');
-    // Start warming opposite-theme layers only after the active viewport settles so initial bandwidth is uncontested.
-    scheduleOppositeThemeWarmup(180);
-    if (immediate || reducedMotion.matches || !loaderEl.isConnected) {
-      loaderEl.remove();
-      return;
-    }
-    const anim = loaderEl.animate([{opacity:1}, {opacity:0}], {duration:220, easing:EASE_OUT, fill:'forwards'});
-    anim.onfinish = () => loaderEl.remove();
-    anim.oncancel = () => loaderEl.remove();
-  }
-  function trackInitialLoad() {
-    syncViewportMetrics();
-    const activeImgs = imageBindings
-      .filter(b => isNodeInViewport(b.node, 240))
-      .map(b => b.layers[theme])
-      .filter(Boolean);
-    const imgs = activeImgs.length ? activeImgs : imageBindings.slice(0, 3).map(b => b.layers[theme]).filter(Boolean);
-    const total = imgs.length;
-    if (!total) { finishInitialLoader(true); return; }
-    let done = imgs.filter(img => img.complete).length;
-    if (done >= total) { finishInitialLoader(true); return; }
-    root.classList.add('is-loading');
-    // Cap the veil at 850ms (< 1s) so slow networks reveal the pure-CSS --lqip canvas immediately.
-    initialLoadCapTimer = setTimeout(() => finishInitialLoader(false), 850);
-    const update = () => {
-      const pct = done >= total ? 100 : Math.min(99, Math.round(15 + (done / total) * 85));
-      if (loaderProgress) loaderProgress.textContent = `${pct}%`;
-      if (done >= total) finishInitialLoader(false);
-    };
-    update();
-    for (const img of imgs) {
-      if (img.complete) continue;
-      const onDone = () => { done++; update(); };
-      img.addEventListener('load', onDone, {once:true});
-      img.addEventListener('error', onDone, {once:true});
-    }
-  }
+  // finishInitialLoader moved to modules/loader-engine.js
+  // trackInitialLoad moved to modules/loader-engine.js
   root.replaceChildren(header, canvasRegion, announcement, loaderEl);
 
   // ---------------------------------------------------------------------------
@@ -508,48 +622,16 @@ export function mountJourney(root, data, options = {}) {
   let lastZoomText = '', lastZoomOutDisabled = null, lastZoomInDisabled = null;
   const branchRegionRects = new Map();
 
-  function syncViewportMetrics() {
-    const rect = viewport.getBoundingClientRect();
-    vpWidth = viewport.clientWidth || rect.width;
-    vpHeight = viewport.clientHeight || rect.height;
-    vpLeft = rect.left;
-    vpTop = rect.top;
-  }
+  // syncViewportMetrics moved to modules/camera-engine.js
   syncViewportMetrics();
 
-  function cameraBounds(scale = cam.scale) {
-    const contentW = view.width * scale;
-    const contentH = view.height * scale;
-    const keepX = Math.min(contentW * 0.5, Math.max(80, vpWidth * 0.25));
-    const keepY = Math.min(contentH * 0.5, Math.max(80, vpHeight * 0.25));
-    return {
-      minX: keepX - contentW,
-      maxX: vpWidth - keepX,
-      minY: keepY - contentH,
-      maxY: vpHeight - keepY,
-    };
-  }
+  // cameraBounds moved to modules/camera-engine.js
 
   // Apple WWDC "Designing Fluid Interfaces" non-linear rubber-band & exact inverse.
-  function rubberBand(overflow, dim) {
-    const d = Math.max(dim, 0.001);
-    return (overflow * d * RUBBER_COEFF) / (d + RUBBER_COEFF * overflow);
-  }
-  function unrubberBand(offset, dim) {
-    const d = Math.max(dim, 0.001);
-    const clamped = Math.min(offset, d * 0.94);
-    return (clamped * d) / (RUBBER_COEFF * (d - clamped));
-  }
-  function applyRubber(raw, min, max, dim) {
-    if (raw < min) return min - rubberBand(min - raw, dim);
-    if (raw > max) return max + rubberBand(raw - max, dim);
-    return raw;
-  }
-  function invertRubber(pos, min, max, dim) {
-    if (pos < min) return min - unrubberBand(min - pos, dim);
-    if (pos > max) return max + unrubberBand(pos - max, dim);
-    return pos;
-  }
+  // rubberBand moved to modules/spring-physics.js
+  // unrubberBand moved to modules/spring-physics.js
+  // applyRubber moved to modules/spring-physics.js
+  // invertRubber moved to modules/spring-physics.js
 
   // Exact analytical critically-damped spring: x'' + 2*w*x' + w^2*(x - target) = 0.
   
@@ -579,155 +661,21 @@ export function mountJourney(root, data, options = {}) {
     suppressClick: false,
   };
 
-  function maxWheelIndex() { return Math.max(0, sequence.length - 1); }
+  // maxWheelIndex moved to modules/detail-wheel.js
 
-  function renderWheel() {
-    if (!sequence.length) return;
-    const cushion = Math.max(0, (wheel.curActiveH / 2) + WHEEL_GAP + 10 - WHEEL_STEP);
-    for (let i = 0; i < wheelEntries.length; i++) {
-      const entry = wheelEntries[i];
-      const d = i - wheel.pos;
-      const absD = Math.abs(d);
-      const y = d * WHEEL_STEP + Math.sign(d) * Math.min(1, absD) * cushion;
-      const op = absD > 7 ? 0 : Math.max(0.22, 1 - absD * 0.14);
-      entry.style.transform = `translate3d(0, calc(-50% + ${y.toFixed(2)}px), 0)`;
-      entry.style.opacity = op.toFixed(3);
-      entry.style.pointerEvents = op < 0.15 ? 'none' : '';
-    }
-  }
+  // renderWheel moved to modules/detail-wheel.js
 
-  function stopWheelMotion() {
-    wheel.mode = 'idle';
-    wheel.vel = 0;
-    clearTimeout(wheel.snapTimer);
-    wheel.snapTimer = 0;
-    if (wheel.raf) { cancelAnimationFrame(wheel.raf); wheel.raf = 0; }
-  }
+  // stopWheelMotion moved to modules/detail-wheel.js
 
-  function scheduleWheelFrame() {
-    if (wheel.raf) return;
-    wheel.raf = requestAnimationFrame(stepWheel);
-  }
+  // scheduleWheelFrame moved to modules/detail-wheel.js
 
-  function syncDetailToWheelIndex(index) {
-    const clamped = clamp(Math.round(index), 0, maxWheelIndex());
-    const entry = sequence[clamped];
-    if (entry && dialog.open && detail.node?.id !== entry.node.id) {
-      switchDetail(entry.node, {fromWheel:true});
-    }
-  }
+  // syncDetailToWheelIndex moved to modules/detail-wheel.js
 
-  function springWheelTo(targetIndex, {animate = true} = {}) {
-    const target = clamp(targetIndex, 0, maxWheelIndex());
-    wheel.target = target;
-    wheel.rawTarget = target;
-    clearTimeout(wheel.snapTimer);
-    wheel.snapTimer = 0;
-    if (!animate || reducedMotion.matches || (Math.abs(wheel.pos - target) < 0.002 && Math.abs(wheel.curActiveH - wheel.activeH) < 0.5)) {
-      stopWheelMotion();
-      wheel.pos = target;
-      wheel.curActiveH = wheel.activeH;
-      renderWheel();
-      return;
-    }
-    wheel.mode = 'glide';
-    wheel.syncOnGlide = false;
-    wheel.settleK = WHEEL_SETTLE_K;
-    wheel.vel = 0;
-    wheel.last = performance.now();
-    scheduleWheelFrame();
-  }
+  // springWheelTo moved to modules/detail-wheel.js
 
-  function stepWheel(now) {
-    wheel.raf = 0;
-    if (wheel.mode === 'idle') return;
-    const dt = clamp(now - wheel.last, 1, 32);
-    wheel.last = now;
-    const maxIdx = maxWheelIndex();
-    wheel.curActiveH += (wheel.activeH - wheel.curActiveH) * (1 - Math.exp(-0.022 * dt));
+  // stepWheel moved to modules/detail-wheel.js
 
-    if (wheel.mode === 'inertia') {
-      const out = wheel.pos < 0 || wheel.pos > maxIdx;
-      if (out) {
-        const edge = clamp(wheel.pos, 0, maxIdx);
-        wheel.mode = 'glide';
-        wheel.target = wheel.rawTarget = edge;
-        wheel.settleK = WHEEL_SETTLE_K;
-        wheel.syncOnGlide = false;
-        wheel.vel = 0;
-      } else {
-        const decay = Math.pow(WHEEL_DECEL, dt);
-        wheel.pos += wheel.vel * (decay - 1) / LN_WHEEL_DECEL;
-        wheel.vel *= decay;
-        syncDetailToWheelIndex(wheel.pos);
-        if (Math.abs(wheel.vel) < 0.0022) {
-          const target = clamp(Math.round(wheel.pos), 0, maxIdx);
-          syncDetailToWheelIndex(target);
-          wheel.mode = 'glide';
-          wheel.syncOnGlide = false;
-          wheel.settleK = WHEEL_SETTLE_K;
-          wheel.target = wheel.rawTarget = target;
-          wheel.vel = 0;
-        }
-      }
-      renderWheel();
-      if (wheel.mode !== 'idle') scheduleWheelFrame();
-      return;
-    }
-
-    if (wheel.mode === 'glide') {
-      // First-order exponential ease: weighted, silky, and mathematically zero-overshoot.
-      const alpha = 1 - Math.exp(-wheel.settleK * dt);
-      wheel.pos += (wheel.target - wheel.pos) * alpha;
-      if (wheel.syncOnGlide) syncDetailToWheelIndex(wheel.pos);
-      if (Math.abs(wheel.pos - wheel.target) < 0.002 && Math.abs(wheel.curActiveH - wheel.activeH) < 0.5) {
-        wheel.pos = wheel.target;
-        wheel.curActiveH = wheel.activeH;
-        wheel.mode = 'idle';
-      }
-      renderWheel();
-      if (wheel.mode !== 'idle') scheduleWheelFrame();
-    }
-  }
-
-  function scrubWheelBy(deltaIndex) {
-    clearTimeout(wheel.snapTimer);
-    const maxIdx = maxWheelIndex();
-    if (wheel.mode === 'idle') wheel.rawTarget = wheel.pos;
-    // Clamp excess overscroll so scrolling hard against an end never accumulates debt.
-    wheel.rawTarget = clamp(wheel.rawTarget + deltaIndex, -0.9, maxIdx + 0.9);
-    const raw = wheel.rawTarget;
-    if (raw < 0) wheel.target = -rubberBand(-raw, WHEEL_RUBBER);
-    else if (raw > maxIdx) wheel.target = maxIdx + rubberBand(raw - maxIdx, WHEEL_RUBBER);
-    else wheel.target = raw;
-    if (reducedMotion.matches) {
-      const detent = clamp(Math.round(wheel.target), 0, maxIdx);
-      wheel.pos = wheel.target = wheel.rawTarget = detent;
-      wheel.curActiveH = wheel.activeH;
-      syncDetailToWheelIndex(detent);
-      renderWheel();
-      return;
-    }
-    wheel.syncOnGlide = true;
-    wheel.settleK = WHEEL_FOLLOW_K;
-    if (wheel.mode !== 'glide') {
-      wheel.mode = 'glide';
-      wheel.last = performance.now();
-    }
-    scheduleWheelFrame();
-    wheel.snapTimer = setTimeout(() => {
-      wheel.snapTimer = 0;
-      const detent = clamp(Math.round(wheel.target), 0, maxWheelIndex());
-      wheel.target = wheel.rawTarget = detent;
-      wheel.syncOnGlide = true;
-      wheel.settleK = WHEEL_SETTLE_K;
-      if (wheel.mode !== 'glide') {
-        wheel.mode = 'glide';
-        wheel.last = performance.now();
-      }
-      scheduleWheelFrame();
-    }, 105);
-  }
+  // scrubWheelBy moved to modules/detail-wheel.js
 
   // Direct pointer drag-scrub on the left focus list with calm inertia + zero-bounce detent.
   outline.addEventListener('pointerdown', event => {
@@ -801,109 +749,17 @@ export function mountJourney(root, data, options = {}) {
   let detailFlipActive = false;
   let activeGhost = null;
 
-  function clearFlipGhost() {
-    if (!activeGhost) return;
-    for (const el of activeGhost) el.remove();
-    activeGhost = null;
-  }
+  // clearFlipGhost moved to modules/detail-motion.js
 
-  function animateDetailOpen(sourceRect) {
-    clearFlipGhost();
-    if (reducedMotion.matches) { lastDetailRect = imageFrame.getBoundingClientRect(); return; }
-    for (const anim of imageFrame.getAnimations()) anim.cancel();
-    for (const anim of detailVeil.getAnimations()) anim.cancel();
-    for (const anim of outline.getAnimations()) anim.cancel();
-    for (const anim of bar.getAnimations()) anim.cancel();
-    const targetRect = imageFrame.getBoundingClientRect();
-    lastDetailRect = targetRect;
-    detailVeil.animate([{opacity:0}, {opacity:1}], {duration:200, easing:EASE_OUT});
-    outline.animate([
-      {opacity:0, transform:'translate3d(-10px, 0, 0)'},
-      {opacity:1, transform:'translate3d(0, 0, 0)'},
-    ], {duration:240, easing:EASE_OUT});
-    bar.animate([{opacity:0}, {opacity:1}], {duration:200, easing:EASE_OUT});
-    if (sourceRect && sourceRect.width > 0 && sourceRect.height > 0 && targetRect.width > 0 && targetRect.height > 0) {
-      const dx = (sourceRect.left + sourceRect.width / 2) - (targetRect.left + targetRect.width / 2);
-      const dy = (sourceRect.top + sourceRect.height / 2) - (targetRect.top + targetRect.height / 2);
-      const sx = clamp(sourceRect.width / targetRect.width, 0.12, 2);
-      const sy = clamp(sourceRect.height / targetRect.height, 0.12, 2);
-      detailFlipActive = true;
-      const anim = imageFrame.animate([
-        {transform:`translate3d(${dx}px, ${dy}px, 0) scale(${sx}, ${sy})`, opacity:0.94},
-        {transform:'translate3d(0, 0, 0) scale(1, 1)', opacity:1},
-      ], {duration:300, easing:SPRING_SNAPPY});
-      const done = () => { detailFlipActive = false; updateDetailScale(); };
-      anim.onfinish = done;
-      anim.oncancel = done;
-    } else {
-      imageFrame.animate([
-        {transform:'scale(0.96)', opacity:0},
-        {transform:'scale(1)', opacity:1},
-      ], {duration:240, easing:SPRING_SNAPPY});
-    }
-  }
+  // animateDetailOpen moved to modules/detail-motion.js
 
-  function animateDetailClose(node, fromRect, imgSrc, platform, borderRadius) {
-    clearFlipGhost();
-    if (reducedMotion.matches || !fromRect || !fromRect.width || !fromRect.height || !imgSrc) return;
-    const dest = node ? triggerFor(node) : null;
-    const destRect = dest?.isConnected ? dest.getBoundingClientRect() : null;
-    const visibleOnCanvas = Boolean(destRect && destRect.width > 0 && destRect.height > 0 &&
-      destRect.right > vpLeft && destRect.left < vpLeft + vpWidth && destRect.bottom > vpTop && destRect.top < vpTop + vpHeight);
-    const veil = make('div', {class:'flip-veil', 'aria-hidden':'true'});
-    const ghost = make('div', {class:'flip-ghost smooth-corners', 'data-platform':platform || 'desktop-web', 'aria-hidden':'true'}, make('img', {src:imgSrc, alt:''}));
-    Object.assign(ghost.style, {
-      left:`${fromRect.left}px`, top:`${fromRect.top}px`, width:`${fromRect.width}px`, height:`${fromRect.height}px`,
-      borderRadius:borderRadius || '',
-    });
-    overlayHost.append(veil, ghost);
-    activeGhost = [veil, ghost];
-    veil.animate([{opacity:1}, {opacity:0}], {duration:200, easing:EASE_OUT, fill:'forwards'});
-    let keyframes;
-    if (visibleOnCanvas) {
-      const dx = (destRect.left + destRect.width / 2) - (fromRect.left + fromRect.width / 2);
-      const dy = (destRect.top + destRect.height / 2) - (fromRect.top + fromRect.height / 2);
-      const sx = clamp(destRect.width / fromRect.width, 0.12, 2);
-      const sy = clamp(destRect.height / fromRect.height, 0.12, 2);
-      keyframes = [
-        {transform:'translate3d(0, 0, 0) scale(1, 1)', opacity:1},
-        {transform:`translate3d(${dx}px, ${dy}px, 0) scale(${sx}, ${sy})`, opacity:0.08},
-      ];
-    } else {
-      keyframes = [
-        {transform:'scale(1)', opacity:1},
-        {transform:'scale(0.94)', opacity:0},
-      ];
-    }
-    const anim = ghost.animate(keyframes, {duration:250, easing:EASE_OUT, fill:'forwards'});
-    const cleanup = () => {
-      if (activeGhost?.[1] === ghost) activeGhost = null;
-      veil.remove(); ghost.remove();
-    };
-    anim.onfinish = cleanup;
-    anim.oncancel = cleanup;
-  }
+  // animateDetailClose moved to modules/detail-motion.js
 
   // ---------------------------------------------------------------------------
   // Camera Commit, Physics Step & Geodesic Flight
   // ---------------------------------------------------------------------------
   // Single-property GPU commit; snaps to device pixel grid only at rest.
-  function commitCamera(snap = false) {
-    let x = cam.x, y = cam.y;
-    if (snap) {
-      const dpr = window.devicePixelRatio || 1;
-      x = Math.round(x * dpr) / dpr;
-      y = Math.round(y * dpr) / dpr;
-    }
-    canvas.style.transform = `matrix(${cam.scale},0,0,${cam.scale},${x},${y})`;
-    const pct = `${Math.round(cam.scale * 100)}%`;
-    if (pct !== lastZoomText) { zoomValue.textContent = pct; lastZoomText = pct; }
-    const outDisabled = cam.scale <= MIN_SCALE + 1e-4;
-    const inDisabled = cam.scale >= MAX_SCALE - 1e-4;
-    if (outDisabled !== lastZoomOutDisabled) { zoomOut.disabled = outDisabled; lastZoomOutDisabled = outDisabled; }
-    if (inDisabled !== lastZoomInDisabled) { zoomIn.disabled = inDisabled; lastZoomInDisabled = inDisabled; }
-    drawMinimap();
-  }
+  // commitCamera moved to modules/camera-engine.js
 
   // ---------------------------------------------------------------------------
   // High-DPI Interactive Spatial Minimap (Toggle with M)
@@ -913,94 +769,11 @@ export function mountJourney(root, data, options = {}) {
   let minimapScrub = null;
   let minimapGeom = {scale:1, ox:0, oy:0, w:160, h:100};
 
-  function updateMinimapVisibility() {
-    const fitsAll = view.width * cam.scale <= vpWidth + 4 && view.height * cam.scale <= vpHeight + 4;
-    minimap.classList.toggle('is-hidden', minimapUserHidden || fitsAll);
-  }
+  // updateMinimapVisibility moved to modules/minimap.js
 
-  function drawMinimap() {
-    if (!minimapCtx || !view) return;
-    updateMinimapVisibility();
-    if (minimap.classList.contains('is-hidden')) return;
-    const cssW = minimapCanvas.clientWidth || 160;
-    const cssH = minimapCanvas.clientHeight || 100;
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const pw = Math.round(cssW * dpr), ph = Math.round(cssH * dpr);
-    if (minimapCanvas.width !== pw || minimapCanvas.height !== ph) {
-      minimapCanvas.width = pw; minimapCanvas.height = ph;
-    }
-    const pad = 6;
-    const s = Math.min((cssW - pad * 2) / Math.max(1, view.width), (cssH - pad * 2) / Math.max(1, view.height));
-    const ox = (cssW - view.width * s) / 2;
-    const oy = (cssH - view.height * s) / 2;
-    minimapGeom = {scale:s, ox, oy, w:cssW, h:cssH};
+  // drawMinimap moved to modules/minimap.js
 
-    minimapCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    minimapCtx.clearRect(0, 0, cssW, cssH);
-    const dark = theme === 'dark';
-    // Subtle expanded branch frames footprint.
-    for (const rect of branchRegionRects.values()) {
-      minimapCtx.fillStyle = dark ? 'rgba(255,255,255,0.035)' : 'rgba(0,0,0,0.025)';
-      minimapCtx.strokeStyle = dark ? 'rgba(255,255,255,0.10)' : 'rgba(0,0,0,0.07)';
-      minimapCtx.lineWidth = 0.75;
-      minimapCtx.beginPath();
-      minimapCtx.roundRect(ox + rect.x * s, oy + rect.y * s, Math.max(4, rect.width * s), Math.max(4, rect.height * s), 3);
-      minimapCtx.fill();
-      minimapCtx.stroke();
-    }
-    // Delicate flow edges footprint.
-    minimapCtx.strokeStyle = dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.08)';
-    minimapCtx.lineWidth = 0.75;
-    minimapCtx.beginPath();
-    for (const edge of view.edges) {
-      if (!edge.points?.length) continue;
-      minimapCtx.moveTo(ox + edge.points[0][0] * s, oy + edge.points[0][1] * s);
-      for (let i = 1; i < edge.points.length; i++) minimapCtx.lineTo(ox + edge.points[i][0] * s, oy + edge.points[i][1] * s);
-    }
-    minimapCtx.stroke();
-    // Airy neutral nodes footprint.
-    for (const node of view.nodes) {
-      const nw = (node.width || 160) * s;
-      let nh = (node.kind === 'screen' ? (node.width || 160) * 0.65 : 68) * s;
-      if (node.kind === 'screen') {
-        const sc = data.screens[node.screen];
-        const v = sc && variantFor(sc);
-        if (v?.width && v?.height) nh = nw * (v.height / v.width);
-      }
-      minimapCtx.fillStyle = node.kind === 'screen'
-        ? (dark ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.11)')
-        : (dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.06)');
-      minimapCtx.beginPath();
-      minimapCtx.roundRect(ox + node.x * s, oy + node.y * s, Math.max(2, nw), Math.max(2, nh), 2);
-      minimapCtx.fill();
-    }
-    // Crisp, low-contrast hairline viewport reticle.
-    const vx = Math.round((-cam.x / cam.scale) * s + ox) + 0.5;
-    const vy = Math.round((-cam.y / cam.scale) * s + oy) + 0.5;
-    const vw = Math.max(6, Math.round((vpWidth / cam.scale) * s));
-    const vh = Math.max(6, Math.round((vpHeight / cam.scale) * s));
-    minimapCtx.fillStyle = dark ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.03)';
-    minimapCtx.strokeStyle = dark ? 'rgba(255,255,255,0.24)' : 'rgba(0,0,0,0.18)';
-    minimapCtx.lineWidth = 0.75;
-    minimapCtx.beginPath();
-    minimapCtx.roundRect(vx, vy, vw, vh, 3.5);
-    minimapCtx.fill();
-    minimapCtx.stroke();
-  }
-
-  function panToMinimapPoint(clientX, clientY, animate = false) {
-    const rect = minimapCanvas.getBoundingClientRect();
-    const mx = clientX - rect.left;
-    const my = clientY - rect.top;
-    const wx = (mx - minimapGeom.ox) / minimapGeom.scale;
-    const wy = (my - minimapGeom.oy) / minimapGeom.scale;
-    fitting = false;
-    const b = cameraBounds(cam.scale);
-    const tx = clamp(vpWidth / 2 - wx * cam.scale, b.minX, b.maxX);
-    const ty = clamp(vpHeight / 2 - wy * cam.scale, b.minY, b.maxY);
-    if (animate) flyTo(tx, ty, cam.scale, {animate:true});
-    else { stopMotion(); cam.x = tx; cam.y = ty; commitCamera(false); }
-  }
+  // panToMinimapPoint moved to modules/minimap.js
 
   minimap.addEventListener('pointerdown', event => {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
@@ -1039,90 +812,19 @@ export function mountJourney(root, data, options = {}) {
 
   let paletteOpen = false, paletteMatches = [], paletteIndex = 0, paletteReturnFocus = null;
 
-  function paletteEntries() {
-    const entries = [];
-    const mainNodes = data.graph.nodes;
-    for (const node of mainNodes) {
-      entries.push({kind:node.kind, label:node.title, meta:node.kind === 'screen' ? 'Screen' : node.kind === 'decision' ? 'Decision' : 'Step', node});
-    }
-    for (const branch of (data.branches || [])) {
-      for (const node of branch.nodes) {
-        entries.push({kind:node.kind, label:node.title, meta:branch.title, node, branch});
-      }
-    }
-    entries.push(
-      {kind:'action', label:'Fit to screen', meta:'0', run:() => fitCanvas({animate:true})},
-      {kind:'action', label:'Reset zoom to 100%', meta:'1', run:() => { syncViewportMetrics(); fitting = false; const wx = (vpWidth / 2 - cam.x) / cam.scale, wy = (vpHeight / 2 - cam.y) / cam.scale; flyTo(vpWidth / 2 - wx, vpHeight / 2 - wy, 1, {animate:true}); }},
-      {kind:'action', label:`Switch to ${theme === 'light' ? 'Dark' : 'Light'} mode`, meta:'Theme', run:() => setTheme(theme === 'light' ? 'dark' : 'light', {animate:true})},
-      {kind:'action', label:`${minimapUserHidden ? 'Show' : 'Hide'} minimap`, meta:'M', run:() => { minimapUserHidden = !minimapUserHidden; drawMinimap(); }},
-    );
-    if (installButton) entries.push({kind:'action', label:'Copy install command', meta:'CLI', run:() => installButton.click()});
-    return entries;
-  }
+  // paletteEntries moved to modules/command-palette.js
 
   
 
-  function renderPalette() {
-    const q = paletteInput.value.trim();
-    paletteMatches = paletteEntries()
-      .map(item => ({item, score:Math.max(fuzzyScore(q, item.label), fuzzyScore(q, item.meta) * 0.6)}))
-      .filter(entry => entry.score > 0)
-      .sort((a, b) => b.score - a.score)
-      .slice(0, 12)
-      .map(entry => entry.item);
-    paletteIndex = clamp(paletteIndex, 0, Math.max(0, paletteMatches.length - 1));
-    if (!paletteMatches.length) {
-      paletteList.replaceChildren(make('li', {class:'palette-empty'}, 'No matching nodes or actions'));
-      return;
-    }
-    paletteList.replaceChildren(...paletteMatches.map((item, i) => {
-      const btn = make('button', {class:'palette-item', type:'button', role:'option', 'aria-selected':String(i === paletteIndex), onMouseenter:() => { paletteIndex = i; updatePaletteSelection(); }, onClick:event => executePaletteItem(item, event.shiftKey)},
-        make('span', {}, item.label), make('span', {class:'palette-meta'}, item.meta));
-      return make('li', {}, btn);
-    }));
-  }
+  // renderPalette moved to modules/command-palette.js
 
-  function updatePaletteSelection() {
-    const buttons = paletteList.querySelectorAll('.palette-item');
-    buttons.forEach((btn, i) => btn.setAttribute('aria-selected', String(i === paletteIndex)));
-    buttons[paletteIndex]?.scrollIntoView?.({block:'nearest'});
-  }
+  // updatePaletteSelection moved to modules/command-palette.js
 
-  function openPalette() {
-    if (paletteOpen || dialog.open) return;
-    paletteReturnFocus = getActiveElement();
-    paletteOpen = true;
-    paletteInput.value = '';
-    paletteIndex = 0;
-    paletteOverlay.hidden = false;
-    renderPalette();
-    paletteInput.focus();
-    if (!reducedMotion.matches) {
-      paletteOverlay.animate([{opacity:0}, {opacity:1}], {duration:160, easing:EASE_OUT});
-      paletteCard.animate([
-        {opacity:0, transform:'translate3d(0, -8px, 0) scale(0.97)'},
-        {opacity:1, transform:'translate3d(0, 0, 0) scale(1)'},
-      ], {duration:220, easing:SPRING_SNAPPY});
-    }
-  }
+  // openPalette moved to modules/command-palette.js
 
-  function closePalette({restoreFocus = true} = {}) {
-    if (!paletteOpen) return;
-    paletteOpen = false;
-    paletteOverlay.hidden = true;
-    if (restoreFocus && paletteReturnFocus?.isConnected) paletteReturnFocus.focus({preventScroll:true});
-    paletteReturnFocus = null;
-  }
+  // closePalette moved to modules/command-palette.js
 
-  function executePaletteItem(item, openDetailDirect = false) {
-    closePalette({restoreFocus:false});
-    if (item.run) { item.run(); viewport.focus({preventScroll:true}); return; }
-    const target = resolveNode(item.node.id);
-    if (!target) return;
-    if (openDetailDirect && target.kind === 'screen') { openScreen(target); return; }
-    locateNode(target, {animate:true});
-    nodeEls.get(target.id)?.focus({preventScroll:true});
-  }
+  // executePaletteItem moved to modules/command-palette.js
 
   paletteOverlay.addEventListener('click', event => { if (event.target === paletteOverlay) closePalette(); });
   paletteInput.addEventListener('input', () => { paletteIndex = 0; renderPalette(); });
@@ -1143,509 +845,72 @@ export function mountJourney(root, data, options = {}) {
   let warmTaskController = null;
   let warmRunId = 0;
 
-  function isNodeInViewport(node, margin = 120) {
-    if (!node) return false;
-    const w = node.width || 160;
-    const sc = node.kind === 'screen' ? data.screens[node.screen] : null;
-    const v = sc && variantFor(sc);
-    const h = v?.width && v?.height ? w * (v.height / v.width) + 60 : 280;
-    const sx0 = node.x * cam.scale + cam.x;
-    const sy0 = node.y * cam.scale + cam.y;
-    const sx1 = (node.x + w) * cam.scale + cam.x;
-    const sy1 = (node.y + h) * cam.scale + cam.y;
-    const vw = vpWidth || window.innerWidth || 1200;
-    const vh = vpHeight || window.innerHeight || 800;
-    return sx1 >= -margin && sx0 <= vw + margin && sy1 >= -margin && sy0 <= vh + margin;
-  }
+  // isNodeInViewport moved to modules/image-cache.js
 
-  function distanceToViewportCenter(node) {
-    const vw = vpWidth || window.innerWidth || 1200;
-    const vh = vpHeight || window.innerHeight || 800;
-    const wcx = (vw / 2 - cam.x) / Math.max(0.05, cam.scale);
-    const wcy = (vh / 2 - cam.y) / Math.max(0.05, cam.scale);
-    const nx = node.x + (node.width || 160) / 2;
-    const ny = node.y + 140;
-    return Math.hypot(nx - wcx, ny - wcy);
-  }
+  // distanceToViewportCenter moved to modules/image-cache.js
 
-  function retainDecoded(url, entry) {
-    if (decodedCache.has(url)) decodedCache.delete(url);
-    decodedCache.set(url, entry);
-    if (decodedCache.size > MAX_DECODE_CACHE) {
-      const oldestKey = decodedCache.keys().next().value;
-      const oldest = decodedCache.get(oldestKey);
-      oldest?.bitmap?.close?.();
-      decodedCache.delete(oldestKey);
-    }
-  }
+  // retainDecoded moved to modules/image-cache.js
 
-  function warmUrlToCache(url, priority = 'low') {
-    if (!url) return Promise.resolve();
-    const existing = decodedCache.get(url);
-    if (existing) return existing.promise;
-    const img = new Image();
-    img.decoding = 'async';
-    if ('fetchPriority' in img) img.fetchPriority = priority;
-    img.src = url;
-    const promise = decodeImage(img).then(() => {
-      // Optional off-main-thread GPU bitmap retention when available (keeps detail/branch switches instant).
-      if (typeof createImageBitmap === 'function' && img.naturalWidth > 0) {
-        return createImageBitmap(img).then(bitmap => {
-          const rec = decodedCache.get(url);
-          if (rec) rec.bitmap = bitmap;
-          else bitmap.close?.();
-        }).catch(() => {});
-      }
-    });
-    retainDecoded(url, {img, bitmap: null, promise});
-    return promise;
-  }
+  // warmUrlToCache moved to modules/image-cache.js
 
-  function warmBindingStandby(binding, targetTheme, priority = 'low') {
-    if (!binding?.button?.isConnected || binding.failed) return Promise.resolve();
-    const existing = binding.layers[targetTheme];
-    if (existing?.isConnected && existing.complete && existing.naturalWidth > 0) return Promise.resolve();
-    const img = createLayerImage(binding, targetTheme, {priority, standby: targetTheme !== theme});
-    return decodeImage(img).then(() => {
-      if (signal.aborted || !binding.button.isConnected || binding.failed) return;
-      if (!img.isConnected && img.naturalWidth > 0) {
-        // Attach only after decode completes so DOM never carries half-loaded standby images.
-        binding.button.append(img);
-      }
-    });
-  }
+  // warmBindingStandby moved to modules/image-cache.js
 
-  function prefetchDetailNeighbors(index) {
-    const alt = theme === 'light' ? 'dark' : 'light';
-    for (const offset of [0, 1, -1, 2]) {
-      const entry = sequence[index + offset];
-      if (!entry) continue;
-      const screen = data.screens[entry.node.screen];
-      if (!screen) continue;
-      if (offset !== 0) warmUrlToCache(variantFor(screen, theme).src, 'low');
-      warmUrlToCache(variantFor(screen, alt).src, 'low');
-    }
-  }
+  // prefetchDetailNeighbors moved to modules/image-cache.js
 
-  function runPostTask(fn, taskSignal) {
-    if (typeof window.scheduler?.postTask === 'function') {
-      return window.scheduler.postTask(fn, taskSignal ? {signal: taskSignal} : {priority: 'background'}).catch(() => {});
-    }
-    return new Promise(resolve => {
-      const sched = window.requestIdleCallback || (cb => setTimeout(cb, 16));
-      sched(() => {
-        if (!taskSignal?.aborted) Promise.resolve(fn()).finally(resolve);
-        else resolve();
-      });
-    });
-  }
+  // runPostTask moved to modules/image-cache.js
 
-  function cancelWarmup() {
-    clearTimeout(warmTimer);
-    warmTimer = 0;
-    warmRunId++;
-    try { warmTaskController?.abort(); } catch {}
-    warmTaskController = null;
-  }
+  // cancelWarmup moved to modules/image-cache.js
 
-  function scheduleOppositeThemeWarmup(delayMs = 200) {
-    if (signal.aborted || !initialLoadSettled) return;
-    cancelWarmup();
-    warmTimer = setTimeout(() => {
-      warmTimer = 0;
-      if (signal.aborted) return;
-      startOppositeThemeWarmup('background');
-    }, Math.min(delayMs, 600));
-  }
+  // scheduleOppositeThemeWarmup moved to modules/image-cache.js
 
-  function startOppositeThemeWarmup(initialPriority = 'background') {
-    const runId = ++warmRunId;
-    const alt = theme === 'light' ? 'dark' : 'light';
-    const hasTaskCtrl = typeof TaskController === 'function' && typeof window.scheduler?.postTask === 'function';
-    warmTaskController = hasTaskCtrl ? new TaskController({priority: initialPriority}) : null;
-    const taskSignal = warmTaskController?.signal;
+  // startOppositeThemeWarmup moved to modules/image-cache.js
 
-    // Sort all mounted cards: currently visible in viewport first, then by distance to viewport center.
-    const ranked = imageBindings
-      .filter(b => !b.layers[alt]?.isConnected)
-      .map(b => ({binding: b, visible: isNodeInViewport(b.node, 160), dist: distanceToViewportCenter(b.node)}))
-      .sort((a, b) => (a.visible === b.visible ? a.dist - b.dist : a.visible ? -1 : 1));
-
-    let cursor = 0;
-    const pump = () => {
-      if (signal.aborted || runId !== warmRunId || taskSignal?.aborted) return;
-      if (cursor >= ranked.length) return;
-      const batch = ranked.slice(cursor, cursor + 3);
-      cursor += batch.length;
-      runPostTask(async () => {
-        if (signal.aborted || runId !== warmRunId) return;
-        await Promise.all(batch.map(({binding, visible}) =>
-          warmBindingStandby(binding, alt, visible ? 'high' : 'low')));
-        pump();
-      }, taskSignal);
-    };
-    pump();
-  }
-
-  function escalateOppositeThemeWarmup() {
-    if (signal.aborted) return;
-    const alt = theme === 'light' ? 'dark' : 'light';
-    // Dynamically promote in-flight scheduler task priority on hover/focus intent (Chrome 94+ / Firefox 142+).
-    if (warmTaskController?.setPriority) {
-      try { warmTaskController.setPriority('user-blocking'); } catch {}
-    }
-    // Immediately kick off high-priority decode for every visible card in the viewport.
-    for (const binding of imageBindings) {
-      if (isNodeInViewport(binding.node, 160)) {
-        warmBindingStandby(binding, alt, 'high');
-      }
-    }
-    if (detail.node) {
-      warmUrlToCache(variantFor(data.screens[detail.node.screen], alt).src, 'high');
-    }
-  }
+  // escalateOppositeThemeWarmup moved to modules/image-cache.js
 
   let motion = null;
   let rafId = 0;
   let wheelSettleTimer = 0;
 
-  function stopMotion() {
-    motion = null;
-    clearTimeout(wheelSettleTimer);
-    wheelSettleTimer = 0;
-  }
+  // stopMotion moved to modules/camera-engine.js
 
-  function scheduleFrame() {
-    if (rafId) return;
-    rafId = requestAnimationFrame(onFrame);
-  }
+  // scheduleFrame moved to modules/camera-engine.js
 
-  function onFrame(now) {
-    rafId = 0;
-    if (motion) {
-      stepMotion(now);
-      commitCamera(!motion);
-      if (motion) scheduleFrame();
-    }
-  }
+  // onFrame moved to modules/camera-engine.js
 
-  function stepMotion(now) {
-    const m = motion;
-    if (!m) return;
-    if (m.mode === 'flyTo') {
-      const elapsed = Math.max(0, now - m.start);
-      const p = m.duration <= 0 ? 1 : Math.min(1, elapsed / m.duration);
-      const t = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
-      if (p >= 1) {
-        cam.x = m.targetX; cam.y = m.targetY; cam.scale = m.targetScale;
-        motion = null;
-        return;
-      }
-      let cx, cy, w;
-      if (m.pureZoom) {
-        cx = m.ux0; cy = m.uy0;
-        w = m.w0 * Math.exp(m.zoomDir * FLY_RHO * m.S * t);
-      } else {
-        const s = t * m.S;
-        const rs = FLY_RHO * s + m.r0;
-        const u = (m.w0 / (m.rho2 * m.d1)) * (m.coshr0 * Math.tanh(rs) - m.sinhr0);
-        w = m.w0 * m.coshr0 / Math.cosh(rs);
-        cx = m.ux0 + u * m.dx;
-        cy = m.uy0 + u * m.dy;
-      }
-      cam.scale = clamp(m.vpW / w, MIN_SCALE, MAX_SCALE);
-      cam.x = m.vpW / 2 - cx * cam.scale;
-      cam.y = m.vpH / 2 - cy * cam.scale;
-      return;
-    }
+  // stepMotion moved to modules/camera-engine.js
 
-    const dt = clamp(now - m.last, 1, 32);
-    m.last = now;
+  // isOutOfBounds moved to modules/camera-engine.js
 
-    if (m.mode === 'inertia') {
-      const b = cameraBounds(cam.scale);
-      const outX = cam.x < b.minX || cam.x > b.maxX;
-      const outY = cam.y < b.minY || cam.y > b.maxY;
-      const decay = Math.pow(DECEL, dt);
-      const factor = (decay - 1) / LN_DECEL;
-      const prevX = cam.x, prevY = cam.y;
-      if (outX) {
-        [cam.x, m.vx] = stepSpring(cam.x, m.vx, clamp(cam.x, b.minX, b.maxX), BOUND_OMEGA, dt);
-      } else {
-        cam.x += m.vx * factor;
-        m.vx *= decay;
-      }
-      if (outY) {
-        [cam.y, m.vy] = stepSpring(cam.y, m.vy, clamp(cam.y, b.minY, b.maxY), BOUND_OMEGA, dt);
-      } else {
-        cam.y += m.vy * factor;
-        m.vy *= decay;
-      }
-      m.traveled = (m.traveled || 0) + Math.hypot(cam.x - prevX, cam.y - prevY);
-      const errX = Math.abs(cam.x - clamp(cam.x, b.minX, b.maxX));
-      const errY = Math.abs(cam.y - clamp(cam.y, b.minY, b.maxY));
-      if (errX < 0.05 && errY < 0.05 && Math.hypot(m.vx, m.vy) < 0.005) {
-        cam.x = clamp(cam.x, b.minX, b.maxX);
-        cam.y = clamp(cam.y, b.minY, b.maxY);
-        motion = null;
-      }
-      return;
-    }
+  // settleBoundsIfNeeded moved to modules/camera-engine.js
 
-    if (m.mode === 'spring') {
-      if (m.lockAnchor) {
-        const logS = Math.log(cam.scale);
-        const [nextLog, nextV] = stepSpring(logS, m.vLogScale, m.targetLogScale, m.omega, dt);
-        m.vLogScale = nextV;
-        cam.scale = clamp(Math.exp(nextLog), MIN_SCALE, MAX_SCALE);
-        cam.x = m.anchorSX - m.anchorWX * cam.scale;
-        cam.y = m.anchorSY - m.anchorWY * cam.scale;
-        if (Math.abs(nextLog - m.targetLogScale) < 0.0004 && Math.abs(nextV) < 0.00005) {
-          cam.scale = clamp(Math.exp(m.targetLogScale), MIN_SCALE, MAX_SCALE);
-          cam.x = m.anchorSX - m.anchorWX * cam.scale;
-          cam.y = m.anchorSY - m.anchorWY * cam.scale;
-          motion = null;
-          settleBoundsIfNeeded();
-        }
-        return;
-      }
-      const [nextX, nextVx] = stepSpring(cam.x, m.vx, m.targetX, m.omega, dt);
-      const [nextY, nextVy] = stepSpring(cam.y, m.vy, m.targetY, m.omega, dt);
-      cam.x = nextX; m.vx = nextVx;
-      cam.y = nextY; m.vy = nextVy;
-      if (Math.hypot(cam.x - m.targetX, cam.y - m.targetY) < 0.08 && Math.hypot(m.vx, m.vy) < 0.005) {
-        cam.x = m.targetX; cam.y = m.targetY;
-        motion = null;
-      }
-    }
-  }
-
-  function isOutOfBounds() {
-    const b = cameraBounds(cam.scale);
-    return cam.x < b.minX - 0.5 || cam.x > b.maxX + 0.5 || cam.y < b.minY - 0.5 || cam.y > b.maxY + 0.5;
-  }
-
-  function settleBoundsIfNeeded(vx = 0, vy = 0) {
-    if (!isOutOfBounds()) return;
-    if (reducedMotion.matches) {
-      const b = cameraBounds(cam.scale);
-      cam.x = clamp(cam.x, b.minX, b.maxX);
-      cam.y = clamp(cam.y, b.minY, b.maxY);
-      commitCamera(true);
-      return;
-    }
-    motion = {mode:'inertia', vx, vy, last:performance.now()};
-    scheduleFrame();
-  }
-
-  function startInertia(vx, vy) {
-    if (reducedMotion.matches) {
-      settleBoundsIfNeeded();
-      return;
-    }
-    if (!isOutOfBounds() && Math.hypot(vx, vy) < FLING_MIN_SPEED) return;
-    motion = {mode:'inertia', vx, vy, last:performance.now()};
-    scheduleFrame();
-  }
+  // startInertia moved to modules/camera-engine.js
 
   // van Wijk & Nuij (2003) "Smooth and Efficient Zooming and Panning" geodesic flight.
-  function flyTo(targetX, targetY, targetScale, {animate = true} = {}) {
-    syncViewportMetrics();
-    stopMotion();
-    const s1 = clamp(targetScale, MIN_SCALE, MAX_SCALE);
-    const sameSpot = Math.hypot(targetX - cam.x, targetY - cam.y) < 0.5 && Math.abs(s1 - cam.scale) < 0.0005;
-    if (!animate || reducedMotion.matches || sameSpot || vpWidth <= 0 || vpHeight <= 0) {
-      cam.x = targetX; cam.y = targetY; cam.scale = s1;
-      commitCamera(true);
-      return;
-    }
-    const vpW = vpWidth, vpH = vpHeight;
-    const ux0 = (vpW / 2 - cam.x) / cam.scale;
-    const uy0 = (vpH / 2 - cam.y) / cam.scale;
-    const w0 = vpW / cam.scale;
-    const ux1 = (vpW / 2 - targetX) / s1;
-    const uy1 = (vpH / 2 - targetY) / s1;
-    const w1 = vpW / s1;
-    const dx = ux1 - ux0, dy = uy1 - uy0;
-    const d2 = dx * dx + dy * dy;
-    const d1 = Math.sqrt(d2);
-    const rho2 = FLY_RHO * FLY_RHO;
-    const rho4 = rho2 * rho2;
-    let plan;
-    if (d1 < 1e-3) {
-      const S = Math.abs(Math.log(w1 / w0)) / FLY_RHO;
-      plan = {
-        mode:'flyTo', pureZoom:true, ux0, uy0, w0, S, zoomDir:w1 < w0 ? -1 : 1,
-        vpW, vpH, targetX, targetY, targetScale:s1,
-        start:performance.now(), duration:clamp(S * 240, 200, 420),
-      };
-    } else {
-      const b0 = (w1 * w1 - w0 * w0 + rho4 * d2) / (2 * w0 * rho2 * d1);
-      const b1 = (w1 * w1 - w0 * w0 - rho4 * d2) / (2 * w1 * rho2 * d1);
-      const r0 = Math.asinh(-b0);
-      const r1 = Math.asinh(-b1);
-      const S = Math.abs(r1 - r0) / FLY_RHO;
-      plan = {
-        mode:'flyTo', pureZoom:false, ux0, uy0, w0, dx, dy, d1, rho2,
-        r0, coshr0:Math.cosh(r0), sinhr0:Math.sinh(r0), S,
-        vpW, vpH, targetX, targetY, targetScale:s1,
-        start:performance.now(), duration:clamp(S * 260, 240, 520),
-      };
-    }
-    motion = plan;
-    scheduleFrame();
-  }
+  // flyTo moved to modules/camera-engine.js
 
-  function springPanBy(dx, dy) {
-    fitting = false;
-    const b = cameraBounds(cam.scale);
-    const baseTargetX = motion?.mode === 'spring' && !motion.lockAnchor ? motion.targetX : cam.x;
-    const baseTargetY = motion?.mode === 'spring' && !motion.lockAnchor ? motion.targetY : cam.y;
-    const targetX = clamp(baseTargetX + dx, b.minX, b.maxX);
-    const targetY = clamp(baseTargetY + dy, b.minY, b.maxY);
-    if (reducedMotion.matches) {
-      stopMotion();
-      cam.x = targetX; cam.y = targetY;
-      commitCamera(true);
-      return;
-    }
-    const vx = motion?.mode === 'spring' && !motion.lockAnchor ? motion.vx : 0;
-    const vy = motion?.mode === 'spring' && !motion.lockAnchor ? motion.vy : 0;
-    motion = {mode:'spring', lockAnchor:false, targetX, targetY, vx, vy, omega:PAN_OMEGA, last:performance.now()};
-    scheduleFrame();
-  }
+  // springPanBy moved to modules/camera-engine.js
 
-  function zoomAroundSpring(nextScale, screenX, screenY) {
-    fitting = false;
-    const clamped = clamp(nextScale, MIN_SCALE, MAX_SCALE);
-    const sx = clamp(screenX, 0, vpWidth);
-    const sy = clamp(screenY, 0, vpHeight);
-    const anchorWX = (sx - cam.x) / cam.scale;
-    const anchorWY = (sy - cam.y) / cam.scale;
-    if (reducedMotion.matches) {
-      stopMotion();
-      cam.scale = clamped;
-      cam.x = sx - anchorWX * cam.scale;
-      cam.y = sy - anchorWY * cam.scale;
-      commitCamera(true);
-      return;
-    }
-    const vLogScale = motion?.mode === 'spring' && motion.lockAnchor ? motion.vLogScale : 0;
-    motion = {
-      mode:'spring', lockAnchor:true,
-      targetLogScale:Math.log(clamped), vLogScale,
-      anchorSX:sx, anchorSY:sy, anchorWX, anchorWY,
-      omega:ZOOM_OMEGA, last:performance.now(),
-    };
-    scheduleFrame();
-  }
+  // zoomAroundSpring moved to modules/camera-engine.js
 
-  function zoomAroundImmediate(nextScale, screenX, screenY) {
-    fitting = false;
-    stopMotion();
-    const sx = clamp(screenX, 0, vpWidth);
-    const sy = clamp(screenY, 0, vpHeight);
-    const anchorWX = (sx - cam.x) / cam.scale;
-    const anchorWY = (sy - cam.y) / cam.scale;
-    cam.scale = clamp(nextScale, MIN_SCALE, MAX_SCALE);
-    cam.x = sx - anchorWX * cam.scale;
-    cam.y = sy - anchorWY * cam.scale;
-    commitCamera(false);
-    scheduleWheelSettle();
-  }
+  // zoomAroundImmediate moved to modules/camera-engine.js
 
-  function scheduleWheelSettle() {
-    clearTimeout(wheelSettleTimer);
-    wheelSettleTimer = setTimeout(() => {
-      wheelSettleTimer = 0;
-      if (pointers.size === 0 && !motion) {
-        if (isOutOfBounds()) settleBoundsIfNeeded();
-        else commitCamera(true);
-      }
-    }, 140);
-  }
+  // scheduleWheelSettle moved to modules/camera-engine.js
 
-  function targetScaleForStep(direction) {
-    const base = motion?.mode === 'spring' && motion.lockAnchor ? Math.exp(motion.targetLogScale) : cam.scale;
-    let next = direction > 0 ? base * ZOOM_STEP : base / ZOOM_STEP;
-    if (Math.abs(next - 1) < 0.06) next = 1;
-    return clamp(next, MIN_SCALE, MAX_SCALE);
-  }
+  // targetScaleForStep moved to modules/camera-engine.js
 
-  function fitMetrics() {
-    syncViewportMetrics();
-    const s = clamp(Math.min(1, (vpWidth - 24) / view.width, (vpHeight - 24) / view.height), MIN_SCALE, MAX_SCALE);
-    return {
-      scale: s,
-      x: (vpWidth - view.width * s) / 2,
-      y: Math.max(12, (vpHeight - view.height * s) / 2),
-    };
-  }
+  // fitMetrics moved to modules/camera-engine.js
 
-  function fitCanvas({animate = false} = {}) {
-    fitting = true;
-    const target = fitMetrics();
-    flyTo(target.x, target.y, target.scale, {animate});
-  }
+  // fitCanvas moved to modules/camera-engine.js
 
-  function focusBounds(bounds, {animate = true} = {}) {
-    syncViewportMetrics();
-    fitting = false;
-    const s = clamp(Math.min(1, (vpWidth - 48) / bounds.width, (vpHeight - 48) / bounds.height), MIN_SCALE, MAX_SCALE);
-    // A canvas that fits across stays centred whichever node is located.
-    const across = view.width * s <= vpWidth;
-    const x = across ? (vpWidth - view.width * s) / 2 : vpWidth / 2 - (bounds.x + bounds.width / 2) * s;
-    const y = vpHeight / 2 - (bounds.y + bounds.height / 2) * s;
-    flyTo(x, y, s, {animate});
-  }
+  // focusBounds moved to modules/camera-engine.js
 
   // ---------------------------------------------------------------------------
   // Graph & Branch State
   // ---------------------------------------------------------------------------
   let freshlyExpandedBranch = null;
-  function rebuildView() {
-    const branches = (data.branches || []).filter(branch => expanded.has(branch.id));
-    view = {...data.graph,
-      width: Math.max(data.graph.width, ...branches.map(branch => branch.bounds.x + branch.bounds.width)),
-      height: Math.max(data.graph.height, ...branches.map(branch => branch.bounds.y + branch.bounds.height)),
-      nodes: [...data.graph.nodes, ...branches.flatMap(branch => branch.nodes)],
-      edges: [...data.graph.edges, ...branches.flatMap(branch => branch.edges)]};
-  }
-  function toggleBranch(branch, show = !expanded.has(branch.id)) {
-    // The branch takes over the view and focus, so the detail must not restore them.
-    closeDetail({restore:false, animate:false});
-    if (show) {
-      returnViews.set(branch.id, {scale:cam.scale, x:cam.x, y:cam.y, fitting});
-      expanded.add(branch.id);
-      freshlyExpandedBranch = branch;
-    } else expanded.delete(branch.id);
-    rebuildView(); render();
-    freshlyExpandedBranch = null;
-    if (show) {
-      const region = branchRegionRects.get(branch.id);
-      const box = region ? {
-        x: Math.min(branch.bounds.x, region.x),
-        y: Math.min(branch.bounds.y, region.y),
-        width: Math.max(branch.bounds.x + branch.bounds.width, region.x + region.width) - Math.min(branch.bounds.x, region.x),
-        height: Math.max(branch.bounds.y + branch.bounds.height, region.y + region.height) - Math.min(branch.bounds.y, region.y),
-      } : branch.bounds;
-      focusBounds(box, {animate:true});
-      nodeEls.get(branch.nodes[0].id)?.focus({preventScroll:true});
-    } else {
-      const origin = view.nodes.find(node => node.id === branch.from);
-      const previous = returnViews.get(branch.id);
-      if (previous) {
-        fitting = previous.fitting;
-        if (fitting) fitCanvas({animate:true});
-        else flyTo(previous.x, previous.y, previous.scale, {animate:true});
-        returnViews.delete(branch.id);
-      } else focusBounds({x:origin.x - 40, y:origin.y - 40, width:640, height:600}, {animate:true});
-      nodeEls.get(branch.from)?.querySelector('.branch-trigger')?.focus({preventScroll:true});
-    }
-  }
-  function branchButton(branch) {
-    return make('button', {class:'control branch-trigger', type:'button', 'aria-expanded':expanded.has(branch.id), onClick:() => toggleBranch(branch)}, branch.action, icon('chevron'));
-  }
+  // rebuildView moved to modules/branch-engine.js
+  // toggleBranch moved to modules/branch-engine.js
+  // branchButton moved to modules/branch-engine.js
 
   // ---------------------------------------------------------------------------
   // Screenshot Detail Dialog & History Ownership
@@ -1659,301 +924,24 @@ export function mountJourney(root, data, options = {}) {
     return url;
   };
   const triggerFor = node => nodeEls.get(node.id)?.querySelector('.screen-button') || null;
-  function openScreen(node, trigger = triggerFor(node)) {
-    if (!dialog.open) finishDetail({animate:false});
-    if (syncUrl && awaitingPop) { queuedOpen = () => openScreen(node, trigger); return; }
-    showDetail(node, trigger);
-    if (syncUrl) history.pushState({...history.state, journeyDetail:node.id, journeyPage:page}, '', detailURL(node.id));
-  }
-  function closeDetail({restore = true, animate = true} = {}) {
-    if (!dialog.open) return;
-    if (imageFrame.offsetWidth) lastDetailRect = imageFrame.getBoundingClientRect();
-    dialog.close();
-    finishDetail({restore, animate});
-  }
-  function finishDetail({restore = true, animate = true} = {}) {
-    const {node, trigger, view:covered} = detail;
-    if (!node) return;
-    const fromRect = lastDetailRect;
-    const imgSrc = fullImage.currentSrc || fullImage.src;
-    const platform = imageFrame.dataset.platform;
-    const borderRadius = dialog.open ? getComputedStyle(imageFrame).borderTopLeftRadius : imageFrame.dataset.lastRadius;
-    Object.assign(detail, {node:null, trigger:null, view:null});
-    stopWheelMotion();
-    resetDetailZoom();
-    if (restore) {
-      syncViewportMetrics();
-      if (covered.scale === cam.scale && covered.width === vpWidth && covered.height === vpHeight) {
-        stopMotion();
-        cam.x = covered.x; cam.y = covered.y; cam.scale = covered.scale;
-        commitCamera(true);
-      }
-      if (trigger?.isConnected) trigger.focus({preventScroll:true});
-    }
-    if (animate && restore) animateDetailClose(node, fromRect, imgSrc, platform, borderRadius);
-    if (!syncUrl) return;
-    if (!new URLSearchParams(location.search).has('detail')) return;
-    if (history.state?.journeyDetail === node.id && history.state.journeyPage === page) {
-      awaitingPop = true;
-      history.back();
-      settleTimer = setTimeout(settleHistory, 1000);
-    } else history.replaceState(history.state, '', detailURL(null));
-  }
-  function settleHistory() {
-    awaitingPop = false; clearTimeout(settleTimer);
-    const next = queuedOpen;
-    queuedOpen = null;
-    next?.();
-  }
+  // openScreen moved to modules/detail-viewer.js
+  // closeDetail moved to modules/detail-viewer.js
+  // finishDetail moved to modules/detail-viewer.js
+  // settleHistory moved to modules/navigation.js
   dialog.addEventListener('close', () => { if (!dialog.open) finishDetail(); });
-  function showDetail(node, trigger, {fromWheel = false, direction = 0, animate = true} = {}) {
-    const screen = data.screens[node.screen];
-    const variant = variantFor(screen);
-    const wasOpen = dialog.open;
-    const sourceRect = !wasOpen && trigger?.isConnected ? trigger.getBoundingClientRect() : null;
-    cancelGesture();
-    stopMotion();
-    clearFlipGhost();
-    if (!wasOpen) {
-      syncViewportMetrics();
-      Object.assign(detail, {trigger, origin:node.id, view:{scale:cam.scale, x:cam.x, y:cam.y, width:vpWidth, height:vpHeight}});
-    }
-    detail.node = node;
-    resetDetailZoom();
-    dialogTitle.textContent = node.title;
-    dialogStatus.textContent = [node.state, screen.historical ? screen.versionLabel : null].filter(Boolean).join(' · ');
-    for (const [id, entry] of outlineItems) {
-      if (id === node.id) entry.firstChild.setAttribute('aria-current', 'step'); else entry.firstChild.removeAttribute('aria-current');
-    }
-    caption.replaceChildren(...[make('strong', {}, node.title), dialogStatus.textContent ? make('span', {}, dialogStatus.textContent) : null].filter(Boolean));
-    const index = sequence.findIndex(entry => entry.node.id === node.id);
-    prefetchDetailNeighbors(index);
-    // A step button that disables itself while focused hands focus to its partner.
-    const stepped = getActiveElement();
-    previous.disabled = index <= 0; next.disabled = index < 0 || index === sequence.length - 1;
-    if (stepped?.disabled) {
-      const partner = stepped === previous ? next : previous;
-      (partner.disabled ? outlineItems.get(node.id)?.firstChild : partner)?.focus();
-    }
-    imageFrame.dataset.platform = platformFor(screen);
-    setLqip(imageFrame, variant);
-    fullImage.width = variant.width; fullImage.height = variant.height;
-    fullImage.src = variant.src; fullImage.alt = `${node.title} · ${node.state || screen.title}`;
-    dialogActions.replaceChildren(...(data.branches || []).filter(branch => branch.from === node.id).map(branchButton));
-    if (!wasOpen) {
-      dialog.showModal();
-      updateDetailScale();
-      imageFrame.dataset.lastRadius = getComputedStyle(imageFrame).borderTopLeftRadius;
-      const activeEntry = outlineItems.get(node.id);
-      wheel.activeH = wheel.curActiveH = activeEntry?.offsetHeight || 22;
-      springWheelTo(Math.max(0, index), {animate:false});
-      if (animate) animateDetailOpen(sourceRect);
-      else lastDetailRect = imageFrame.getBoundingClientRect();
-      const current = activeEntry?.firstChild;
-      if (current?.offsetParent) current.focus({preventScroll:true});
-    } else {
-      updateDetailScale();
-      const activeEntry = outlineItems.get(node.id);
-      wheel.activeH = activeEntry?.offsetHeight || 22;
-      if (!fromWheel) springWheelTo(Math.max(0, index), {animate:true});
-      else if (wheel.mode === 'idle') { wheel.curActiveH = wheel.activeH; renderWheel(); }
-      const now = performance.now();
-      const rapidScrub = now - wheel.lastSwitchAt < 110;
-      wheel.lastSwitchAt = now;
-      if (!reducedMotion.matches && !rapidScrub && direction !== 0) {
-        for (const anim of fullImage.getAnimations()) anim.cancel();
-        fullImage.animate([
-          {transform:`translate3d(0, ${direction * 8}px, 0)`, opacity:0.6},
-          {transform:'translate3d(0, 0, 0)', opacity:1},
-        ], {duration:160, easing:EASE_OUT});
-      }
-    }
-    if (detail.node) options.onSelectScreen?.(detail.node);
-  }
+  // showDetail moved to modules/detail-viewer.js
   // Prev, Next and the rotary wheel move within the one detail history entry.
-  function switchDetail(node, {fromWheel = false} = {}) {
-    if (!dialog.open || detail.node?.id === node.id) return;
-    const prevIdx = sequence.findIndex(entry => entry.node.id === detail.node?.id);
-    const nextIdx = sequence.findIndex(entry => entry.node.id === node.id);
-    const direction = nextIdx > prevIdx ? 1 : nextIdx < prevIdx ? -1 : 0;
-    const branch = (data.branches || []).find(branch => !expanded.has(branch.id) && branch.nodes.some(item => item.id === node.id));
-    if (branch) returnViews.set(branch.id, {...detail.view, fitting});
-    const target = resolveNode(node.id);
-    detail.trigger = triggerFor({id:detail.origin});
-    showDetail(target, detail.trigger, {fromWheel, direction});
-    if (syncUrl) {
-      const state = history.state?.journeyPage === page ? {...history.state, journeyDetail:target.id} : history.state;
-      history.replaceState(state, '', detailURL(target.id));
-    }
-  }
+  // switchDetail moved to modules/detail-viewer.js
 
   // ---------------------------------------------------------------------------
   // Graph Rendering, Notes & History-Owned Links
   // ---------------------------------------------------------------------------
   
-  function render() {
-    imageBindings.length = 0;
-    nodeEls.clear();
-    canvas.replaceChildren();
-    canvas.style.width = `${view.width}px`; canvas.style.height = `${view.height}px`;
-    const newNodeIDs = freshlyExpandedBranch ? new Set(freshlyExpandedBranch.nodes.map(n => n.id)) : null;
-    const newEdges = freshlyExpandedBranch ? new Set(freshlyExpandedBranch.edges) : null;
-    const edges = svg('svg', {class:'connections', viewBox:`0 0 ${view.width} ${view.height}`, 'aria-hidden':'true'},
-      svg('defs', {}, ...['neutral', 'error'].flatMap(tone => [
-        svg('marker', {id:`arrow-${tone}`, viewBox:'0 0 8 8', refX:6, refY:4, markerWidth:8.8, markerHeight:8.8, markerUnits:'userSpaceOnUse', orient:'auto'},
-          svg('path', {class:`arrow-head ${tone}`, d:'M 2 0 L 6 4 L 2 8'})),
-        svg('marker', {id:`arrow-${tone}-trace`, viewBox:'0 0 8 8', refX:6, refY:4, markerWidth:8.8, markerHeight:8.8, markerUnits:'userSpaceOnUse', orient:'auto'},
-          svg('path', {class:`arrow-head ${tone} trace`, d:'M 2 0 L 6 4 L 2 8'})),
-      ])));
-    const labels = [];
-    const animateEdgeEls = [];
-    for (const edge of view.edges) {
-      const tone = edge.tone === 'error' ? 'error' : 'neutral';
-      const pathEl = svg('path', {class:`connection ${tone}`, 'data-tone':tone, 'data-from':edge.from, 'data-to':edge.to, d:connectorPath(edge.points), 'marker-end':`url(#arrow-${tone})`});
-      edges.append(pathEl);
-      if (newEdges?.has(edge)) animateEdgeEls.push(pathEl);
-      if (edge.label) labels.push(make('span', {class:'edge-label', 'data-from':edge.from, 'data-to':edge.to, style:`left:${edge.labelAt[0]}px;top:${edge.labelAt[1]}px;`}, edge.label));
-    }
-    canvas.append(edges);
-    let staggerIndex = 0;
-    for (const node of view.nodes) {
-      const wrapper = make('article', {class:`journey-node${data.graph.nodes.includes(node) ? '' : ' branch-node'}`, id:`node-${node.id}`, 'data-node':node.id, tabindex:'-1', style:`left:${node.x}px;top:${node.y}px;width:${node.width || 160}px;`});
-      if (node.kind === 'screen') {
-        const screen = data.screens[node.screen];
-        const variant = variantFor(screen);
-        const priority = node.x < 1400 && node.y < 900 ? 'high' : 'low';
-        const binding = {node, screen, button: null, layers: {light: null, dark: null}, failed: false};
-        const image = createLayerImage(binding, theme, {priority, standby: false});
-        const button = make('button', {class:'screen-button smooth-corners', type:'button', 'data-platform':platformFor(screen), 'aria-label':`Enlarge: ${node.title}`, onClick:() => {
-          if (binding.failed || button.hasAttribute('data-failed')) {
-            binding.layers[theme] = null;
-            const retried = createLayerImage(binding, theme, {priority:'high', standby:false});
-            restoreBindingLayers(binding);
-            retried.src = variantFor(screen).src;
-          } else openScreen(node, button);
-        }}, image);
-        setLqip(button, variant);
-        binding.button = button;
-        imageBindings.push(binding);
-        const frame = make('div', {class:'screen-frame'}, button);
-        const branches = (data.branches || []).filter(branch => branch.from === node.id);
-        for (const branch of branches) {
-          if (branch.hotspot) {
-            const [x, y, width, height] = branch.hotspot;
-            frame.append(make('button', {class:'screen-hotspot', type:'button', 'aria-label':branch.action, 'aria-expanded':expanded.has(branch.id), style:`left:${x}%;top:${y}%;width:${width}%;height:${height}%;`, onClick:() => toggleBranch(branch)}));
-          }
-        }
-        wrapper.append(make('h2', {class:'screen-title'}, node.title), make('p', {class:'screen-state'}, node.state || '', screen.historical ? ` · ${screen.versionLabel}` : ''), frame, ...branches.map(branchButton));
-      } else if (node.kind === 'decision') {
-        wrapper.classList.add('decision');
-        wrapper.append(svg('svg', {class:'decision-outline', viewBox:'0 0 160 76', preserveAspectRatio:'none', 'aria-hidden':'true'}, svg('polygon', {points:'14,1 146,1 159,38 146,75 14,75 1,38'})), make('span', {}, node.title));
-      } else {
-        wrapper.classList.add('text-node'); wrapper.append(make('strong', {}, node.title));
-        if (node.state) wrapper.append(make('small', {}, node.state));
-      }
-      const outgoing = view.edges.filter(edge => edge.from === node.id);
-      if (outgoing.length) wrapper.append(make('p', {class:'sr-only'}, outgoing.map(edge => `${edge.label || 'Continue'} → ${view.nodes.find(target => target.id === edge.to).title}`).join('; ')));
-      canvas.append(wrapper);
-      nodeEls.set(node.id, wrapper);
-      // Staggered spring reveal for newly expanded branch cards.
-      if (newNodeIDs?.has(node.id) && !reducedMotion.matches) {
-        wrapper.animate([
-          {opacity:0, transform:'translate3d(0, 12px, 0) scale(0.97)'},
-          {opacity:1, transform:'translate3d(0, 0, 0) scale(1)'},
-        ], {duration:320, delay:Math.min(staggerIndex++ * 36, 220), easing:SPRING_SNAPPY, fill:'backwards'});
-      }
-    }
-    canvas.append(...labels);
-    // Spatial in-canvas frames for expanded branches with zoom-compensated Collapse controls.
-    branchRegionRects.clear();
-    for (const branch of (data.branches || []).filter(b => expanded.has(b.id))) {
-      let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
-      for (const node of branch.nodes) {
-        const el = nodeEls.get(node.id);
-        const w = el?.offsetWidth || node.width || 160;
-        const h = el?.offsetHeight || 200;
-        minX = Math.min(minX, node.x);
-        minY = Math.min(minY, node.y);
-        maxX = Math.max(maxX, node.x + w);
-        maxY = Math.max(maxY, node.y + h);
-      }
-      if (!Number.isFinite(minX)) continue;
-      const padX = 28, padTop = 64, padBottom = 28;
-      const rx = minX - padX, ry = minY - padTop;
-      const rw = (maxX - minX) + padX * 2, rh = (maxY - minY) + padTop + padBottom;
-      branchRegionRects.set(branch.id, {x:rx, y:ry, width:rw, height:rh});
-      const screenCount = branch.nodes.filter(n => n.kind === 'screen').length;
-      const countText = screenCount ? `${screenCount} ${screenCount === 1 ? 'screen' : 'screens'}` : `${branch.nodes.length} items`;
-      const region = make('section', {
-        class:'branch-region smooth-corners',
-        'data-branch':branch.id,
-        'aria-label':branch.title,
-        style:`left:${rx}px;top:${ry}px;width:${rw}px;height:${rh}px;`,
-      },
-        make('div', {class:'branch-region-bar'},
-          make('span', {class:'branch-region-title'},
-            make('strong', {}, branch.title),
-            make('span', {class:'branch-region-count'}, countText)),
-          make('button', {
-            class:'control branch-collapse',
-            type:'button',
-            'aria-label':`Collapse ${branch.title}`,
-            title:`Collapse ${branch.title}`,
-            onClick:() => toggleBranch(branch, false),
-          }, icon('close'))));
-      canvas.prepend(region);
-      if (freshlyExpandedBranch === branch && !reducedMotion.matches) {
-        region.animate([
-          {opacity:0, transform:'scale(0.985)'},
-          {opacity:1, transform:'scale(1)'},
-        ], {duration:280, easing:SPRING_SNAPPY});
-      }
-    }
-    if (animateEdgeEls.length && !reducedMotion.matches) {
-      for (const pathEl of animateEdgeEls) {
-        const len = pathEl.getTotalLength?.() || 0;
-        if (len > 0) {
-          pathEl.animate([
-            {strokeDasharray:`${len}`, strokeDashoffset:`${len}`, opacity:0.35},
-            {strokeDasharray:`${len}`, strokeDashoffset:'0', opacity:1},
-          ], {duration:360, easing:EASE_OUT});
-        }
-      }
-    }
-    commitCamera(true);
-    if (initialLoadSettled) scheduleOppositeThemeWarmup(220);
-    announcement.textContent = `${data.title}, complete user journey, ${view.nodes.filter(node => node.kind === 'screen').length} screen states`;
-  }
-  function resolveNode(id) {
-    const targetID = data.nodeAliases?.[id] || id;
-    if (!targetID) return null;
-    const branch = (data.branches || []).find(branch => branch.nodes.some(node => node.id === targetID));
-    if (branch && !expanded.has(branch.id)) { expanded.add(branch.id); rebuildView(); render(); }
-    return view.nodes.find(item => item.id === targetID) || null;
-  }
-  function locateNode(node, {animate = false} = {}) {
-    if (!node) { fitting = false; flyTo(0, 0, 1, {animate}); return; }
-    const element = nodeEls.get(node.id);
-    if (!element) return;
-    focusBounds({x:node.x, y:node.y, width:element.offsetWidth, height:element.offsetHeight}, {animate});
-  }
+  // render moved to modules/graph-renderer.js
+  // resolveNode moved to modules/navigation.js
+  // locateNode moved to modules/navigation.js
   let locatedID;
-  function applyLocation(initial = false) {
-    if (!dialog.open) finishDetail({animate:false});
-    const params = new URLSearchParams(location.search);
-    const nodeID = params.get('node');
-    const detailNode = resolveNode(params.get('detail'));
-    const target = detailNode?.kind === 'screen' ? detailNode : null;
-    const relocate = initial || nodeID !== locatedID;
-    if (!target) closeDetail({restore:!relocate, animate:!relocate});
-    if (relocate) {
-      locatedID = nodeID;
-      locateNode(nodeID ? resolveNode(nodeID) : target, {animate:!initial});
-    }
-    if (!target) {
-      if (params.has('detail')) history.replaceState(history.state, '', detailURL(null));
-    } else if (detail.node?.id !== target.id) showDetail(target, triggerFor(target), {animate:!initial});
-  }
+  // applyLocation moved to modules/navigation.js
 
   // ---------------------------------------------------------------------------
   // Floating Controls & Resize Observer
@@ -1989,91 +977,17 @@ export function mountJourney(root, data, options = {}) {
   let suppressPanClick = false;
   let spaceHeld = false;
 
-  function recordSample(x, y, t) {
-    samples.push({x, y, t});
-    const cutoff = t - 95;
-    while (samples.length > 2 && samples[0].t < cutoff) samples.shift();
-    if (samples.length > 24) samples.shift();
-  }
+  // recordSample moved to modules/gesture-engine.js
 
-  function computeReleaseVelocity(now) {
-    if (samples.length < 3) return [0, 0];
-    const newest = samples[samples.length - 1];
-    if (now - newest.t > 85) return [0, 0];
-    const totalDt = newest.t - samples[0].t;
-    const totalDist = Math.hypot(newest.x - samples[0].x, newest.y - samples[0].y);
-    if (totalDt < 16 || totalDist < 36) return [0, 0];
-    let vx = 0, vy = 0, hasInit = false;
-    for (let i = 1; i < samples.length; i++) {
-      const dt = samples[i].t - samples[i - 1].t;
-      if (dt <= 0.25) continue;
-      const ivx = (samples[i].x - samples[i - 1].x) / dt;
-      const ivy = (samples[i].y - samples[i - 1].y) / dt;
-      if (!hasInit) { vx = ivx; vy = ivy; hasInit = true; }
-      else { vx = 0.45 * ivx + 0.55 * vx; vy = 0.45 * ivy + 0.55 * vy; }
-    }
-    if (!hasInit) return [0, 0];
-    const speed = Math.hypot(vx, vy);
-    if (speed > MAX_FLING_SPEED) {
-      const ratio = MAX_FLING_SPEED / speed;
-      vx *= ratio; vy *= ratio;
-    }
-    return [vx, vy];
-  }
+  // computeReleaseVelocity moved to modules/gesture-engine.js
 
-  function releasePointer(id) {
-    if (viewport.hasPointerCapture(id)) {
-      try { viewport.releasePointerCapture(id); } catch {}
-    }
-  }
+  // releasePointer moved to modules/gesture-engine.js
 
-  function cancelGesture() {
-    for (const id of pointers.keys()) releasePointer(id);
-    pointers.clear();
-    drag = null;
-    pinch = null;
-    samples.length = 0;
-    viewport.classList.remove('is-panning');
-    if (isOutOfBounds() && !motion) settleBoundsIfNeeded();
-  }
+  // cancelGesture moved to modules/gesture-engine.js
 
-  function beginSingleDrag(id, x, y, pointerType, buttonMask, forcePan, active = false) {
-    const b = cameraBounds(cam.scale);
-    drag = {
-      id, pointerType, buttonMask, forcePan, active,
-      startX:x, startY:y, lastX:x, lastY:y,
-      rawX:invertRubber(cam.x, b.minX, b.maxX, vpWidth),
-      rawY:invertRubber(cam.y, b.minY, b.maxY, vpHeight),
-    };
-    samples = [{x, y, t:performance.now()}];
-    if (active) {
-      fitting = false;
-      try { viewport.setPointerCapture(id); } catch {}
-      viewport.classList.add('is-panning');
-    }
-  }
+  // beginSingleDrag moved to modules/gesture-engine.js
 
-  function beginPinch() {
-    const [p1, p2] = [...pointers.values()];
-    const midX = (p1.x + p2.x) / 2;
-    const midY = (p1.y + p2.y) / 2;
-    const dist = Math.max(1, Math.hypot(p2.x - p1.x, p2.y - p1.y));
-    const sx = midX - vpLeft;
-    const sy = midY - vpTop;
-    drag = null;
-    fitting = false;
-    pinch = {
-      startDist: dist,
-      startScale: cam.scale,
-      anchorWX: (sx - cam.x) / cam.scale,
-      anchorWY: (sy - cam.y) / cam.scale,
-    };
-    samples = [{x:midX, y:midY, t:performance.now()}];
-    for (const id of pointers.keys()) {
-      try { viewport.setPointerCapture(id); } catch {}
-    }
-    viewport.classList.add('is-panning');
-  }
+  // beginPinch moved to modules/gesture-engine.js
 
   viewport.addEventListener('pointerdown', event => {
     skipActiveThemeTransition();
@@ -2222,32 +1136,7 @@ export function mountJourney(root, data, options = {}) {
 
   // Delegated flow-edge hover tracing & hover pre-decode (zero per-node listeners).
   let tracedNodeId = null;
-  function setTracedNode(id) {
-    if (id === tracedNodeId) return;
-    tracedNodeId = id;
-    const svgEl = canvas.querySelector('.connections');
-    if (!svgEl) return;
-    const active = Boolean(id);
-    canvas.classList.toggle('has-trace', active);
-    svgEl.classList.toggle('has-trace', active);
-    for (const path of svgEl.querySelectorAll('.connection')) {
-      const tone = path.dataset.tone || 'neutral';
-      if (id && path.dataset.from === id) {
-        path.dataset.trace = 'out';
-        path.setAttribute('marker-end', `url(#arrow-${tone}-trace)`);
-      } else if (id && path.dataset.to === id) {
-        path.dataset.trace = 'in';
-        path.setAttribute('marker-end', `url(#arrow-${tone}-trace)`);
-      } else {
-        delete path.dataset.trace;
-        path.setAttribute('marker-end', `url(#arrow-${tone})`);
-      }
-    }
-    for (const label of canvas.querySelectorAll('.edge-label')) {
-      if (id && (label.dataset.from === id || label.dataset.to === id)) label.dataset.trace = '1';
-      else delete label.dataset.trace;
-    }
-  }
+  // setTracedNode moved to modules/graph-renderer.js
   canvas.addEventListener('pointerover', event => {
     if (event.pointerType !== 'mouse' || pointers.size > 0) return;
     const nodeEl = event.target.closest('.journey-node');
@@ -2364,43 +1253,9 @@ export function mountJourney(root, data, options = {}) {
   // Detail Dialog Zoom + Drag-to-Pan
   // ---------------------------------------------------------------------------
   let detailZoom = 1, detailWidth = 0, detailPan = null;
-  function cancelDetailPan() {
-    if (detailPan && imageFrame.hasPointerCapture(detailPan.id)) {
-      try { imageFrame.releasePointerCapture(detailPan.id); } catch {}
-    }
-    detailPan = null;
-    imageFrame.classList.remove('is-panning');
-  }
-  function resetDetailZoom() {
-    cancelDetailPan();
-    detailZoom = 1;
-    imageFrame.classList.remove('is-zoomed');
-    imageFrame.removeAttribute('style');
-    fullImage.removeAttribute('style');
-  }
-  function zoomDetail(next, clientX, clientY) {
-    // Cancel any open FLIP animation immediately so pinch starts cleanly at 1:1.
-    if (detailFlipActive) {
-      for (const anim of imageFrame.getAnimations()) anim.cancel();
-      detailFlipActive = false;
-    }
-    const zoom = clamp(next, 1, 4);
-    const before = fullImage.getBoundingClientRect();
-    if (!before.width || !before.height) return;
-    const px = clamp((clientX - before.left) / before.width, 0, 1);
-    const py = clamp((clientY - before.top) / before.height, 0, 1);
-    if (detailZoom === 1) {
-      detailWidth = before.width;
-      imageFrame.style.width = `${imageFrame.clientWidth}px`; imageFrame.style.height = `${imageFrame.clientHeight}px`;
-    }
-    if (zoom === 1) { resetDetailZoom(); return; }
-    detailZoom = zoom;
-    imageFrame.classList.add('is-zoomed');
-    Object.assign(fullImage.style, {width:`${detailWidth * zoom}px`, height:'auto', maxWidth:'none', maxHeight:'none'});
-    const after = fullImage.getBoundingClientRect();
-    imageFrame.scrollLeft += after.left + px * after.width - clientX;
-    imageFrame.scrollTop += after.top + py * after.height - clientY;
-  }
+  // cancelDetailPan moved to modules/detail-viewer.js
+  // resetDetailZoom moved to modules/detail-viewer.js
+  // zoomDetail moved to modules/detail-viewer.js
   imageFrame.addEventListener('dblclick', event => {
     if (!dialog.open) return;
     zoomDetail(detailZoom > 1.05 ? 1 : 2, event.clientX, event.clientY);
@@ -2481,26 +1336,9 @@ export function mountJourney(root, data, options = {}) {
   // ---------------------------------------------------------------------------
   // Intelligent Wheel, Trackpad Pan, Detail Rotary Scrub & Pinch-Zoom Engine
   // ---------------------------------------------------------------------------
-  function normalizeWheelDelta(event) {
-    let dx = event.deltaX, dy = event.deltaY;
-    if (event.deltaMode === 1) { dx *= 24; dy *= 24; }
-    else if (event.deltaMode === 2) { dx *= vpWidth * 0.85; dy *= vpHeight * 0.85; }
-    return [dx, dy];
-  }
+  // normalizeWheelDelta moved to modules/gesture-engine.js
 
-  function zoomTarget(factor, clientX, clientY, {smooth = false} = {}) {
-    const target = dialog.open ? imageFrame : viewport;
-    const rect = target.getBoundingClientRect();
-    const x = Number.isFinite(clientX) ? clientX : rect.left + rect.width / 2;
-    const y = Number.isFinite(clientY) ? clientY : rect.top + rect.height / 2;
-    if (dialog.open) { zoomDetail(detailZoom * factor, x, y); return; }
-    syncViewportMetrics();
-    const sx = x - vpLeft;
-    const sy = y - vpTop;
-    const base = smooth && motion?.mode === 'spring' && motion.lockAnchor ? Math.exp(motion.targetLogScale) : cam.scale;
-    if (smooth) zoomAroundSpring(base * factor, sx, sy);
-    else zoomAroundImmediate(cam.scale * factor, sx, sy);
-  }
+  // zoomTarget moved to modules/gesture-engine.js
 
   let gesture = null;
   window.addEventListener('wheel', event => {
@@ -2560,27 +1398,7 @@ export function mountJourney(root, data, options = {}) {
   if (syncUrl) applyLocation(true);
   trackInitialLoad();
 
-  function destroy() {
-    ac.abort();
-    stopMotion();
-    stopWheelMotion();
-    clearFlipGhost();
-    clearTimeout(settleTimer);
-    clearTimeout(initialLoadCapTimer);
-    skipActiveThemeTransition();
-    cancelWarmup();
-    for (const rec of decodedCache.values()) rec.bitmap?.close?.();
-    decodedCache.clear();
-    delete themeHost.dataset.themeSwitching;
-    if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
-    for (const obs of observers) obs.disconnect();
-    observers.length = 0;
-    if (dialog.open) dialog.close();
-    dialog.remove();
-    paletteOverlay.remove();
-    root.replaceChildren();
-    root.classList.remove('ujr-root', 'is-embedded', 'is-loading');
-  }
+  // destroy moved to modules/lifecycle.js
 
   return {
     destroy,

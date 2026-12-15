@@ -1,0 +1,3918 @@
+{
+  "storage": "single original mount closure; no duplicated state",
+  "bindings": [
+    {
+      "name": "ac",
+      "kind": "const",
+      "line": 16,
+      "writable": false,
+      "readers": [
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "activeGhost",
+      "kind": "let",
+      "line": 802,
+      "writable": true,
+      "readers": [
+        "detail-motion"
+      ],
+      "writers": [
+        "detail-motion"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "activeThemeTransition",
+      "kind": "let",
+      "line": 232,
+      "writable": true,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [
+        "theme-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "animateDetailClose",
+      "kind": "function",
+      "line": 846,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "animateDetailOpen",
+      "kind": "function",
+      "line": 810,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "animateThemeIcon",
+      "kind": "function",
+      "line": 239,
+      "writable": true,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "announcement",
+      "kind": "const",
+      "line": 95,
+      "writable": false,
+      "readers": [
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "applyTheme",
+      "kind": "function",
+      "line": 212,
+      "writable": true,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "awaitingPop",
+      "kind": "let",
+      "line": 1655,
+      "writable": true,
+      "readers": [
+        "detail-viewer",
+        "navigation"
+      ],
+      "writers": [
+        "detail-viewer",
+        "navigation"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "bar",
+      "kind": "const",
+      "line": 461,
+      "writable": false,
+      "readers": [
+        "detail-motion"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "BOUND_OMEGA",
+      "kind": "const",
+      "line": 489,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "branchButton",
+      "kind": "function",
+      "line": 1646,
+      "writable": true,
+      "readers": [
+        "detail-viewer",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "branchRegionRects",
+      "kind": "const",
+      "line": 509,
+      "writable": false,
+      "readers": [
+        "minimap",
+        "branch-engine",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "cam",
+      "kind": "const",
+      "line": 505,
+      "writable": false,
+      "readers": [
+        "camera-engine",
+        "minimap",
+        "command-palette",
+        "image-cache",
+        "branch-engine",
+        "detail-viewer",
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "cameraBounds",
+      "kind": "function",
+      "line": 520,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "minimap",
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "cancelDetailPan",
+      "kind": "function",
+      "line": 2367,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "cancelGesture",
+      "kind": "function",
+      "line": 2030,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "cancelWarmup",
+      "kind": "function",
+      "line": 1243,
+      "writable": true,
+      "readers": [
+        "image-cache",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "canvas",
+      "kind": "const",
+      "line": 93,
+      "writable": false,
+      "readers": [
+        "camera-engine",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "caption",
+      "kind": "const",
+      "line": 434,
+      "writable": false,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "clamp",
+      "kind": "const",
+      "line": 84,
+      "writable": false,
+      "readers": [
+        "camera-engine",
+        "detail-wheel",
+        "detail-motion",
+        "minimap",
+        "command-palette",
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "clearFlipGhost",
+      "kind": "function",
+      "line": 804,
+      "writable": true,
+      "readers": [
+        "detail-motion",
+        "detail-viewer",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "closeDetail",
+      "kind": "function",
+      "line": 1668,
+      "writable": true,
+      "readers": [
+        "branch-engine",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "closePalette",
+      "kind": "function",
+      "line": 1109,
+      "writable": true,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "commitCamera",
+      "kind": "function",
+      "line": 891,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "minimap",
+        "detail-viewer",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "connectorPath",
+      "kind": "import",
+      "line": 4,
+      "writable": false,
+      "readers": [
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "createLayerImage",
+      "kind": "function",
+      "line": 122,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "image-cache",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "data",
+      "kind": "parameter",
+      "line": 5,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "minimap",
+        "command-palette",
+        "image-cache",
+        "branch-engine",
+        "detail-viewer",
+        "graph-renderer",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "DECEL",
+      "kind": "const",
+      "line": 487,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "decodedCache",
+      "kind": "const",
+      "line": 1141,
+      "writable": false,
+      "readers": [
+        "image-cache",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "decodeImage",
+      "kind": "const",
+      "line": 111,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "detail",
+      "kind": "const",
+      "line": 1653,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "detail-wheel",
+        "image-cache",
+        "detail-viewer",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "detailFlipActive",
+      "kind": "let",
+      "line": 801,
+      "writable": true,
+      "readers": [
+        "detail-motion",
+        "detail-viewer"
+      ],
+      "writers": [
+        "detail-motion",
+        "detail-viewer"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "detailPan",
+      "kind": "let",
+      "line": 2366,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [
+        "detail-viewer"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "detailURL",
+      "kind": "const",
+      "line": 1656,
+      "writable": false,
+      "readers": [
+        "detail-viewer",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "detailVeil",
+      "kind": "const",
+      "line": 432,
+      "writable": false,
+      "readers": [
+        "detail-motion"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "detailWidth",
+      "kind": "let",
+      "line": 2366,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [
+        "detail-viewer"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "detailZoom",
+      "kind": "let",
+      "line": 2366,
+      "writable": true,
+      "readers": [
+        "detail-viewer",
+        "gesture-engine"
+      ],
+      "writers": [
+        "detail-viewer"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "dialog",
+      "kind": "const",
+      "line": 462,
+      "writable": false,
+      "readers": [
+        "detail-wheel",
+        "command-palette",
+        "detail-viewer",
+        "navigation",
+        "gesture-engine",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "dialogActions",
+      "kind": "const",
+      "line": 437,
+      "writable": false,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "dialogStatus",
+      "kind": "const",
+      "line": 431,
+      "writable": false,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "dialogTitle",
+      "kind": "const",
+      "line": 430,
+      "writable": false,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "distanceToViewportCenter",
+      "kind": "function",
+      "line": 1161,
+      "writable": true,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "drag",
+      "kind": "let",
+      "line": 1986,
+      "writable": true,
+      "readers": [
+        "gesture-engine"
+      ],
+      "writers": [
+        "gesture-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "drawMinimap",
+      "kind": "function",
+      "line": 921,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "theme-engine",
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "EASE_OUT",
+      "kind": "const",
+      "line": 79,
+      "writable": false,
+      "readers": [
+        "loader-engine",
+        "detail-motion",
+        "command-palette",
+        "detail-viewer",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "escalateOppositeThemeWarmup",
+      "kind": "function",
+      "line": 1290,
+      "writable": true,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "executePaletteItem",
+      "kind": "function",
+      "line": 1117,
+      "writable": true,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "expanded",
+      "kind": "const",
+      "line": 502,
+      "writable": false,
+      "readers": [
+        "branch-engine",
+        "detail-viewer",
+        "graph-renderer",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "finishDetail",
+      "kind": "function",
+      "line": 1674,
+      "writable": true,
+      "readers": [
+        "detail-viewer",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "finishInitialLoader",
+      "kind": "function",
+      "line": 378,
+      "writable": true,
+      "readers": [
+        "loader-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "fitCanvas",
+      "kind": "function",
+      "line": 1585,
+      "writable": true,
+      "readers": [
+        "command-palette",
+        "branch-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "fitMetrics",
+      "kind": "function",
+      "line": 1575,
+      "writable": true,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "fitting",
+      "kind": "let",
+      "line": 506,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "minimap",
+        "command-palette",
+        "branch-engine",
+        "detail-viewer",
+        "navigation",
+        "gesture-engine"
+      ],
+      "writers": [
+        "camera-engine",
+        "minimap",
+        "command-palette",
+        "branch-engine",
+        "navigation",
+        "gesture-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "FLING_MIN_SPEED",
+      "kind": "const",
+      "line": 497,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "FLY_RHO",
+      "kind": "const",
+      "line": 499,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "flyTo",
+      "kind": "function",
+      "line": 1452,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "minimap",
+        "command-palette",
+        "branch-engine",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "focusBounds",
+      "kind": "function",
+      "line": 1591,
+      "writable": true,
+      "readers": [
+        "branch-engine",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "freshlyExpandedBranch",
+      "kind": "let",
+      "line": 1605,
+      "writable": true,
+      "readers": [
+        "branch-engine",
+        "graph-renderer"
+      ],
+      "writers": [
+        "branch-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "fullImage",
+      "kind": "const",
+      "line": 435,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "fuzzyScore",
+      "kind": "import",
+      "line": 3,
+      "writable": false,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "getActiveElement",
+      "kind": "const",
+      "line": 15,
+      "writable": false,
+      "readers": [
+        "command-palette",
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "icon",
+      "kind": "const",
+      "line": 52,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "branch-engine",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "imageBindings",
+      "kind": "const",
+      "line": 102,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "loader-engine",
+        "image-cache",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "imageFrame",
+      "kind": "const",
+      "line": 436,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "detail-motion",
+        "detail-viewer",
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "initialLoadCapTimer",
+      "kind": "let",
+      "line": 377,
+      "writable": true,
+      "readers": [
+        "loader-engine",
+        "lifecycle"
+      ],
+      "writers": [
+        "loader-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "initialLoadSettled",
+      "kind": "let",
+      "line": 376,
+      "writable": true,
+      "readers": [
+        "loader-engine",
+        "image-cache",
+        "graph-renderer"
+      ],
+      "writers": [
+        "loader-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "installButton",
+      "kind": "const",
+      "line": 340,
+      "writable": false,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "invertRubber",
+      "kind": "function",
+      "line": 548,
+      "writable": true,
+      "readers": [
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "isNodeInViewport",
+      "kind": "function",
+      "line": 1146,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "loader-engine",
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "isOutOfBounds",
+      "kind": "function",
+      "line": 1423,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "lastDetailRect",
+      "kind": "let",
+      "line": 468,
+      "writable": true,
+      "readers": [
+        "detail-motion",
+        "detail-viewer"
+      ],
+      "writers": [
+        "detail-motion",
+        "detail-viewer"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "lastZoomInDisabled",
+      "kind": "let",
+      "line": 508,
+      "writable": true,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [
+        "camera-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "lastZoomOutDisabled",
+      "kind": "let",
+      "line": 508,
+      "writable": true,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [
+        "camera-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "lastZoomText",
+      "kind": "let",
+      "line": 508,
+      "writable": true,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [
+        "camera-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "LN_DECEL",
+      "kind": "const",
+      "line": 488,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "LN_WHEEL_DECEL",
+      "kind": "const",
+      "line": 496,
+      "writable": false,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "loaderEl",
+      "kind": "const",
+      "line": 370,
+      "writable": false,
+      "readers": [
+        "loader-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "loaderProgress",
+      "kind": "const",
+      "line": 375,
+      "writable": false,
+      "readers": [
+        "loader-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "locatedID",
+      "kind": "let",
+      "line": 1940,
+      "writable": true,
+      "readers": [
+        "navigation"
+      ],
+      "writers": [
+        "navigation"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "locateNode",
+      "kind": "function",
+      "line": 1934,
+      "writable": true,
+      "readers": [
+        "command-palette",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "make",
+      "kind": "const",
+      "line": 22,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "detail-motion",
+        "command-palette",
+        "branch-engine",
+        "detail-viewer",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "markBindingFailed",
+      "kind": "function",
+      "line": 153,
+      "writable": true,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "MAX_DECODE_CACHE",
+      "kind": "const",
+      "line": 1140,
+      "writable": false,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "MAX_FLING_SPEED",
+      "kind": "const",
+      "line": 498,
+      "writable": false,
+      "readers": [
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "MAX_SCALE",
+      "kind": "const",
+      "line": 484,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "maxWheelIndex",
+      "kind": "function",
+      "line": 582,
+      "writable": true,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "MIN_SCALE",
+      "kind": "const",
+      "line": 483,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "minimap",
+      "kind": "const",
+      "line": 365,
+      "writable": false,
+      "readers": [
+        "minimap"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "minimapCanvas",
+      "kind": "const",
+      "line": 364,
+      "writable": false,
+      "readers": [
+        "minimap"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "minimapCtx",
+      "kind": "const",
+      "line": 911,
+      "writable": false,
+      "readers": [
+        "minimap"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "minimapGeom",
+      "kind": "let",
+      "line": 914,
+      "writable": true,
+      "readers": [
+        "minimap"
+      ],
+      "writers": [
+        "minimap"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "minimapUserHidden",
+      "kind": "let",
+      "line": 912,
+      "writable": true,
+      "readers": [
+        "minimap",
+        "command-palette"
+      ],
+      "writers": [
+        "command-palette"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "motion",
+      "kind": "let",
+      "line": 1308,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "gesture-engine"
+      ],
+      "writers": [
+        "camera-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "next",
+      "kind": "const",
+      "line": 459,
+      "writable": false,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "nodeEls",
+      "kind": "const",
+      "line": 19,
+      "writable": false,
+      "readers": [
+        "command-palette",
+        "branch-engine",
+        "graph-renderer",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "observers",
+      "kind": "const",
+      "line": 18,
+      "writable": false,
+      "readers": [
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "onFrame",
+      "kind": "function",
+      "line": 1323,
+      "writable": true,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "openScreen",
+      "kind": "function",
+      "line": 1662,
+      "writable": true,
+      "readers": [
+        "command-palette",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "options",
+      "kind": "parameter",
+      "line": 5,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "outline",
+      "kind": "const",
+      "line": 451,
+      "writable": false,
+      "readers": [
+        "detail-motion"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "outlineItems",
+      "kind": "const",
+      "line": 445,
+      "writable": false,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "overlayHost",
+      "kind": "const",
+      "line": 14,
+      "writable": false,
+      "readers": [
+        "detail-motion"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "page",
+      "kind": "const",
+      "line": 1654,
+      "writable": false,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "paletteCard",
+      "kind": "const",
+      "line": 1034,
+      "writable": false,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "paletteEntries",
+      "kind": "function",
+      "line": 1042,
+      "writable": true,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "paletteIndex",
+      "kind": "let",
+      "line": 1040,
+      "writable": true,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [
+        "command-palette"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "paletteInput",
+      "kind": "const",
+      "line": 1032,
+      "writable": false,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "paletteList",
+      "kind": "const",
+      "line": 1033,
+      "writable": false,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "paletteMatches",
+      "kind": "let",
+      "line": 1040,
+      "writable": true,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [
+        "command-palette"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "paletteOpen",
+      "kind": "let",
+      "line": 1040,
+      "writable": true,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [
+        "command-palette"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "paletteOverlay",
+      "kind": "const",
+      "line": 1037,
+      "writable": false,
+      "readers": [
+        "command-palette",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "paletteReturnFocus",
+      "kind": "let",
+      "line": 1040,
+      "writable": true,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [
+        "command-palette"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "PAN_OMEGA",
+      "kind": "const",
+      "line": 491,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "persistTheme",
+      "kind": "const",
+      "line": 9,
+      "writable": false,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "pinch",
+      "kind": "let",
+      "line": 1987,
+      "writable": true,
+      "readers": [
+        "gesture-engine"
+      ],
+      "writers": [
+        "gesture-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "platformFor",
+      "kind": "const",
+      "line": 105,
+      "writable": false,
+      "readers": [
+        "detail-viewer",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "pointers",
+      "kind": "const",
+      "line": 1985,
+      "writable": false,
+      "readers": [
+        "camera-engine",
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "prefetchDetailNeighbors",
+      "kind": "function",
+      "line": 1218,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "previous",
+      "kind": "const",
+      "line": 459,
+      "writable": false,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "queuedOpen",
+      "kind": "let",
+      "line": 1655,
+      "writable": true,
+      "readers": [
+        "detail-viewer",
+        "navigation"
+      ],
+      "writers": [
+        "detail-viewer",
+        "navigation"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "rafId",
+      "kind": "let",
+      "line": 1309,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "lifecycle"
+      ],
+      "writers": [
+        "camera-engine",
+        "lifecycle"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "rebuildView",
+      "kind": "function",
+      "line": 1606,
+      "writable": true,
+      "readers": [
+        "branch-engine",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "reducedMotion",
+      "kind": "const",
+      "line": 83,
+      "writable": false,
+      "readers": [
+        "camera-engine",
+        "theme-engine",
+        "loader-engine",
+        "detail-wheel",
+        "detail-motion",
+        "command-palette",
+        "detail-viewer",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "releasePointer",
+      "kind": "function",
+      "line": 2024,
+      "writable": true,
+      "readers": [
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "render",
+      "kind": "function",
+      "line": 1794,
+      "writable": true,
+      "readers": [
+        "branch-engine",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "renderPalette",
+      "kind": "function",
+      "line": 1065,
+      "writable": true,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "renderWheel",
+      "kind": "function",
+      "line": 584,
+      "writable": true,
+      "readers": [
+        "detail-wheel",
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "resetDetailZoom",
+      "kind": "function",
+      "line": 2374,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "resolveNode",
+      "kind": "function",
+      "line": 1927,
+      "writable": true,
+      "readers": [
+        "command-palette",
+        "detail-viewer",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "restoreBindingLayers",
+      "kind": "function",
+      "line": 160,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "retainDecoded",
+      "kind": "function",
+      "line": 1171,
+      "writable": true,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "returnViews",
+      "kind": "const",
+      "line": 503,
+      "writable": false,
+      "readers": [
+        "branch-engine",
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "root",
+      "kind": "parameter",
+      "line": 5,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "loader-engine",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "RUBBER_COEFF",
+      "kind": "const",
+      "line": 486,
+      "writable": false,
+      "readers": [
+        "spring-physics"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "rubberBand",
+      "kind": "function",
+      "line": 534,
+      "writable": true,
+      "readers": [
+        "spring-physics",
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "runPostTask",
+      "kind": "function",
+      "line": 1230,
+      "writable": true,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "samples",
+      "kind": "let",
+      "line": 1988,
+      "writable": true,
+      "readers": [
+        "gesture-engine"
+      ],
+      "writers": [
+        "gesture-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "scheduleFrame",
+      "kind": "function",
+      "line": 1318,
+      "writable": true,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "scheduleOppositeThemeWarmup",
+      "kind": "function",
+      "line": 1251,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "loader-engine",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "scheduleWheelFrame",
+      "kind": "function",
+      "line": 607,
+      "writable": true,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "scheduleWheelSettle",
+      "kind": "function",
+      "line": 1557,
+      "writable": true,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "sequence",
+      "kind": "const",
+      "line": 439,
+      "writable": false,
+      "readers": [
+        "detail-wheel",
+        "image-cache",
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "setLqip",
+      "kind": "const",
+      "line": 106,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "detail-viewer",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "setTheme",
+      "kind": "function",
+      "line": 250,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "settleBoundsIfNeeded",
+      "kind": "function",
+      "line": 1428,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "settleHistory",
+      "kind": "function",
+      "line": 1702,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "settleTimer",
+      "kind": "let",
+      "line": 1655,
+      "writable": true,
+      "readers": [
+        "detail-viewer",
+        "navigation",
+        "lifecycle"
+      ],
+      "writers": [
+        "detail-viewer"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "showDetail",
+      "kind": "function",
+      "line": 1709,
+      "writable": true,
+      "readers": [
+        "detail-viewer",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "signal",
+      "kind": "const",
+      "line": 17,
+      "writable": false,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "skipActiveThemeTransition",
+      "kind": "function",
+      "line": 233,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "SPRING_SNAPPY",
+      "kind": "const",
+      "line": 80,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "detail-motion",
+        "command-palette",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "springWheelTo",
+      "kind": "function",
+      "line": 620,
+      "writable": true,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "standalone",
+      "kind": "const",
+      "line": 7,
+      "writable": false,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "startOppositeThemeWarmup",
+      "kind": "function",
+      "line": 1261,
+      "writable": true,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "stepMotion",
+      "kind": "function",
+      "line": 1332,
+      "writable": true,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "stepSpring",
+      "kind": "import",
+      "line": 2,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "stepWheel",
+      "kind": "function",
+      "line": 641,
+      "writable": true,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "stopMotion",
+      "kind": "function",
+      "line": 1312,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "minimap",
+        "detail-viewer",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "stopWheelMotion",
+      "kind": "function",
+      "line": 599,
+      "writable": true,
+      "readers": [
+        "detail-wheel",
+        "detail-viewer",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "svg",
+      "kind": "const",
+      "line": 32,
+      "writable": false,
+      "readers": [
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "switchBindingToTheme",
+      "kind": "function",
+      "line": 169,
+      "writable": true,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "switchDetail",
+      "kind": "function",
+      "line": 1774,
+      "writable": true,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "syncDetailToWheelIndex",
+      "kind": "function",
+      "line": 612,
+      "writable": true,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "syncUrl",
+      "kind": "const",
+      "line": 8,
+      "writable": false,
+      "readers": [
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "syncViewportMetrics",
+      "kind": "function",
+      "line": 511,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "loader-engine",
+        "command-palette",
+        "detail-viewer",
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "theme",
+      "kind": "let",
+      "line": 96,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "loader-engine",
+        "minimap",
+        "command-palette",
+        "image-cache",
+        "graph-renderer"
+      ],
+      "writers": [
+        "theme-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "themeButtons",
+      "kind": "const",
+      "line": 101,
+      "writable": false,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "themeHost",
+      "kind": "const",
+      "line": 13,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "lifecycle"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "themeSwitchSeq",
+      "kind": "let",
+      "line": 231,
+      "writable": true,
+      "readers": [
+        "theme-engine"
+      ],
+      "writers": [
+        "theme-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "toggleBranch",
+      "kind": "function",
+      "line": 1614,
+      "writable": true,
+      "readers": [
+        "branch-engine",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "tracedNodeId",
+      "kind": "let",
+      "line": 2224,
+      "writable": true,
+      "readers": [
+        "graph-renderer"
+      ],
+      "writers": [
+        "graph-renderer"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "triggerFor",
+      "kind": "const",
+      "line": 1661,
+      "writable": false,
+      "readers": [
+        "detail-motion",
+        "detail-viewer",
+        "navigation"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "unrubberBand",
+      "kind": "function",
+      "line": 538,
+      "writable": true,
+      "readers": [
+        "spring-physics"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "updateDetailScale",
+      "kind": "const",
+      "line": 469,
+      "writable": false,
+      "readers": [
+        "detail-motion",
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "updateMinimapVisibility",
+      "kind": "function",
+      "line": 916,
+      "writable": true,
+      "readers": [
+        "minimap"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "updatePaletteSelection",
+      "kind": "function",
+      "line": 1085,
+      "writable": true,
+      "readers": [
+        "command-palette"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "variantFor",
+      "kind": "const",
+      "line": 103,
+      "writable": false,
+      "readers": [
+        "theme-engine",
+        "minimap",
+        "image-cache",
+        "detail-viewer",
+        "graph-renderer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "view",
+      "kind": "let",
+      "line": 501,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "minimap",
+        "branch-engine",
+        "graph-renderer",
+        "navigation"
+      ],
+      "writers": [
+        "branch-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "viewport",
+      "kind": "const",
+      "line": 92,
+      "writable": false,
+      "readers": [
+        "camera-engine",
+        "command-palette",
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "vpHeight",
+      "kind": "let",
+      "line": 507,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "detail-motion",
+        "minimap",
+        "command-palette",
+        "image-cache",
+        "detail-viewer",
+        "gesture-engine"
+      ],
+      "writers": [
+        "camera-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "vpLeft",
+      "kind": "let",
+      "line": 507,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "detail-motion",
+        "gesture-engine"
+      ],
+      "writers": [
+        "camera-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "vpTop",
+      "kind": "let",
+      "line": 507,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "detail-motion",
+        "gesture-engine"
+      ],
+      "writers": [
+        "camera-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "vpWidth",
+      "kind": "let",
+      "line": 507,
+      "writable": true,
+      "readers": [
+        "camera-engine",
+        "detail-motion",
+        "minimap",
+        "command-palette",
+        "image-cache",
+        "detail-viewer",
+        "gesture-engine"
+      ],
+      "writers": [
+        "camera-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "warmBindingStandby",
+      "kind": "function",
+      "line": 1204,
+      "writable": true,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "warmRunId",
+      "kind": "let",
+      "line": 1144,
+      "writable": true,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [
+        "image-cache"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "warmTaskController",
+      "kind": "let",
+      "line": 1143,
+      "writable": true,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [
+        "image-cache"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "warmTimer",
+      "kind": "let",
+      "line": 1142,
+      "writable": true,
+      "readers": [
+        "image-cache"
+      ],
+      "writers": [
+        "image-cache"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "warmUrlToCache",
+      "kind": "function",
+      "line": 1182,
+      "writable": true,
+      "readers": [
+        "theme-engine",
+        "image-cache"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "wheel",
+      "kind": "const",
+      "line": 563,
+      "writable": false,
+      "readers": [
+        "detail-wheel",
+        "detail-viewer"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "WHEEL_DECEL",
+      "kind": "const",
+      "line": 495,
+      "writable": false,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "WHEEL_FOLLOW_K",
+      "kind": "const",
+      "line": 492,
+      "writable": false,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "WHEEL_GAP",
+      "kind": "const",
+      "line": 562,
+      "writable": false,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "WHEEL_RUBBER",
+      "kind": "const",
+      "line": 494,
+      "writable": false,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "WHEEL_SETTLE_K",
+      "kind": "const",
+      "line": 493,
+      "writable": false,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "WHEEL_STEP",
+      "kind": "const",
+      "line": 561,
+      "writable": false,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "wheelEntries",
+      "kind": "const",
+      "line": 560,
+      "writable": false,
+      "readers": [
+        "detail-wheel"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "wheelSettleTimer",
+      "kind": "let",
+      "line": 1310,
+      "writable": true,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [
+        "camera-engine"
+      ],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "ZOOM_OMEGA",
+      "kind": "const",
+      "line": 490,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "ZOOM_STEP",
+      "kind": "const",
+      "line": 485,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "zoomAroundImmediate",
+      "kind": "function",
+      "line": 1543,
+      "writable": true,
+      "readers": [
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "zoomAroundSpring",
+      "kind": "function",
+      "line": 1518,
+      "writable": true,
+      "readers": [
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "zoomDetail",
+      "kind": "function",
+      "line": 2381,
+      "writable": true,
+      "readers": [
+        "gesture-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "zoomIn",
+      "kind": "const",
+      "line": 90,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "zoomOut",
+      "kind": "const",
+      "line": 89,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    },
+    {
+      "name": "zoomValue",
+      "kind": "const",
+      "line": 88,
+      "writable": false,
+      "readers": [
+        "camera-engine"
+      ],
+      "writers": [],
+      "owner": "mount lexical scope",
+      "note": "writers track direct binding assignment; object mutations retain original identity"
+    }
+  ],
+  "declaredCandidates": [
+    {
+      "name": "standalone",
+      "line": 7,
+      "kind": "const",
+      "initializer": "options.standalone === true",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "syncUrl",
+      "line": 8,
+      "kind": "const",
+      "initializer": "options.syncUrl ?? standalone",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "persistTheme",
+      "line": 9,
+      "kind": "const",
+      "initializer": "options.persistTheme ?? standalone",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "manageTitle",
+      "line": 10,
+      "kind": "const",
+      "initializer": "options.documentTitle ?? standalone",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "rootNode",
+      "line": 11,
+      "kind": "const",
+      "initializer": "options.shadowRoot || root.getRootNode?.() || document",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "isShadow",
+      "line": 12,
+      "kind": "const",
+      "initializer": "typeof ShadowRoot !== 'undefined' && rootNode instanceof ShadowRoot",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "themeHost",
+      "line": 13,
+      "kind": "const",
+      "initializer": "options.themeHost || (standalone ? document.documentElement : isShadow ? rootNode.host : root)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "overlayHost",
+      "line": 14,
+      "kind": "const",
+      "initializer": "options.overlayHost || (standalone ? document.body : isShadow ? rootNode : root)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "getActiveElement",
+      "line": 15,
+      "kind": "const",
+      "initializer": "() => (isShadow ? rootNode.activeElement : document.activeElement)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "ac",
+      "line": 16,
+      "kind": "const",
+      "initializer": "new AbortController()",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "{ signal }",
+      "line": 17,
+      "kind": "const",
+      "initializer": "ac",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "observers",
+      "line": 18,
+      "kind": "const",
+      "initializer": "[]",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "nodeEls",
+      "line": 19,
+      "kind": "const",
+      "initializer": "new Map()",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "make",
+      "line": 22,
+      "kind": "const",
+      "initializer": "(tag, props = {}, ...children) => {\n    const element = document.createElement(tag);\n    for (const [key, value] of Object.entries(props)) {\n      if (key.startsWith('on')) element",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "svg",
+      "line": 32,
+      "kind": "const",
+      "initializer": "(tag, props = {}, ...children) => {\n    const element = document.createElementNS('http://www.w3.org/2000/svg', tag);\n    for (const [key, value] of Object.entries(props)) element.s",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "line",
+      "line": 39,
+      "kind": "const",
+      "initializer": "{fill:'none', stroke:'currentColor', 'stroke-linecap':'round', 'stroke-linejoin':'round'}",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "ICONS",
+      "line": 40,
+      "kind": "const",
+      "initializer": "{\n    minus: [14, [['path', {...line, d:'M3.79167 7H10.2083'}]]],\n    plus: [14, [['path', {...line, d:'M3.79167 7H10.2083M7 3.79167V10.2083'}]]],\n    expand: [14, [['path', {...li",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "icon",
+      "line": 52,
+      "kind": "const",
+      "initializer": "name => {\n    const [size, shapes] = ICONS[name];\n    return svg('svg', {class:`icon icon-${name}`, width:size, height:size, viewBox:`0 0 ${size} ${size}`, 'aria-hidden':'true'},\n ",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "branches",
+      "line": 59,
+      "kind": "const",
+      "initializer": "data.branches || []",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "nodes",
+      "line": 60,
+      "kind": "const",
+      "initializer": "[...data.graph.nodes, ...branches.flatMap(branch => branch.nodes)]",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "ids",
+      "line": 61,
+      "kind": "const",
+      "initializer": "new Set(nodes.map(node => node.id))",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "branch",
+      "line": 63,
+      "kind": "const",
+      "initializer": null,
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "node",
+      "line": 68,
+      "kind": "const",
+      "initializer": null,
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "edge",
+      "line": 71,
+      "kind": "const",
+      "initializer": null,
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "EASE_OUT",
+      "line": 79,
+      "kind": "const",
+      "initializer": "'cubic-bezier(0.23, 1, 0.32, 1)'",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "SPRING_SNAPPY",
+      "line": 80,
+      "kind": "const",
+      "initializer": "CSS.supports('animation-timing-function', 'linear(0, 1)')\n    ? 'linear(0, 0.068 5%, 0.209 10%, 0.365 15%, 0.507 20%, 0.629 25%, 0.725 30%, 0.797 35%, 0.852 40%, 0.925 50%, 0.964 6",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "reducedMotion",
+      "line": 83,
+      "kind": "const",
+      "initializer": "matchMedia('(prefers-reduced-motion: reduce)')",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "clamp",
+      "line": 84,
+      "kind": "const",
+      "initializer": "(value, min, max) => Math.max(min, Math.min(max, value))",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "zoomValue",
+      "line": 88,
+      "kind": "const",
+      "initializer": "make('span', {class:'sr-only zoom-value', id:'zoom-value'}, '100%')",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "zoomOut",
+      "line": 89,
+      "kind": "const",
+      "initializer": "make('button', {class:'zoom-step', type:'button', 'aria-label':'Zoom out', title:'Zoom out', 'aria-describedby':'zoom-value'}, icon('minus'))",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "zoomIn",
+      "line": 90,
+      "kind": "const",
+      "initializer": "make('button', {class:'zoom-step', type:'button', 'aria-label':'Zoom in', title:'Zoom in', 'aria-describedby':'zoom-value'}, icon('plus'))",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "fit",
+      "line": 91,
+      "kind": "const",
+      "initializer": "make('button', {class:'fit-control', type:'button', 'aria-label':'Fit to screen', title:'Fit to screen'}, icon('expand'))",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "viewport",
+      "line": 92,
+      "kind": "const",
+      "initializer": "make('section', {class:'journey-viewport', tabindex:'0', 'aria-label':'User journey canvas. Drag, scroll, or use arrow keys to explore.'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "canvas",
+      "line": 93,
+      "kind": "const",
+      "initializer": "make('div', {class:'journey-canvas'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "announcement",
+      "line": 95,
+      "kind": "const",
+      "initializer": "make('span', {class:'sr-only', 'aria-live':'polite'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "theme",
+      "line": 96,
+      "kind": "let",
+      "initializer": "options.theme === 'dark' ? 'dark' : options.theme === 'light' ? 'light' : 'light'",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "themeButtons",
+      "line": 101,
+      "kind": "const",
+      "initializer": "[]",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "imageBindings",
+      "line": 102,
+      "kind": "const",
+      "initializer": "[]",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "variantFor",
+      "line": 103,
+      "kind": "const",
+      "initializer": "(screen, target = theme) => screen.variants?.[target] || screen",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "platformFor",
+      "line": 105,
+      "kind": "const",
+      "initializer": "screen => screen.platform || data.platform || (screen.variants?.light?.height > screen.variants?.light?.width ? 'mobile' : 'desktop-web')",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "setLqip",
+      "line": 106,
+      "kind": "const",
+      "initializer": "(el, variant) => {\n    if (!el) return;\n    if (Number.isInteger(variant?.lqip)) el.style.setProperty('--lqip', String(variant.lqip));\n    else el.style.removeProperty('--lqip');\n ",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "decodeImage",
+      "line": 111,
+      "kind": "const",
+      "initializer": "img => {\n    if (!img) return Promise.resolve();\n    if (img.complete && img.naturalWidth > 0) return img.decode ? img.decode().catch(() => {}) : Promise.resolve();\n    if (img.dec",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "themeSwitchSeq",
+      "line": 231,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "activeThemeTransition",
+      "line": 232,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "headerActions",
+      "line": 339,
+      "kind": "const",
+      "initializer": "make('div', {class:'header-actions'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "installButton",
+      "line": 340,
+      "kind": "const",
+      "initializer": "data.install ? (() => {\n    const status = make('span', {class:'header-install-status'}, 'Copy');\n    const swapLabel = text => {\n      if (reducedMotion.matches) { status.textCont",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "repoLink",
+      "line": 359,
+      "kind": "const",
+      "initializer": "data.repo && /^https:\\/\\/\\S+$/.test(data.repo)\n    ? make('a', {class:'control header-repo', href:data.repo, target:'_blank', rel:'noopener noreferrer'}, 'GitHub ↗')\n    : null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "header",
+      "line": 363,
+      "kind": "const",
+      "initializer": "make('header', {class:'journey-header'}, make('div', {class:'journey-title'}, make('h1', {}, data.title), data.subtitle ? make('span', {}, data.subtitle) : null), headerActions)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "minimapCanvas",
+      "line": 364,
+      "kind": "const",
+      "initializer": "make('canvas', {'aria-hidden':'true'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "minimap",
+      "line": 365,
+      "kind": "const",
+      "initializer": "make('div', {class:'canvas-minimap is-hidden', role:'region', 'aria-label':'Canvas minimap. Click or drag to navigate.'}, minimapCanvas)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "canvasRegion",
+      "line": 366,
+      "kind": "const",
+      "initializer": "make('div', {class:'canvas-region'}, viewport, minimap,\n    make('div', {class:'canvas-controls'},\n      make('div', {class:'zoom-controls', role:'group', 'aria-label':'Canvas zoom",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "existingLoader",
+      "line": 369,
+      "kind": "const",
+      "initializer": "root.querySelector('.journey-loader')",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "loaderEl",
+      "line": 370,
+      "kind": "const",
+      "initializer": "existingLoader || make('div', {class:'journey-loader', role:'status', 'aria-live':'polite'},\n    make('header', {class:'journey-header'},\n      make('div', {class:'journey-title'},",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "loaderProgress",
+      "line": 375,
+      "kind": "const",
+      "initializer": "loaderEl.querySelector('.loader-progress')",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "initialLoadSettled",
+      "line": 376,
+      "kind": "let",
+      "initializer": "false",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "initialLoadCapTimer",
+      "line": 377,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "dialogTitle",
+      "line": 430,
+      "kind": "const",
+      "initializer": "make('h2', {id:'screen-dialog-title', class:'sr-only'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "dialogStatus",
+      "line": 431,
+      "kind": "const",
+      "initializer": "make('p', {class:'sr-only', id:'detail-status'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detailVeil",
+      "line": 432,
+      "kind": "const",
+      "initializer": "make('div', {class:'detail-veil', 'aria-hidden':'true'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "caption",
+      "line": 434,
+      "kind": "const",
+      "initializer": "make('p', {class:'detail-caption', 'aria-hidden':'true'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "fullImage",
+      "line": 435,
+      "kind": "const",
+      "initializer": "make('img', {draggable:'false'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "imageFrame",
+      "line": 436,
+      "kind": "const",
+      "initializer": "make('div', {class:'dialog-image smooth-corners'}, fullImage)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "dialogActions",
+      "line": 437,
+      "kind": "const",
+      "initializer": "make('div', {class:'dialog-actions'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "sequence",
+      "line": 439,
+      "kind": "const",
+      "initializer": "[]",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "node",
+      "line": 440,
+      "kind": "const",
+      "initializer": null,
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "branch",
+      "line": 442,
+      "kind": "const",
+      "initializer": null,
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "item",
+      "line": 443,
+      "kind": "const",
+      "initializer": null,
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "outlineItems",
+      "line": 445,
+      "kind": "const",
+      "initializer": "new Map(sequence.map(({node, depth}, index) => [node.id, make('li', {class:`outline-entry depth-${depth}`, 'data-index':index},\n    make('button', {class:'outline-item', type:'butt",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "outlineList",
+      "line": 450,
+      "kind": "const",
+      "initializer": "make('ol', {}, ...outlineItems.values())",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "outline",
+      "line": 451,
+      "kind": "const",
+      "initializer": "make('nav', {class:'detail-outline', 'aria-label':'Screens'}, outlineList)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "step",
+      "line": 452,
+      "kind": "const",
+      "initializer": "(label, iconName, offset) => {\n    const parts = [make('span', {class:'detail-step-icon'}, icon(iconName)), make('span', {}, label)];\n    return make('button', {class:'control deta",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "previous",
+      "line": 459,
+      "kind": "const",
+      "initializer": "step('Prev', 'arrowLeft', -1)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "next",
+      "line": 459,
+      "kind": "const",
+      "initializer": "step('Next', 'arrowRight', 1)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detailStage",
+      "line": 460,
+      "kind": "const",
+      "initializer": "make('div', {class:'detail-stage'}, imageFrame)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "bar",
+      "line": 461,
+      "kind": "const",
+      "initializer": "make('div', {class:'detail-bar'}, previous, dialogActions, next)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "dialog",
+      "line": 462,
+      "kind": "const",
+      "initializer": "make('dialog', {class:'image-dialog', 'aria-labelledby':'screen-dialog-title', 'aria-describedby':'detail-status'}, detailVeil, dialogTitle, dialogStatus, outline, detailStage, cap",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "lastDetailRect",
+      "line": 468,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "updateDetailScale",
+      "line": 469,
+      "kind": "const",
+      "initializer": "() => {\n    if (detail.node && imageFrame.offsetWidth) {\n      dialog.style.setProperty('--detail-scale', String(imageFrame.offsetWidth / (detail.node.width || 160)));\n      if (di",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detailResizeObs",
+      "line": 475,
+      "kind": "const",
+      "initializer": "new ResizeObserver(updateDetailScale)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "MIN_SCALE",
+      "line": 483,
+      "kind": "const",
+      "initializer": "0.05",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "MAX_SCALE",
+      "line": 484,
+      "kind": "const",
+      "initializer": "4",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "ZOOM_STEP",
+      "line": 485,
+      "kind": "const",
+      "initializer": "1.25",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "RUBBER_COEFF",
+      "line": 486,
+      "kind": "const",
+      "initializer": "0.55",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "DECEL",
+      "line": 487,
+      "kind": "const",
+      "initializer": "0.997",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "LN_DECEL",
+      "line": 488,
+      "kind": "const",
+      "initializer": "Math.log(DECEL)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "BOUND_OMEGA",
+      "line": 489,
+      "kind": "const",
+      "initializer": "0.015",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "ZOOM_OMEGA",
+      "line": 490,
+      "kind": "const",
+      "initializer": "0.022",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "PAN_OMEGA",
+      "line": 491,
+      "kind": "const",
+      "initializer": "0.018",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "WHEEL_FOLLOW_K",
+      "line": 492,
+      "kind": "const",
+      "initializer": "0.032",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "WHEEL_SETTLE_K",
+      "line": 493,
+      "kind": "const",
+      "initializer": "0.020",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "WHEEL_RUBBER",
+      "line": 494,
+      "kind": "const",
+      "initializer": "0.45",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "WHEEL_DECEL",
+      "line": 495,
+      "kind": "const",
+      "initializer": "0.990",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "LN_WHEEL_DECEL",
+      "line": 496,
+      "kind": "const",
+      "initializer": "Math.log(WHEEL_DECEL)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "FLING_MIN_SPEED",
+      "line": 497,
+      "kind": "const",
+      "initializer": "0.08",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "MAX_FLING_SPEED",
+      "line": 498,
+      "kind": "const",
+      "initializer": "4.5",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "FLY_RHO",
+      "line": 499,
+      "kind": "const",
+      "initializer": "1.42",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "view",
+      "line": 501,
+      "kind": "let",
+      "initializer": "data.graph",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "expanded",
+      "line": 502,
+      "kind": "const",
+      "initializer": "new Set()",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "returnViews",
+      "line": 503,
+      "kind": "const",
+      "initializer": "new Map()",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "cam",
+      "line": 505,
+      "kind": "const",
+      "initializer": "{x:0, y:0, scale:1}",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "fitting",
+      "line": 506,
+      "kind": "let",
+      "initializer": "false",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "vpWidth",
+      "line": 507,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "vpHeight",
+      "line": 507,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "vpLeft",
+      "line": 507,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "vpTop",
+      "line": 507,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "lastZoomText",
+      "line": 508,
+      "kind": "let",
+      "initializer": "''",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "lastZoomOutDisabled",
+      "line": 508,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "lastZoomInDisabled",
+      "line": 508,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "branchRegionRects",
+      "line": 509,
+      "kind": "const",
+      "initializer": "new Map()",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "wheelEntries",
+      "line": 560,
+      "kind": "const",
+      "initializer": "[...outlineItems.values()]",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "WHEEL_STEP",
+      "line": 561,
+      "kind": "const",
+      "initializer": "28",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "WHEEL_GAP",
+      "line": 562,
+      "kind": "const",
+      "initializer": "14",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "wheel",
+      "line": 563,
+      "kind": "const",
+      "initializer": "{\n    pos: 0,\n    vel: 0,\n    target: 0,\n    rawTarget: 0,\n    activeH: 22,\n    curActiveH: 22,\n    syncOnGlide: false,\n    settleK: WHEEL_SETTLE_K,\n    mode: 'idle',\n    raf: 0,\n ",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "endWheelScrub",
+      "line": 766,
+      "kind": "const",
+      "initializer": "event => {\n    const s = wheel.scrub;\n    if (!s || s.id !== event.pointerId) return;\n    if (outline.hasPointerCapture(event.pointerId)) {\n      try { outline.releasePointerCaptur",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detailFlipActive",
+      "line": 801,
+      "kind": "let",
+      "initializer": "false",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "activeGhost",
+      "line": 802,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "minimapCtx",
+      "line": 911,
+      "kind": "const",
+      "initializer": "minimapCanvas.getContext('2d')",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "minimapUserHidden",
+      "line": 912,
+      "kind": "let",
+      "initializer": "false",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "minimapScrub",
+      "line": 913,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "minimapGeom",
+      "line": 914,
+      "kind": "let",
+      "initializer": "{scale:1, ox:0, oy:0, w:160, h:100}",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "endMinimapScrub",
+      "line": 1019,
+      "kind": "const",
+      "initializer": "event => {\n    if (minimapScrub !== event.pointerId) return;\n    minimapScrub = null;\n    if (minimap.hasPointerCapture(event.pointerId)) { try { minimap.releasePointerCapture(even",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "paletteInput",
+      "line": 1032,
+      "kind": "const",
+      "initializer": "make('input', {class:'palette-input', type:'text', placeholder:'Jump to screen, branch, or action…', 'aria-label':'Search journey nodes and actions', autocomplete:'off', spellcheck",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "paletteList",
+      "line": 1033,
+      "kind": "const",
+      "initializer": "make('ul', {class:'palette-list', role:'listbox'})",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "paletteCard",
+      "line": 1034,
+      "kind": "const",
+      "initializer": "make('div', {class:'palette-card'},\n    make('div', {class:'palette-input-row'}, paletteInput, make('span', {class:'palette-hint', 'aria-hidden':'true'}, 'ESC')),\n    paletteList)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "paletteOverlay",
+      "line": 1037,
+      "kind": "const",
+      "initializer": "make('div', {class:'palette-backdrop', role:'dialog', 'aria-modal':'true', 'aria-label':'Quick jump palette', hidden:'true'}, paletteCard)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "paletteOpen",
+      "line": 1040,
+      "kind": "let",
+      "initializer": "false",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "paletteMatches",
+      "line": 1040,
+      "kind": "let",
+      "initializer": "[]",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "paletteIndex",
+      "line": 1040,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "paletteReturnFocus",
+      "line": 1040,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "MAX_DECODE_CACHE",
+      "line": 1140,
+      "kind": "const",
+      "initializer": "64",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "decodedCache",
+      "line": 1141,
+      "kind": "const",
+      "initializer": "new Map()",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "warmTimer",
+      "line": 1142,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "warmTaskController",
+      "line": 1143,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "warmRunId",
+      "line": 1144,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "motion",
+      "line": 1308,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "rafId",
+      "line": 1309,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "wheelSettleTimer",
+      "line": 1310,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "freshlyExpandedBranch",
+      "line": 1605,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detail",
+      "line": 1653,
+      "kind": "const",
+      "initializer": "{node:null, trigger:null, view:null}",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "page",
+      "line": 1654,
+      "kind": "const",
+      "initializer": "Math.random().toString(36).slice(2)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "awaitingPop",
+      "line": 1655,
+      "kind": "let",
+      "initializer": "false",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "queuedOpen",
+      "line": 1655,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "settleTimer",
+      "line": 1655,
+      "kind": "let",
+      "initializer": null,
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detailURL",
+      "line": 1656,
+      "kind": "const",
+      "initializer": "id => {\n    const url = new URL(location.href);\n    if (id) url.searchParams.set('detail', id); else url.searchParams.delete('detail');\n    return url;\n  }",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "triggerFor",
+      "line": 1661,
+      "kind": "const",
+      "initializer": "node => nodeEls.get(node.id)?.querySelector('.screen-button') || null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "locatedID",
+      "line": 1940,
+      "kind": "let",
+      "initializer": null,
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "returnFocusAfterPointer",
+      "line": 1961,
+      "kind": "const",
+      "initializer": "event => { if (event.detail !== 0) viewport.focus({preventScroll:true}); }",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "vpResizeObs",
+      "line": 1973,
+      "kind": "const",
+      "initializer": "new ResizeObserver(() => {\n    syncViewportMetrics();\n    if (fitting) fitCanvas({animate:false});\n    else if (!motion && pointers.size === 0) commitCamera(true);\n  })",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "pointers",
+      "line": 1985,
+      "kind": "const",
+      "initializer": "new Map()",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "drag",
+      "line": 1986,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "pinch",
+      "line": 1987,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "samples",
+      "line": 1988,
+      "kind": "let",
+      "initializer": "[]",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "suppressPanClick",
+      "line": 1989,
+      "kind": "let",
+      "initializer": "false",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "spaceHeld",
+      "line": 1990,
+      "kind": "let",
+      "initializer": "false",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "endPointer",
+      "line": 2161,
+      "kind": "const",
+      "initializer": "event => {\n    if (!pointers.has(event.pointerId)) return;\n    const wasPinch = Boolean(pinch);\n    const wasActive = wasPinch || Boolean(drag?.active);\n    releasePointer(event.po",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "tracedNodeId",
+      "line": 2224,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "isEditableTarget",
+      "line": 2263,
+      "kind": "const",
+      "initializer": "target => Boolean(target?.closest?.('input, textarea, select, [contenteditable]'))",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "isActivatableControl",
+      "line": 2264,
+      "kind": "const",
+      "initializer": "target => Boolean(target?.closest?.('button, a, summary, input, textarea, select'))",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "isScopeActive",
+      "line": 2266,
+      "kind": "const",
+      "initializer": "() => standalone || dialog.open || paletteOpen || root.contains(getActiveElement()) || (isShadow && document.activeElement === rootNode.host)",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detailZoom",
+      "line": 2366,
+      "kind": "let",
+      "initializer": "1",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detailWidth",
+      "line": 2366,
+      "kind": "let",
+      "initializer": "0",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detailPan",
+      "line": 2366,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "detailSwipe",
+      "line": 2409,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "endDetailPointer",
+      "line": 2453,
+      "kind": "const",
+      "initializer": "event => {\n    if (detailPan && detailPan.id === event.pointerId) { cancelDetailPan(); return; }\n    if (!detailSwipe || detailSwipe.id !== event.pointerId) return;\n    const s = d",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "gesture",
+      "line": 2505,
+      "kind": "let",
+      "initializer": "null",
+      "storage": "mount lexical scope"
+    },
+    {
+      "name": "type",
+      "line": 2549,
+      "kind": "const",
+      "initializer": null,
+      "storage": "mount lexical scope"
+    }
+  ]
+}

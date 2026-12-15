@@ -1,0 +1,246 @@
+{
+  "stage": "baseline",
+  "status": "PASS",
+  "profiles": [
+    {
+      "label": "original",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "home": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "alias": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "detail": {
+          "title": "Welcome to Offloop",
+          "current": "Welcome to Offloop",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7"
+        },
+        "nextDetail": "google-inflight",
+        "escape": true,
+        "branch": {
+          "title": "UI Journey Review",
+          "nodes": 21,
+          "edges": 25,
+          "screens": 15,
+          "theme": "light",
+          "branch": 1,
+          "minimap": true
+        },
+        "collapse": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "palette": [
+          "Welcome to OffloopScreen",
+          "Loopie welcome chatScreen"
+        ],
+        "zoomChanged": true,
+        "dark": true,
+        "persistedTheme": true
+      },
+      "errors": []
+    },
+    {
+      "label": "next",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "home": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "alias": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "detail": {
+          "title": "Welcome to Offloop",
+          "current": "Welcome to Offloop",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7"
+        },
+        "nextDetail": "google-inflight",
+        "escape": true,
+        "branch": {
+          "title": "UI Journey Review",
+          "nodes": 21,
+          "edges": 25,
+          "screens": 15,
+          "theme": "light",
+          "branch": 1,
+          "minimap": true
+        },
+        "collapse": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "palette": [
+          "Welcome to OffloopScreen",
+          "Loopie welcome chatScreen"
+        ],
+        "zoomChanged": true,
+        "dark": true,
+        "persistedTheme": true
+      },
+      "errors": []
+    },
+    {
+      "label": "original",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "home": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "alias": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "detail": {
+          "title": "Welcome to Offloop",
+          "current": "Welcome to Offloop",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7"
+        },
+        "nextDetail": "google-inflight",
+        "escape": true,
+        "branch": {
+          "title": "UI Journey Review",
+          "nodes": 21,
+          "edges": 25,
+          "screens": 15,
+          "theme": "light",
+          "branch": 1,
+          "minimap": true
+        },
+        "collapse": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "palette": [
+          "Welcome to OffloopScreen",
+          "Loopie welcome chatScreen"
+        ],
+        "zoomChanged": true,
+        "dark": true,
+        "persistedTheme": true
+      },
+      "errors": []
+    },
+    {
+      "label": "next",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "home": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "alias": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "detail": {
+          "title": "Welcome to Offloop",
+          "current": "Welcome to Offloop",
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7"
+        },
+        "nextDetail": "google-inflight",
+        "escape": true,
+        "branch": {
+          "title": "UI Journey Review",
+          "nodes": 21,
+          "edges": 25,
+          "screens": 15,
+          "theme": "light",
+          "branch": 1,
+          "minimap": true
+        },
+        "collapse": {
+          "title": "UI Journey Review",
+          "nodes": 17,
+          "edges": 21,
+          "screens": 11,
+          "theme": "light",
+          "branch": 0,
+          "minimap": true
+        },
+        "palette": [
+          "Welcome to OffloopScreen",
+          "Loopie welcome chatScreen"
+        ],
+        "zoomChanged": true,
+        "dark": true,
+        "persistedTheme": true
+      },
+      "errors": []
+    }
+  ]
+}
