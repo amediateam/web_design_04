@@ -1,0 +1,187 @@
+{
+  "runId": 49475460008,
+  "baseline": "1272fcf44524148726c9392bb4ddf7e055fe0431",
+  "verifiedCommit": "3af96d526b695af29e6d65df782c40b4de914dfe",
+  "persistedCommit": "f441cf028bfe0b81a205602bf7fdc18a18f32d13",
+  "stages": {
+    "baseline": {
+      "status": "PASS",
+      "profiles": 4,
+      "errors": 0,
+      "viewportPairs": 2,
+      "checks": [
+        "home",
+        "alias",
+        "detail",
+        "nextDetail",
+        "escape",
+        "branch",
+        "collapse",
+        "palette",
+        "zoomChanged",
+        "dark",
+        "persistedTheme"
+      ]
+    },
+    "camera": {
+      "status": "PASS",
+      "profiles": 4,
+      "errors": 0,
+      "viewportPairs": 2,
+      "checks": [
+        "home",
+        "alias",
+        "detail",
+        "nextDetail",
+        "escape",
+        "branch",
+        "collapse",
+        "palette",
+        "zoomChanged",
+        "dark",
+        "persistedTheme"
+      ]
+    },
+    "full": {
+      "status": "PASS",
+      "profiles": 4,
+      "errors": 0,
+      "viewportPairs": 2,
+      "checks": [
+        "home",
+        "alias",
+        "detail",
+        "nextDetail",
+        "escape",
+        "branch",
+        "collapse",
+        "palette",
+        "zoomChanged",
+        "dark",
+        "persistedTheme"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "scenario": "home structure and minimap presence",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "alias navigation structural profile (not camera geometry)",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "detail welcome title/current/image",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "detail keyboard next to google-inflight",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "escape closes dialog and removes detail query",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "first branch expands to 21 nodes/25 edges",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "first branch collapses via programmatic click",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "command palette Welcome result list and dismiss",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "zoom-in changes zoom label",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "dark theme and reload persistence",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    },
+    {
+      "scenario": "zero uncaught page errors",
+      "baseline": "PASS",
+      "camera": "PASS",
+      "full": "PASS",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ]
+    }
+  ],
+  "hold": [
+    "pixel diff",
+    "camera geometry and fit end-state",
+    "normal motion timing",
+    "touch pinch and drag",
+    "all branch interactions",
+    "lifecycle leak testing",
+    "full native React rendering",
+    "complete object mutation tracking"
+  ]
+}

@@ -16,3 +16,6 @@ Production: `npm run build` then `npm start`. Tests: `npm test`, `npm run typech
 Next.js App Router hosts the recovered runtime through a React component with lifecycle cleanup. Original data, images and CSS are local. No proxy to the original website, no invented backend. Three independent functions extracted; the remaining coupled runtime is preserved in a single module for behavioral fidelity. Full React decomposition and pixel parity remain HOLD.
 
 Evidence: RECOVERY_V1.md, RECOVERY_V2.md, recovery/v2/*.json, recovery/upstream/PROVENANCE.md. CI run 49474571514 passed build, persistence and browser smoke. No public deployment.
+
+## V3 modular runtime
+15 subsystem factories extracted with scope-aware AST transformation; typed React lifecycle hook. Run `node scripts/modularize-runtime.mjs full` to regenerate from frozen V2 coordinator. V3 staged CI 49475460008 passed. See RECOVERY_V3.md and recovery/v3/functional-parity-matrix.json. Full JSX conversion and pixel parity remain HOLD.
