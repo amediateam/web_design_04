@@ -10,6 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
+    if: "!contains(github.event.head_commit.message, '[v5-focused]')"
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -87,4 +88,70 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "recovery(v5): persist frozen baseline and measured runtime evidence"
+          git push origin HEAD:refs/heads/recovery/production-audit
+
+  focused:
+    if: "contains(github.event.head_commit.message, '[v5-focused]')"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 910fc0518d293c3e10ab393aafd3ca9fe90b03bc
+          path: frozen-v3
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          test "$(git -C frozen-v3 rev-parse HEAD)" = 910fc0518d293c3e10ab393aafd3ca9fe90b03bc
+          mv frozen-v3 "$RUNNER_TEMP/frozen-v3"
+          (cd "$RUNNER_TEMP/frozen-v3" && npm ci --no-audit --no-fund && npm run build)
+          npm ci --no-audit --no-fund
+          npm test
+          node --test tests/modular-runtime.mjs tests/state-contracts-v4.mjs tests/physics-v5.mjs
+          npm run build
+          npm run typecheck
+      - run: |
+          (cd "$RUNNER_TEMP/frozen-v3" && exec node_modules/.bin/next start --hostname 127.0.0.1 --port 3001) >/tmp/v3.log 2>&1 &
+          p1=$!
+          node_modules/.bin/next start --hostname 127.0.0.1 --port 3000 >/tmp/v5.log 2>&1 &
+          p2=$!
+          trap 'kill "$p1" "$p2" 2>/dev/null || true' EXIT
+          for port in 3000 3001; do
+            for i in $(seq 1 30); do if curl -fsS "http://127.0.0.1:$port/" >/dev/null; then break; fi; sleep 1; done
+            curl -fsS "http://127.0.0.1:$port/" >/dev/null
+          done
+          npm run test:browser
+          RECOVERY_STAGE=v5-focused node tests/browser-parity-v3.mjs
+          node tests/browser-focused-v5.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-v5-focused
+          path: |
+            recovery/v5/focused-diagnostics.json
+            recovery/v3/functional-parity-v5-focused.json
+  persist-focused:
+    needs: focused
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: recovery-v5-focused
+          path: recovery/v5/focused-artifact
+      - run: |
+          find recovery/v5/focused-artifact -name focused-diagnostics.json -exec cp '{}' recovery/v5/ ';'
+          find recovery/v5/focused-artifact -name functional-parity-v5-focused.json -exec cp '{}' recovery/v5/ ';'
+          test -f recovery/v5/focused-diagnostics.json
+          git add recovery/v5/focused-diagnostics.json recovery/v5/functional-parity-v5-focused.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet || git commit -m "recovery(v5): persist focused DOM and touch diagnostics"
           git push origin HEAD:refs/heads/recovery/production-audit

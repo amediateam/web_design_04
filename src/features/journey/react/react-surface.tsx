@@ -16,6 +16,8 @@ export function createReactSurface(host:HTMLElement,data:JourneyData,full:boolea
  };
  if(full){
   const dialog=required<HTMLDialogElement>(document.body,'body > dialog.image-dialog'),palette=required<HTMLElement>(document.body,'body > .palette-backdrop');
+  // Visibility is delegated to the runtime. Match upstream's initial literal before event binding.
+  palette.setAttribute('hidden','true');
   const d=<T extends Element>(s:string)=>required<T>(dialog,s),p=<T extends Element>(s:string)=>required<T>(palette,s);
   const overlays:OverlayRefs={dialog,dialogTitle:d('#screen-dialog-title'),dialogStatus:d('#detail-status'),detailVeil:d('.detail-veil'),caption:d('.detail-caption'),fullImage:d('.dialog-image img'),imageFrame:d('.dialog-image'),dialogActions:d('.dialog-actions'),outlineEntries:Array.from(dialog.querySelectorAll<HTMLLIElement>('.outline-entry')),outlineList:d('.detail-outline ol'),outline:d('.detail-outline'),previous:d('.detail-bar > .detail-step:first-child'),next:d('.detail-bar > .detail-step:last-child'),detailStage:d('.detail-stage'),bar:d('.detail-bar'),paletteInput:p('.palette-input'),paletteList:p('.palette-list'),paletteCard:p('.palette-card'),paletteOverlay:palette};
   refs.overlays=overlays;
