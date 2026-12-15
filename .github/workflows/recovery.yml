@@ -1,4 +1,4 @@
-name: Recovery V3 staged acceptance
+name: Recovery V4 staged React and visual acceptance
 on:
   push:
     branches: [recovery/production-audit]
@@ -6,12 +6,12 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: recovery-v3-${{ github.ref }}
+  group: recovery-v4-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   staged:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -20,43 +20,22 @@ jobs:
         with:
           node-version: 22
       - run: npm ci --no-audit --no-fund
-      - name: V2 baseline checks
-        run: |
-          cp recovery/v3/baseline-mount.js src/features/journey/runtime/mount-journey.js
-          cp recovery/v3/baseline-host.tsx.txt src/features/journey/components/journey-host.tsx
-          npm test
-          npm run build
-          npm run typecheck
-          bash scripts/check-browser-stage.sh baseline
-      - name: Stage A camera and spring extraction
-        run: |
-          node scripts/modularize-runtime.mjs camera
-          npm test
-          node --test tests/modular-runtime.mjs
-          npm run build
-          npm run typecheck
-          bash scripts/check-browser-stage.sh camera
-      - name: Stage B all subsystem factories and typed React lifecycle hook
-        run: |
-          git restore src/features/journey/components/journey-host.tsx
-          node scripts/modularize-runtime.mjs full
-          npm test
-          node --test tests/modular-runtime.mjs
-          npm run build
-          npm run typecheck
-          bash scripts/check-browser-stage.sh full
+      - name: Baseline control (imperative V3 path)
+        run: bash scripts/check-v4-stage.sh baseline
+      - name: Stage A React shell and controls
+        run: bash scripts/check-v4-stage.sh shell
+      - name: Stage B React overlays and graph
+        run: bash scripts/check-v4-stage.sh full
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: verified-recovery-v3
+          name: recovery-v4-visual-evidence
           path: |
-            src/features/journey/runtime/mount-journey.js
-            src/features/journey/runtime/modules/*.js
-            recovery/v3/*registry.json
-            recovery/v3/*map.json
-            recovery/v3/*graph.json
-            recovery/v3/summary.json
-            recovery/v3/functional-parity-*.json
-          if-no-files-found: error
+            recovery/v4/visual/
+            recovery/v4/visual-parity-*.json
+            recovery/v3/functional-parity-v4-*.json
+          if-no-files-found: warn
+          retention-days: 7
   persist:
     needs: staged
     if: github.ref == 'refs/heads/recovery/production-audit'
@@ -67,12 +46,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: verified-recovery-v3
-          path: .
+          name: recovery-v4-visual-evidence
+          path: recovery/v4/ci-artifact
       - run: |
-          git add src/features/journey/runtime/mount-journey.js src/features/journey/runtime/modules recovery/v3/*.json
+          find recovery/v4/ci-artifact -name 'visual-parity-*.json' -exec cp '{}' recovery/v4/ ';'
+          find recovery/v4/ci-artifact -name 'functional-parity-v4-*.json' -exec cp '{}' recovery/v4/ ';'
+          test -f recovery/v4/visual-parity-full.json
+          git add recovery/v4/visual-parity-*.json recovery/v4/functional-parity-v4-*.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "recovery(v3): persist staged modular runtime and parity evidence"
+          git commit -m "recovery(v4): persist staged visual and functional evidence"
           git push origin HEAD:refs/heads/recovery/production-audit
