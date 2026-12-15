@@ -1,0 +1,11 @@
+{
+  "status": "PARTIAL_PENDING_TYPECHECK",
+  "interfaces": [
+    "JourneyMotionOptions",
+    "JourneyThemeOptions",
+    "JourneyCloseOptions",
+    "JourneyDetailOptions"
+  ],
+  "previous": "9 V4 state contracts preserved",
+  "note": "Public controller options now typed; internal 206 bridge bindings not converted; no new React per-frame state"
+}

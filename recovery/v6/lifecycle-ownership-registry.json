@@ -1,0 +1,76 @@
+{
+  "baseline": "a03077442b8cc0239a1289219f56fb72180821d3",
+  "status": "IMPLEMENTED_PENDING_CI",
+  "resources": [
+    {
+      "resource": "Stable DOM listeners",
+      "owner": "mount AbortController",
+      "cleanup": "Abort on destroy; transient graph nodes intentionally not tied to shared signal"
+    },
+    {
+      "resource": "Global window listeners",
+      "owner": "mount AbortController",
+      "cleanup": "existing signal; abort before dialog close"
+    },
+    {
+      "resource": "RAF and wheel timers",
+      "owner": "camera/detail-wheel engines",
+      "cleanup": "stopMotion, stopWheelMotion and cancelAnimationFrame"
+    },
+    {
+      "resource": "Clipboard",
+      "owner": "install closure",
+      "cleanup": "abort guards after await, clear timer"
+    },
+    {
+      "resource": "ResizeObserver",
+      "owner": "observers array",
+      "cleanup": "disconnect and aborted callback guard"
+    },
+    {
+      "resource": "ImageBitmap",
+      "owner": "decodedCache entry",
+      "cleanup": "entry identity + abort guard, close on eviction/replacement/late completion"
+    },
+    {
+      "resource": "Decode promises",
+      "owner": "native browser decode",
+      "cleanup": "cannot physically cancel; reject late side effects"
+    },
+    {
+      "resource": "Scheduler fallback",
+      "owner": "warmup",
+      "cleanup": "cancel idle/timeout on task or mount signal"
+    },
+    {
+      "resource": "Theme transition",
+      "owner": "themeSwitchSeq",
+      "cleanup": "invalidate before skip; prevent stale update and cleanup"
+    },
+    {
+      "resource": "React roots/portals",
+      "owner": "useJourneyRuntime + surface",
+      "cleanup": "destroy then queued dispose, finally"
+    },
+    {
+      "resource": "WAAPI",
+      "owner": "mount roots and overlay",
+      "cleanup": "cancel owned subtree animations; no global cancellation"
+    },
+    {
+      "resource": "Detail radius",
+      "owner": "updateDetailScale",
+      "cleanup": "refresh cached radius only with decoded image and open non-FLIP geometry"
+    },
+    {
+      "resource": "Controller",
+      "owner": "mount signal",
+      "cleanup": "guard post-destroy mutating methods"
+    },
+    {
+      "resource": "Pointer capture",
+      "owner": "viewport / image frame",
+      "cleanup": "release tracked pointer IDs, cancel detail pan"
+    }
+  ]
+}
