@@ -22,7 +22,7 @@ export function useJourneyRuntime(data:JourneyData){
   // Baseline retains V3 mount timing. React roots are created outside the outer effect.
   const timer=mode==='baseline'?undefined:setTimeout(start,0);
   if(mode==='baseline')start();
-  return ()=>{cancelled=true;if(timer!==undefined)clearTimeout(timer);controllerRef.current=null;controller?.destroy();if(surface)queueMicrotask(()=>surface?.dispose());};
+  return ()=>{cancelled=true;if(timer!==undefined)clearTimeout(timer);controllerRef.current=null;try{controller?.destroy();}finally{if(surface)queueMicrotask(()=>surface?.dispose());}};
  },[data]);
  return {rootRef,controllerRef};
 }

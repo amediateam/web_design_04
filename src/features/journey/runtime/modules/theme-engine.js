@@ -21,11 +21,11 @@ export function create_createLayerImage(__journeyScope) {
       img.onload = reveal;
       img.onerror = () => {
         reveal();
-        if (__journeyScope.theme === targetTheme) (0, __journeyScope.markBindingFailed)(binding);
+        if (!__journeyScope.signal.aborted && __journeyScope.theme === targetTheme) (0, __journeyScope.markBindingFailed)(binding);
       };
     } else {
       img.onerror = () => {
-        if (__journeyScope.theme === targetTheme) (0, __journeyScope.markBindingFailed)(binding);
+        if (!__journeyScope.signal.aborted && __journeyScope.theme === targetTheme) (0, __journeyScope.markBindingFailed)(binding);
       };
     }
     binding.layers[targetTheme] = img;
@@ -160,7 +160,7 @@ export function create_animateThemeIcon(__journeyScope) {
 
 export function create_setTheme(__journeyScope) {
   return function setTheme(next, {animate = false, originEvent = null} = {}) {
-    if (next !== 'light' && next !== 'dark') return;
+    if (__journeyScope.signal.aborted || (next !== 'light' && next !== 'dark')) return;
     if (next === __journeyScope.theme) return;
     const seq = ++__journeyScope.themeSwitchSeq;
     (0, __journeyScope.skipActiveThemeTransition)();
@@ -207,14 +207,15 @@ export function create_setTheme(__journeyScope) {
 
     const cleanupVt = () => {
       if (__journeyScope.activeThemeTransition === transition) __journeyScope.activeThemeTransition = null;
+      if (__journeyScope.signal.aborted || seq !== __journeyScope.themeSwitchSeq) return;
       delete __journeyScope.themeHost.dataset.themeSwitching;
       if (useScopedVt) __journeyScope.root.style.removeProperty('view-transition-name');
     };
 
     const runUpdate = async () => {
-      if (seq !== __journeyScope.themeSwitchSeq) return;
+      if (__journeyScope.signal.aborted || seq !== __journeyScope.themeSwitchSeq) return;
       await decodeBarrier();
-      if (seq !== __journeyScope.themeSwitchSeq) return;
+      if (__journeyScope.signal.aborted || seq !== __journeyScope.themeSwitchSeq) return;
       __journeyScope.themeHost.dataset.themeSwitching = '1';
       (0, __journeyScope.applyTheme)(next);
     };

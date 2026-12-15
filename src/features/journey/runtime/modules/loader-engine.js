@@ -44,8 +44,8 @@ export function create_trackInitialLoad(__journeyScope) {
     for (const img of imgs) {
       if (img.complete) continue;
       const onDone = () => { if(__journeyScope.ac.signal.aborted)return; done++; update(); };
-      img.addEventListener('load', onDone, {once:true});
-      img.addEventListener('error', onDone, {once:true});
+      img.addEventListener('load', onDone, {once:true,signal:__journeyScope.ac.signal});
+      img.addEventListener('error', onDone, {once:true,signal:__journeyScope.ac.signal});
     }
   };
 }

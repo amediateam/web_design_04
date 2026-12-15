@@ -30,7 +30,8 @@ export function create_distanceToViewportCenter(__journeyScope) {
 
 export function create_retainDecoded(__journeyScope) {
   return function retainDecoded(url, entry) {
-    if (__journeyScope.decodedCache.has(url)) __journeyScope.decodedCache.delete(url);
+    if (__journeyScope.signal.aborted) { entry.bitmap?.close?.(); return; }
+    if (__journeyScope.decodedCache.has(url)) { const old=__journeyScope.decodedCache.get(url); if(old!==entry)old.bitmap?.close?.(); __journeyScope.decodedCache.delete(url); }
     __journeyScope.decodedCache.set(url, entry);
     if (__journeyScope.decodedCache.size > __journeyScope.MAX_DECODE_CACHE) {
       const oldestKey = __journeyScope.decodedCache.keys().next().value;
@@ -43,31 +44,34 @@ export function create_retainDecoded(__journeyScope) {
 
 export function create_warmUrlToCache(__journeyScope) {
   return function warmUrlToCache(url, priority = 'low') {
-    if (!url) return Promise.resolve();
+    if (!url || __journeyScope.signal.aborted) return Promise.resolve();
     const existing = __journeyScope.decodedCache.get(url);
     if (existing) return existing.promise;
     const img = new Image();
     img.decoding = 'async';
     if ('fetchPriority' in img) img.fetchPriority = priority;
     img.src = url;
+    const entry = {img, bitmap:null, promise:null};
     const promise = (0, __journeyScope.decodeImage)(img).then(() => {
+      if (__journeyScope.signal.aborted || __journeyScope.decodedCache.get(url)!==entry) return;
       // Optional off-main-thread GPU bitmap retention when available (keeps detail/branch switches instant).
       if (typeof createImageBitmap === 'function' && img.naturalWidth > 0) {
         return createImageBitmap(img).then(bitmap => {
           const rec = __journeyScope.decodedCache.get(url);
-          if (rec) rec.bitmap = bitmap;
+          if (!__journeyScope.signal.aborted && rec===entry) { rec.bitmap?.close?.(); rec.bitmap = bitmap; }
           else bitmap.close?.();
         }).catch(() => {});
       }
     });
-    (0, __journeyScope.retainDecoded)(url, {img, bitmap: null, promise});
+    entry.promise=promise;
+    (0, __journeyScope.retainDecoded)(url, entry);
     return promise;
   };
 }
 
 export function create_warmBindingStandby(__journeyScope) {
   return function warmBindingStandby(binding, targetTheme, priority = 'low') {
-    if (!binding?.button?.isConnected || binding.failed) return Promise.resolve();
+    if (__journeyScope.signal.aborted || !binding?.button?.isConnected || binding.failed) return Promise.resolve();
     const existing = binding.layers[targetTheme];
     if (existing?.isConnected && existing.complete && existing.naturalWidth > 0) return Promise.resolve();
     const img = (0, __journeyScope.createLayerImage)(binding, targetTheme, {priority, standby: targetTheme !== __journeyScope.theme});
@@ -97,15 +101,19 @@ export function create_prefetchDetailNeighbors(__journeyScope) {
 
 export function create_runPostTask(__journeyScope) {
   return function runPostTask(fn, taskSignal) {
+    if (__journeyScope.signal.aborted || taskSignal?.aborted) return Promise.resolve();
     if (typeof window.scheduler?.postTask === 'function') {
       return window.scheduler.postTask(fn, taskSignal ? {signal: taskSignal} : {priority: 'background'}).catch(() => {});
     }
     return new Promise(resolve => {
-      const sched = window.requestIdleCallback || (cb => setTimeout(cb, 16));
-      sched(() => {
-        if (!taskSignal?.aborted) Promise.resolve(fn()).finally(resolve);
-        else resolve();
-      });
+      const idle=typeof window.requestIdleCallback==='function';
+      const signals=[__journeyScope.signal,taskSignal].filter(Boolean);
+      let id;
+      const cleanup=()=>signals.forEach(s=>s.removeEventListener('abort',cancel));
+      const cancel=()=>{ if(id!==undefined){ if(idle)window.cancelIdleCallback(id);else clearTimeout(id); } cleanup();resolve(); };
+      const run=()=>{id=undefined;cleanup();if(signals.some(s=>s.aborted)){resolve();return;}Promise.resolve().then(fn).then(resolve,resolve);};
+      for(const s of signals)s.addEventListener('abort',cancel,{once:true});
+      id=idle?window.requestIdleCallback(run):setTimeout(run,16);
     });
   };
 }

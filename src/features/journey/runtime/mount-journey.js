@@ -376,6 +376,8 @@ export function mountJourney(root, data, options = {}) {
   const getActiveElement = () => (isShadow ? rootNode.activeElement : document.activeElement);
   const ac = new AbortController();
   const { signal } = ac;
+  // Only stable mount-owned targets use the lifetime signal; transient graph nodes remain GC-owned.
+  const listen = (target, type, fn, opts = {}) => target.addEventListener(type, fn, {...(typeof opts === 'boolean' ? {capture:opts} : opts), signal});
   const observers = [];
   const nodeEls = new Map();
   root.classList.add('ujr-root');
@@ -501,13 +503,14 @@ export function mountJourney(root, data, options = {}) {
       if (reducedMotion.matches) { status.textContent = text; return; }
       status.classList.add('is-swapping');
       status.textContent = text;
-      requestAnimationFrame(() => status.classList.remove('is-swapping'));
+      if (!signal.aborted) requestAnimationFrame(() => { if (!signal.aborted) status.classList.remove('is-swapping'); });
     };
     const onCopy = async () => {
       clearTimeout(button.timer);
       let label = 'Copied';
       try { await navigator.clipboard.writeText(data.install); }
       catch { label = 'Copy failed'; }
+      if (signal.aborted) return;
       swapLabel(label);
       announcement.textContent = `${label} install command`;
       if (!signal.aborted) button.timer = setTimeout(() => swapLabel('Copy'), 1600);
@@ -588,21 +591,25 @@ export function mountJourney(root, data, options = {}) {
   const bar = shell?.overlays?.bar || make('div', {class:'detail-bar'}, previous, dialogActions, next);
   const dialog = shell?.overlays?.dialog || make('dialog', {class:'image-dialog', 'aria-labelledby':'screen-dialog-title', 'aria-describedby':'detail-status'}, detailVeil, dialogTitle, dialogStatus, outline, detailStage, caption, bar);
   if (!shell?.overlays) overlayHost.append(dialog);
-  dialog.addEventListener('click', event => {
+  listen(dialog, 'click', event => {
     // The second click of a double-click that opened the detail is not a dismissal.
     if (event.detail < 2 && [dialog, detailStage].includes(event.target)) closeDetail();
   });
   let lastDetailRect = null;
   const updateDetailScale = () => {
-    if (detail.node && imageFrame.offsetWidth) {
+    if (!signal.aborted && detail.node && imageFrame.offsetWidth) {
       dialog.style.setProperty('--detail-scale', String(imageFrame.offsetWidth / (detail.node.width || 160)));
-      if (dialog.open && !detailFlipActive) lastDetailRect = imageFrame.getBoundingClientRect();
+      if (dialog.open && !detailFlipActive) {
+        lastDetailRect = imageFrame.getBoundingClientRect();
+        // Use the final decoded image geometry for the reverse FLIP, never the 2px cold frame.
+        if (fullImage.complete && fullImage.naturalWidth > 0) imageFrame.dataset.lastRadius = getComputedStyle(imageFrame).borderTopLeftRadius;
+      }
     }
   };
   const detailResizeObs = new ResizeObserver(updateDetailScale);
   detailResizeObs.observe(imageFrame);
   observers.push(detailResizeObs);
-  fullImage.addEventListener('load', updateDetailScale);
+  listen(fullImage, 'load', updateDetailScale);
 
   // ---------------------------------------------------------------------------
   // Virtual Camera & Physics Engine
@@ -691,7 +698,7 @@ export function mountJourney(root, data, options = {}) {
   // scrubWheelBy moved to modules/detail-wheel.js
 
   // Direct pointer drag-scrub on the left focus list with calm inertia + zero-bounce detent.
-  outline.addEventListener('pointerdown', event => {
+  listen(outline, 'pointerdown', event => {
     if (!dialog.open || (event.pointerType === 'mouse' && event.button !== 0)) return;
     stopWheelMotion();
     wheel.suppressClick = false;
@@ -700,7 +707,7 @@ export function mountJourney(root, data, options = {}) {
     wheel.scrub = {id:event.pointerId, startY:event.clientY, lastY:event.clientY, rawPos, active:false};
     wheel.samples = [{y:event.clientY, t:performance.now()}];
   });
-  outline.addEventListener('pointermove', event => {
+  listen(outline, 'pointermove', event => {
     const s = wheel.scrub;
     if (!s || s.id !== event.pointerId) return;
     if (event.pointerType === 'mouse' && !(event.buttons & 1)) { wheel.scrub = null; outline.classList.remove('is-scrubbing'); return; }
@@ -752,9 +759,9 @@ export function mountJourney(root, data, options = {}) {
       springWheelTo(detent, {animate:true});
     }
   };
-  outline.addEventListener('pointerup', endWheelScrub);
-  outline.addEventListener('pointercancel', endWheelScrub);
-  outline.addEventListener('lostpointercapture', endWheelScrub);
+  listen(outline, 'pointerup', endWheelScrub);
+  listen(outline, 'pointercancel', endWheelScrub);
+  listen(outline, 'lostpointercapture', endWheelScrub);
 
   // ---------------------------------------------------------------------------
   // Shared-Element Spring FLIP Morph (Open & Reverse-Close)
@@ -788,7 +795,7 @@ export function mountJourney(root, data, options = {}) {
 
   // panToMinimapPoint moved to modules/minimap.js
 
-  minimap.addEventListener('pointerdown', event => {
+  listen(minimap, 'pointerdown', event => {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
     event.preventDefault();
     event.stopPropagation();
@@ -796,7 +803,7 @@ export function mountJourney(root, data, options = {}) {
     try { minimap.setPointerCapture(event.pointerId); } catch {}
     panToMinimapPoint(event.clientX, event.clientY, false);
   });
-  minimap.addEventListener('pointermove', event => {
+  listen(minimap, 'pointermove', event => {
     if (minimapScrub !== event.pointerId) return;
     if (event.pointerType === 'mouse' && !(event.buttons & 1)) { minimapScrub = null; return; }
     event.preventDefault();
@@ -808,9 +815,9 @@ export function mountJourney(root, data, options = {}) {
     if (minimap.hasPointerCapture(event.pointerId)) { try { minimap.releasePointerCapture(event.pointerId); } catch {} }
     commitCamera(true);
   };
-  minimap.addEventListener('pointerup', endMinimapScrub);
-  minimap.addEventListener('pointercancel', endMinimapScrub);
-  minimap.addEventListener('lostpointercapture', endMinimapScrub);
+  listen(minimap, 'pointerup', endMinimapScrub);
+  listen(minimap, 'pointercancel', endMinimapScrub);
+  listen(minimap, 'lostpointercapture', endMinimapScrub);
 
   // ---------------------------------------------------------------------------
   // Spatial Quick-Jump Command Palette (Cmd/Ctrl+K or /)
@@ -839,9 +846,9 @@ export function mountJourney(root, data, options = {}) {
 
   // executePaletteItem moved to modules/command-palette.js
 
-  paletteOverlay.addEventListener('click', event => { if (event.target === paletteOverlay) closePalette(); });
-  paletteInput.addEventListener('input', () => { paletteIndex = 0; renderPalette(); });
-  paletteInput.addEventListener('keydown', event => {
+  listen(paletteOverlay, 'click', event => { if (event.target === paletteOverlay) closePalette(); });
+  listen(paletteInput, 'input', () => { paletteIndex = 0; renderPalette(); });
+  listen(paletteInput, 'keydown', event => {
     if (event.key === 'Escape') { event.preventDefault(); closePalette(); return; }
     if (event.key === 'ArrowDown') { event.preventDefault(); if (paletteMatches.length) { paletteIndex = (paletteIndex + 1) % paletteMatches.length; updatePaletteSelection(); } return; }
     if (event.key === 'ArrowUp') { event.preventDefault(); if (paletteMatches.length) { paletteIndex = (paletteIndex - 1 + paletteMatches.length) % paletteMatches.length; updatePaletteSelection(); } return; }
@@ -941,7 +948,7 @@ export function mountJourney(root, data, options = {}) {
   // closeDetail moved to modules/detail-viewer.js
   // finishDetail moved to modules/detail-viewer.js
   // settleHistory moved to modules/navigation.js
-  dialog.addEventListener('close', () => { if (!dialog.open) finishDetail(); });
+  listen(dialog, 'close', () => { if (!dialog.open) finishDetail(); });
   // showDetail moved to modules/detail-viewer.js
   // Prev, Next and the rotary wheel move within the one detail history entry.
   // switchDetail moved to modules/detail-viewer.js
@@ -960,18 +967,19 @@ export function mountJourney(root, data, options = {}) {
   // Floating Controls & Resize Observer
   // ---------------------------------------------------------------------------
   const returnFocusAfterPointer = event => { if (event.detail !== 0) viewport.focus({preventScroll:true}); };
-  zoomOut.addEventListener('click', event => {
+  listen(zoomOut, 'click', event => {
     syncViewportMetrics();
     zoomAroundSpring(targetScaleForStep(-1), vpWidth / 2, vpHeight / 2);
     returnFocusAfterPointer(event);
   });
-  zoomIn.addEventListener('click', event => {
+  listen(zoomIn, 'click', event => {
     syncViewportMetrics();
     zoomAroundSpring(targetScaleForStep(1), vpWidth / 2, vpHeight / 2);
     returnFocusAfterPointer(event);
   });
-  fit.addEventListener('click', event => { fitCanvas({animate:true}); returnFocusAfterPointer(event); });
+  listen(fit, 'click', event => { fitCanvas({animate:true}); returnFocusAfterPointer(event); });
   const vpResizeObs = new ResizeObserver(() => {
+    if (signal.aborted) return;
     syncViewportMetrics();
     if (fitting) fitCanvas({animate:false});
     else if (!motion && pointers.size === 0) commitCamera(true);
@@ -1002,7 +1010,7 @@ export function mountJourney(root, data, options = {}) {
 
   // beginPinch moved to modules/gesture-engine.js
 
-  viewport.addEventListener('pointerdown', event => {
+  listen(viewport, 'pointerdown', event => {
     skipActiveThemeTransition();
     if (dialog.open) return;
     clearFlipGhost();
@@ -1035,7 +1043,7 @@ export function mountJourney(root, data, options = {}) {
     beginSingleDrag(event.pointerId, event.clientX, event.clientY, event.pointerType, buttonMask, forcePan, forcePan);
   });
 
-  viewport.addEventListener('pointermove', event => {
+  listen(viewport, 'pointermove', event => {
     if (!pointers.has(event.pointerId)) return;
     if (event.pointerType === 'mouse' && drag && !(event.buttons & drag.buttonMask)) {
       cancelGesture();
@@ -1114,7 +1122,7 @@ export function mountJourney(root, data, options = {}) {
   };
   window.addEventListener('pointerup', endPointer, {capture:true, signal});
   window.addEventListener('pointercancel', endPointer, {capture:true, signal});
-  viewport.addEventListener('lostpointercapture', endPointer);
+  listen(viewport, 'lostpointercapture', endPointer);
   window.addEventListener('blur', () => {
     spaceHeld = false;
     viewport.classList.remove('is-space-pan');
@@ -1123,13 +1131,13 @@ export function mountJourney(root, data, options = {}) {
   }, {signal});
   window.addEventListener('pagehide', cancelGesture, {signal});
 
-  viewport.addEventListener('click', event => {
+  listen(viewport, 'click', event => {
     if (!suppressPanClick || event.detail === 0) return;
     suppressPanClick = false;
     event.preventDefault(); event.stopPropagation();
   }, true);
 
-  viewport.addEventListener('dblclick', event => {
+  listen(viewport, 'dblclick', event => {
     if (dialog.open) return;
     if (event.target.closest('button, a, input, select, textarea, summary, .journey-node')) return;
     syncViewportMetrics();
@@ -1150,14 +1158,14 @@ export function mountJourney(root, data, options = {}) {
   // Delegated flow-edge hover tracing & hover pre-decode (zero per-node listeners).
   let tracedNodeId = null;
   // setTracedNode moved to modules/graph-renderer.js
-  canvas.addEventListener('pointerover', event => {
+  listen(canvas, 'pointerover', event => {
     if (event.pointerType !== 'mouse' || pointers.size > 0) return;
     const nodeEl = event.target.closest('.journey-node');
     setTracedNode(nodeEl?.dataset.node || null);
     const img = event.target.closest('.screen-button')?.querySelector('img.is-active, img');
     if (img) img.decode?.().catch(() => {});
   });
-  canvas.addEventListener('pointerleave', () => setTracedNode(null));
+  listen(canvas, 'pointerleave', () => setTracedNode(null));
 
   // ---------------------------------------------------------------------------
   // Keyboard Spatial Navigation, Detail Wheel Stepping & Spacebar Hand Tool
@@ -1269,13 +1277,13 @@ export function mountJourney(root, data, options = {}) {
   // cancelDetailPan moved to modules/detail-viewer.js
   // resetDetailZoom moved to modules/detail-viewer.js
   // zoomDetail moved to modules/detail-viewer.js
-  imageFrame.addEventListener('dblclick', event => {
+  listen(imageFrame, 'dblclick', event => {
     if (!dialog.open) return;
     zoomDetail(detailZoom > 1.05 ? 1 : 2, event.clientX, event.clientY);
   });
   // Detail card pointer gesture: pan when zoomed (>1x), or swipe-down-to-dismiss at 1x.
   let detailSwipe = null;
-  imageFrame.addEventListener('pointerdown', event => {
+  listen(imageFrame, 'pointerdown', event => {
     if (!dialog.open || (event.pointerType === 'mouse' && event.button !== 0)) return;
     cancelDetailPan();
     detailSwipe = null;
@@ -1285,7 +1293,7 @@ export function mountJourney(root, data, options = {}) {
       detailSwipe = {id:event.pointerId, startX:event.clientX, startY:event.clientY, dy:0, t0:performance.now(), lastY:event.clientY, lastT:performance.now(), velY:0, active:false};
     }
   });
-  imageFrame.addEventListener('pointermove', event => {
+  listen(imageFrame, 'pointermove', event => {
     if (detailPan && detailPan.id === event.pointerId) {
       if (event.pointerType === 'mouse' && !(event.buttons & 1)) { cancelDetailPan(); return; }
       if (!detailPan.active && Math.hypot(event.clientX - detailPan.x, event.clientY - detailPan.y) < 3) return;
@@ -1342,9 +1350,9 @@ export function mountJourney(root, data, options = {}) {
       detailVeil.animate([{opacity:fromOpacity}, {opacity:'1'}], {duration:180, easing:EASE_OUT});
     }
   };
-  imageFrame.addEventListener('pointerup', endDetailPointer);
-  imageFrame.addEventListener('pointercancel', endDetailPointer);
-  imageFrame.addEventListener('lostpointercapture', endDetailPointer);
+  listen(imageFrame, 'pointerup', endDetailPointer);
+  listen(imageFrame, 'pointercancel', endDetailPointer);
+  listen(imageFrame, 'lostpointercapture', endDetailPointer);
 
   // ---------------------------------------------------------------------------
   // Intelligent Wheel, Trackpad Pan, Detail Rotary Scrub & Pinch-Zoom Engine
@@ -1413,16 +1421,17 @@ export function mountJourney(root, data, options = {}) {
 
   // destroy moved to modules/lifecycle.js
 
+  const whenAlive = fn => (...args) => { if (!signal.aborted) return fn(...args); };
   return {
     destroy,
     getSnapshot: () => ({theme, camera:{...cam}, graph:{width:view.width,height:view.height,nodeCount:view.nodes.length,edgeCount:view.edges.length,expandedBranchIds:[...expanded]},detailNodeId:detail.node?.id??null,paletteOpen,loading:!initialLoadSettled}),
-    setTheme: (next, opts) => setTheme(next, opts),
+    setTheme: whenAlive((next, opts) => setTheme(next, opts)),
     getTheme: () => theme,
-    fit: opts => fitCanvas(opts),
-    focusNode: (id, opts) => { const n = resolveNode(id); if (n) locateNode(n, opts); },
-    openDetail: (id, opts) => { const n = resolveNode(id); if (n?.kind === 'screen') showDetail(n, triggerFor(n), opts); },
-    closeDetail: opts => closeDetail(opts),
-    expandBranch: id => { const b = (data.branches || []).find(item => item.id === id); if (b) toggleBranch(b, true); },
-    collapseBranch: id => { const b = (data.branches || []).find(item => item.id === id); if (b) toggleBranch(b, false); },
+    fit: whenAlive(opts => fitCanvas(opts)),
+    focusNode: whenAlive((id, opts) => { const n = resolveNode(id); if (n) locateNode(n, opts); }),
+    openDetail: whenAlive((id, opts) => { const n = resolveNode(id); if (n?.kind === 'screen') showDetail(n, triggerFor(n), opts); }),
+    closeDetail: whenAlive(opts => closeDetail(opts)),
+    expandBranch: whenAlive(id => { const b = (data.branches || []).find(item => item.id === id); if (b) toggleBranch(b, true); }),
+    collapseBranch: whenAlive(id => { const b = (data.branches || []).find(item => item.id === id); if (b) toggleBranch(b, false); }),
   };
 }
