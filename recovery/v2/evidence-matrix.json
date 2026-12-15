@@ -1,0 +1,47 @@
+{
+  "sourceHashes": {
+    "/": "2fccffd2e925aacd74acf9f08292c66b34dfd68541fccda33f5c2487e0fdb83d",
+    "/journey.js": "c606ba8f35a87eaed2e85159246aca0209e18c2fd4e148cf23ed5b3582b03cd9",
+    "/journey-data.js": "7e1fc023bf4bbeb3d528c012240f86b077bfbef74f67dea4cde6a7ead460840c",
+    "/journey.css": "f10d17f7a3aa46b1024c8e8cbb9f37ae4f6a530cace7e23f676ad34a33db6956"
+  },
+  "upstream": {
+    "repo": "https://github.com/BIAsia/ui-journey-review",
+    "license": "MIT",
+    "tree": "aa58923a4bae5a8582c52e6152a18124e535760a",
+    "productionCommit": "522a5a8006d6dcfe9707a9bf5523d845c16cbc79",
+    "jsCssDigestMatch": true
+  },
+  "checks": [
+    {
+      "id": "E01",
+      "status": "PASS",
+      "check": "four production hashes matched"
+    },
+    {
+      "id": "E02",
+      "status": "PASS",
+      "check": "data parsed without eval and node/edge references validated"
+    },
+    {
+      "id": "E03",
+      "status": "PASS",
+      "check": "three functions extracted; no original-scope symbol captures"
+    },
+    {
+      "id": "E04",
+      "status": "PASS",
+      "check": "47 media version prefixes matched SHA-256"
+    },
+    {
+      "id": "E05",
+      "status": "HOLD",
+      "check": "full pixel parity and React-native rendering"
+    },
+    {
+      "id": "E06",
+      "status": "PASS",
+      "check": "upstream JS/CSS reproduce production SHA-256; data source build revision not independently rebuilt"
+    }
+  ]
+}

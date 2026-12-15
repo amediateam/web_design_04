@@ -1,0 +1,1600 @@
+{
+  "schemaVersion": 2,
+  "id": "ui-journey-review",
+  "title": "UI Journey Review",
+  "subtitle": "Review UI user flows on an interactive pan-and-zoom canvas.",
+  "install": "npx skills add BIAsia/ui-journey-review",
+  "repo": "https://github.com/BIAsia/ui-journey-review",
+  "platform": "mobile",
+  "screens": {
+    "welcome": {
+      "title": "Welcome to Offloop",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-welcome-light.webp?v=acd3a1c4f7",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524260
+        },
+        "dark": {
+          "src": "assets/ios-welcome-dark.webp?v=b261dc1116",
+          "width": 804,
+          "height": 1748,
+          "lqip": -174748
+        }
+      }
+    },
+    "google-inflight": {
+      "title": "Google sign-in in progress",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-google-inflight-light.webp?v=1df95b1382",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524260
+        },
+        "dark": {
+          "src": "assets/ios-google-inflight-dark.webp?v=6a55ccf459",
+          "width": 804,
+          "height": 1748,
+          "lqip": -174748
+        }
+      }
+    },
+    "email-signin": {
+      "title": "Continue with Email",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-email-signin-light.webp?v=a37a14f592",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524251
+        },
+        "dark": {
+          "src": "assets/ios-email-signin-dark.webp?v=384121c437",
+          "width": 804,
+          "height": 1748,
+          "lqip": -518885
+        }
+      }
+    },
+    "email-verify": {
+      "title": "Check your email",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-email-verify-light.webp?v=a17e1cbf02",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524251
+        },
+        "dark": {
+          "src": "assets/ios-email-verify-dark.webp?v=f19b322de4",
+          "width": 804,
+          "height": 1748,
+          "lqip": -518884
+        }
+      }
+    },
+    "email-verify-error": {
+      "title": "Email verification error",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-email-verify-error-light.webp?v=8c7cd6b5e2",
+          "width": 804,
+          "height": 1748,
+          "lqip": 180187
+        },
+        "dark": {
+          "src": "assets/ios-email-verify-error-dark.webp?v=71fd8432ec",
+          "width": 804,
+          "height": 1748,
+          "lqip": -174821
+        }
+      }
+    },
+    "auth-error": {
+      "title": "Sign-in error",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-auth-error-light.webp?v=fb9cdf0565",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524260
+        },
+        "dark": {
+          "src": "assets/ios-auth-error-dark.webp?v=ea69371c49",
+          "width": 804,
+          "height": 1748,
+          "lqip": -174748
+        }
+      }
+    },
+    "captcha-error": {
+      "title": "Verification could not load",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-captcha-error-light.webp?v=3f65fe97ff",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524252
+        },
+        "dark": {
+          "src": "assets/ios-captcha-error-dark.webp?v=00d7bb046c",
+          "width": 804,
+          "height": 1748,
+          "lqip": -524260
+        }
+      }
+    },
+    "waitlist-card": {
+      "title": "Waitlist card",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-waitlist-card-light.webp?v=f34fcf7210",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524251
+        },
+        "dark": {
+          "src": "assets/ios-waitlist-card-dark.webp?v=f34fcf7210",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524251
+        }
+      }
+    },
+    "waitlist-referral": {
+      "title": "Invite your people",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-waitlist-referral-light.webp?v=184c93aa69",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524251
+        },
+        "dark": {
+          "src": "assets/ios-waitlist-referral-dark.webp?v=930db1a5db",
+          "width": 804,
+          "height": 1748,
+          "lqip": -179173
+        }
+      }
+    },
+    "waitlist-load-error": {
+      "title": "Waitlist load failed",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-waitlist-load-error-light.webp?v=e4c17cc908",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524251
+        },
+        "dark": {
+          "src": "assets/ios-waitlist-load-error-dark.webp?v=163946bc0d",
+          "width": 804,
+          "height": 1748,
+          "lqip": -524261
+        }
+      }
+    },
+    "invite-code": {
+      "title": "Enter invite code",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-invite-code-light.webp?v=2030f26128",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524252
+        },
+        "dark": {
+          "src": "assets/ios-invite-code-dark.webp?v=836147cdb4",
+          "width": 804,
+          "height": 1748,
+          "lqip": -524260
+        }
+      }
+    },
+    "waitlist-invite-error": {
+      "title": "Invalid invite code",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-waitlist-invite-error-light.webp?v=f18ae4c82f",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524252
+        },
+        "dark": {
+          "src": "assets/ios-waitlist-invite-error-dark.webp?v=911a62f7a7",
+          "width": 804,
+          "height": 1748,
+          "lqip": -174756
+        }
+      }
+    },
+    "open-reg-error": {
+      "title": "Open registration failed",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-open-reg-error-light.webp?v=c6cbe18c91",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524260
+        },
+        "dark": {
+          "src": "assets/ios-open-reg-error-dark.webp?v=4c87bb988d",
+          "width": 804,
+          "height": 1748,
+          "lqip": -174748
+        }
+      }
+    },
+    "onboarding-interests": {
+      "title": "Pick what you need to offloop",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-onboarding-interests-light.webp?v=f3cd7a5421",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524260
+        },
+        "dark": {
+          "src": "assets/ios-onboarding-interests-dark.webp?v=9dcc68c48a",
+          "width": 804,
+          "height": 1748,
+          "lqip": -453340
+        }
+      }
+    },
+    "onboarding-workspace": {
+      "title": "Setting up your workspace",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-onboarding-workspace-light.webp?v=b6ea6ef9d5",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524259
+        },
+        "dark": {
+          "src": "assets/ios-onboarding-workspace-dark.webp?v=08897a319e",
+          "width": 804,
+          "height": 1748,
+          "lqip": -453341
+        }
+      }
+    },
+    "connector-sheet": {
+      "title": "Connector connected",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-connector-sheet-light.webp?v=51d5a819dd",
+          "width": 804,
+          "height": 1748,
+          "lqip": 180187
+        },
+        "dark": {
+          "src": "assets/ios-connector-sheet-dark.webp?v=db22750077",
+          "width": 804,
+          "height": 1748,
+          "lqip": -180197
+        }
+      }
+    },
+    "onboarding-setup-error": {
+      "title": "Workspace setup failed",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-onboarding-setup-error-light.webp?v=33634c46c8",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524259
+        },
+        "dark": {
+          "src": "assets/ios-onboarding-setup-error-dark.webp?v=e6855c4409",
+          "width": 804,
+          "height": 1748,
+          "lqip": -453341
+        }
+      }
+    },
+    "billing-activation": {
+      "title": "Set up your billing account",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-billing-activation-light.webp?v=ada07c7dfb",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524252
+        },
+        "dark": {
+          "src": "assets/ios-billing-activation-dark.webp?v=b7dffb6e7b",
+          "width": 804,
+          "height": 1748,
+          "lqip": -174820
+        }
+      }
+    },
+    "billing-member": {
+      "title": "Billing setup (member)",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-billing-member-light.webp?v=2f80d57834",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524252
+        },
+        "dark": {
+          "src": "assets/ios-billing-member-dark.webp?v=8c7b1cc29e",
+          "width": 804,
+          "height": 1748,
+          "lqip": -174820
+        }
+      }
+    },
+    "billing-read-error": {
+      "title": "Unable to check billing",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-billing-read-error-light.webp?v=f829fcd587",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524252
+        },
+        "dark": {
+          "src": "assets/ios-billing-read-error-dark.webp?v=01cbfdb3b8",
+          "width": 804,
+          "height": 1748,
+          "lqip": -524260
+        }
+      }
+    },
+    "onboarding-chat": {
+      "title": "Loopie welcome chat",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-onboarding-chat-light.webp?v=b859612802",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524260
+        },
+        "dark": {
+          "src": "assets/ios-onboarding-chat-dark.webp?v=e4bf6c71d2",
+          "width": 804,
+          "height": 1748,
+          "lqip": -196572
+        }
+      }
+    },
+    "conversations": {
+      "title": "Conversations",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-conversations-light.webp?v=531e67b7af",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524252
+        },
+        "dark": {
+          "src": "assets/ios-conversations-dark.webp?v=67c55ef83f",
+          "width": 804,
+          "height": 1748,
+          "lqip": -262108
+        }
+      }
+    },
+    "channel-chat": {
+      "title": "Channel chat",
+      "platform": "mobile",
+      "historical": false,
+      "versionLabel": "iPhone 17 Pro · iOS 27.0 fixture",
+      "variants": {
+        "light": {
+          "src": "assets/ios-channel-chat-light.webp?v=752f4eed62",
+          "width": 804,
+          "height": 1748,
+          "lqip": 524251
+        },
+        "dark": {
+          "src": "assets/ios-channel-chat-dark.webp?v=c01cc9dd37",
+          "width": 804,
+          "height": 1748,
+          "lqip": -195557
+        }
+      }
+    }
+  },
+  "graph": {
+    "width": 4770,
+    "height": 1360,
+    "nodes": [
+      {
+        "id": "start",
+        "kind": "text",
+        "x": 28,
+        "y": 298,
+        "width": 264,
+        "title": "For Coding Agents",
+        "state": "1. npx skills add BIAsia/ui-journey-review\n2. Capture real Light/Dark states → assets/\n3. Run layout.py + build.py (zero deps)\n4. Inspect in browser & deliver REVIEW.md"
+      },
+      {
+        "id": "welcome",
+        "kind": "screen",
+        "title": "Welcome to Offloop",
+        "state": "Landing · Google or Email",
+        "screen": "welcome",
+        "x": 410,
+        "y": 90,
+        "width": 200
+      },
+      {
+        "id": "auth-method",
+        "kind": "decision",
+        "title": "Sign-in\nmethod?",
+        "x": 710,
+        "y": 328,
+        "width": 176
+      },
+      {
+        "id": "email-signin",
+        "kind": "screen",
+        "title": "Continue with Email",
+        "state": "Email & password sheet",
+        "screen": "email-signin",
+        "x": 1000,
+        "y": 90,
+        "width": 200
+      },
+      {
+        "id": "email-verify",
+        "kind": "screen",
+        "title": "Check your email",
+        "state": "New email · polling link",
+        "screen": "email-verify",
+        "x": 1330,
+        "y": 90,
+        "width": 200
+      },
+      {
+        "id": "admission-gate",
+        "kind": "decision",
+        "title": "Registration\ninvite required?",
+        "x": 1670,
+        "y": 328,
+        "width": 180
+      },
+      {
+        "id": "waitlist-card",
+        "kind": "screen",
+        "title": "Waitlist card",
+        "state": "#1,343 · Fixed light theme",
+        "screen": "waitlist-card",
+        "x": 2000,
+        "y": 90,
+        "width": 200
+      },
+      {
+        "id": "invite-code",
+        "kind": "screen",
+        "title": "Enter invite code",
+        "state": "6-character invite gate",
+        "screen": "invite-code",
+        "x": 2350,
+        "y": 90,
+        "width": 200
+      },
+      {
+        "id": "onboarding-gate",
+        "kind": "decision",
+        "title": "Onboarding\nrequired?",
+        "x": 2730,
+        "y": 328,
+        "width": 180
+      },
+      {
+        "id": "onboarding-interests",
+        "kind": "screen",
+        "title": "Pick interests",
+        "state": "Step 1 · Selected · Continue active",
+        "screen": "onboarding-interests",
+        "x": 3070,
+        "y": 90,
+        "width": 200
+      },
+      {
+        "id": "onboarding-workspace",
+        "kind": "screen",
+        "title": "Workspace setup",
+        "state": "Step 2 · Tools & name",
+        "screen": "onboarding-workspace",
+        "x": 3410,
+        "y": 90,
+        "width": 200
+      },
+      {
+        "id": "billing-gate",
+        "kind": "decision",
+        "title": "Billing entry\nactive?",
+        "x": 3750,
+        "y": 328,
+        "width": 180
+      },
+      {
+        "id": "onboarding-chat",
+        "kind": "screen",
+        "title": "Loopie welcome chat",
+        "state": "Loopie direct chat · Welcome",
+        "screen": "onboarding-chat",
+        "x": 4110,
+        "y": 90,
+        "width": 200
+      },
+      {
+        "id": "conversations",
+        "kind": "screen",
+        "title": "Conversations",
+        "state": "Loopie first (D10) · Channels",
+        "screen": "conversations",
+        "x": 3070,
+        "y": 780,
+        "width": 200
+      },
+      {
+        "id": "channel-chat",
+        "kind": "screen",
+        "title": "Channel chat",
+        "state": "launch-review · Matched avatars",
+        "screen": "channel-chat",
+        "x": 3410,
+        "y": 780,
+        "width": 200
+      },
+      {
+        "id": "billing-activation",
+        "kind": "screen",
+        "title": "Billing activation",
+        "state": "Web setup · 3D card gate",
+        "screen": "billing-activation",
+        "x": 3740,
+        "y": 780,
+        "width": 200
+      },
+      {
+        "id": "exported",
+        "kind": "text",
+        "x": 4460,
+        "y": 314,
+        "width": 230,
+        "title": "One static folder",
+        "state": "46 verified captures · Zero backend · Share anywhere"
+      }
+    ],
+    "edges": [
+      {
+        "from": "start",
+        "to": "welcome",
+        "points": [
+          [
+            304,
+            366
+          ],
+          [
+            398,
+            366
+          ]
+        ],
+        "label": "Install & run",
+        "labelAt": [
+          351,
+          344
+        ]
+      },
+      {
+        "from": "welcome",
+        "to": "auth-method",
+        "points": [
+          [
+            610,
+            366
+          ],
+          [
+            710,
+            366
+          ]
+        ]
+      },
+      {
+        "from": "auth-method",
+        "to": "email-signin",
+        "points": [
+          [
+            886,
+            366
+          ],
+          [
+            1000,
+            366
+          ]
+        ],
+        "label": "Email",
+        "labelAt": [
+          943,
+          344
+        ]
+      },
+      {
+        "from": "email-signin",
+        "to": "email-verify",
+        "points": [
+          [
+            1200,
+            366
+          ],
+          [
+            1330,
+            366
+          ]
+        ],
+        "label": "New email",
+        "labelAt": [
+          1265,
+          344
+        ]
+      },
+      {
+        "from": "email-verify",
+        "to": "admission-gate",
+        "points": [
+          [
+            1530,
+            366
+          ],
+          [
+            1670,
+            366
+          ]
+        ],
+        "label": "Verified",
+        "labelAt": [
+          1600,
+          344
+        ]
+      },
+      {
+        "from": "auth-method",
+        "to": "admission-gate",
+        "points": [
+          [
+            798,
+            328
+          ],
+          [
+            798,
+            34
+          ],
+          [
+            1760,
+            34
+          ],
+          [
+            1760,
+            328
+          ]
+        ],
+        "label": "Continue with Google · OAuth",
+        "labelAt": [
+          1279,
+          34
+        ]
+      },
+      {
+        "from": "admission-gate",
+        "to": "waitlist-card",
+        "points": [
+          [
+            1850,
+            366
+          ],
+          [
+            2000,
+            366
+          ]
+        ],
+        "label": "Waitlisted",
+        "labelAt": [
+          1925,
+          344
+        ]
+      },
+      {
+        "from": "waitlist-card",
+        "to": "invite-code",
+        "points": [
+          [
+            2200,
+            366
+          ],
+          [
+            2350,
+            366
+          ]
+        ],
+        "label": "Enter invite code",
+        "labelAt": [
+          2275,
+          344
+        ]
+      },
+      {
+        "from": "admission-gate",
+        "to": "invite-code",
+        "points": [
+          [
+            1760,
+            404
+          ],
+          [
+            1760,
+            680
+          ],
+          [
+            2450,
+            680
+          ],
+          [
+            2450,
+            592
+          ]
+        ],
+        "label": "Not waitlisted",
+        "labelAt": [
+          1910,
+          660
+        ]
+      },
+      {
+        "from": "invite-code",
+        "to": "onboarding-gate",
+        "points": [
+          [
+            2550,
+            366
+          ],
+          [
+            2730,
+            366
+          ]
+        ],
+        "label": "Valid code",
+        "labelAt": [
+          2635,
+          344
+        ]
+      },
+      {
+        "from": "admission-gate",
+        "to": "onboarding-gate",
+        "points": [
+          [
+            1760,
+            404
+          ],
+          [
+            1760,
+            745
+          ],
+          [
+            2640,
+            745
+          ],
+          [
+            2640,
+            366
+          ],
+          [
+            2730,
+            366
+          ]
+        ],
+        "label": "Open / Admitted",
+        "labelAt": [
+          1930,
+          725
+        ]
+      },
+      {
+        "from": "waitlist-card",
+        "to": "onboarding-gate",
+        "points": [
+          [
+            2100,
+            90
+          ],
+          [
+            2100,
+            34
+          ],
+          [
+            2820,
+            34
+          ],
+          [
+            2820,
+            328
+          ]
+        ],
+        "label": "Admitted on poll / return",
+        "labelAt": [
+          2460,
+          34
+        ]
+      },
+      {
+        "from": "onboarding-gate",
+        "to": "onboarding-interests",
+        "points": [
+          [
+            2910,
+            366
+          ],
+          [
+            3070,
+            366
+          ]
+        ],
+        "label": "New user",
+        "labelAt": [
+          2990,
+          344
+        ]
+      },
+      {
+        "from": "onboarding-interests",
+        "to": "onboarding-workspace",
+        "points": [
+          [
+            3270,
+            366
+          ],
+          [
+            3410,
+            366
+          ]
+        ],
+        "label": "Continue",
+        "labelAt": [
+          3340,
+          344
+        ]
+      },
+      {
+        "from": "onboarding-workspace",
+        "to": "billing-gate",
+        "points": [
+          [
+            3610,
+            366
+          ],
+          [
+            3750,
+            366
+          ]
+        ],
+        "label": "Confirm",
+        "labelAt": [
+          3680,
+          344
+        ]
+      },
+      {
+        "from": "billing-gate",
+        "to": "onboarding-chat",
+        "points": [
+          [
+            3930,
+            366
+          ],
+          [
+            4110,
+            366
+          ]
+        ],
+        "label": "Active",
+        "labelAt": [
+          4020,
+          344
+        ]
+      },
+      {
+        "from": "billing-gate",
+        "to": "billing-activation",
+        "points": [
+          [
+            3840,
+            404
+          ],
+          [
+            3840,
+            780
+          ]
+        ],
+        "label": "Payment required",
+        "labelAt": [
+          3840,
+          620
+        ]
+      },
+      {
+        "from": "billing-activation",
+        "to": "onboarding-chat",
+        "points": [
+          [
+            3940,
+            1056
+          ],
+          [
+            4210,
+            1056
+          ],
+          [
+            4210,
+            592
+          ]
+        ],
+        "label": "I've completed setup",
+        "labelAt": [
+          4085,
+          1034
+        ]
+      },
+      {
+        "from": "onboarding-gate",
+        "to": "conversations",
+        "points": [
+          [
+            2820,
+            404
+          ],
+          [
+            2820,
+            1056
+          ],
+          [
+            3070,
+            1056
+          ]
+        ],
+        "label": "Already onboarded",
+        "labelAt": [
+          2945,
+          1034
+        ]
+      },
+      {
+        "from": "conversations",
+        "to": "channel-chat",
+        "points": [
+          [
+            3270,
+            1056
+          ],
+          [
+            3410,
+            1056
+          ]
+        ],
+        "label": "Auto-open / Tap",
+        "labelAt": [
+          3340,
+          1034
+        ]
+      },
+      {
+        "from": "onboarding-chat",
+        "to": "exported",
+        "points": [
+          [
+            4322,
+            366
+          ],
+          [
+            4448,
+            366
+          ]
+        ],
+        "label": "build.py",
+        "labelAt": [
+          4385,
+          344
+        ]
+      }
+    ]
+  },
+  "branches": [
+    {
+      "id": "auth-branch",
+      "from": "welcome",
+      "title": "Auth in-flight & errors",
+      "action": "Auth states",
+      "bounds": {
+        "x": 370,
+        "y": 1340,
+        "width": 1060,
+        "height": 630
+      },
+      "nodes": [
+        {
+          "id": "google-inflight",
+          "kind": "screen",
+          "title": "Google in flight",
+          "state": "Signing in with Google",
+          "screen": "google-inflight",
+          "x": 410,
+          "y": 1430,
+          "width": 200
+        },
+        {
+          "id": "auth-error",
+          "kind": "screen",
+          "title": "Sign-in error",
+          "state": "Callback failure toast",
+          "screen": "auth-error",
+          "x": 660,
+          "y": 1430,
+          "width": 200
+        },
+        {
+          "id": "captcha-error",
+          "kind": "screen",
+          "title": "Verification error",
+          "state": "Captcha load failed · Retry",
+          "screen": "captcha-error",
+          "x": 910,
+          "y": 1430,
+          "width": 200
+        },
+        {
+          "id": "email-verify-error",
+          "kind": "screen",
+          "title": "Polling error",
+          "state": "Network lost · Check again",
+          "screen": "email-verify-error",
+          "x": 1160,
+          "y": 1430,
+          "width": 200
+        }
+      ],
+      "edges": [
+        {
+          "from": "welcome",
+          "to": "google-inflight",
+          "points": [
+            [
+              510,
+              640
+            ],
+            [
+              510,
+              1430
+            ]
+          ],
+          "label": "Google tap",
+          "labelAt": [
+            510,
+            1364
+          ]
+        },
+        {
+          "from": "welcome",
+          "to": "auth-error",
+          "points": [
+            [
+              510,
+              640
+            ],
+            [
+              510,
+              1384
+            ],
+            [
+              760,
+              1384
+            ],
+            [
+              760,
+              1430
+            ]
+          ],
+          "tone": "error",
+          "label": "Auth failed",
+          "labelAt": [
+            660,
+            1364
+          ]
+        },
+        {
+          "from": "email-signin",
+          "to": "captcha-error",
+          "points": [
+            [
+              1100,
+              592
+            ],
+            [
+              1100,
+              1384
+            ],
+            [
+              1010,
+              1384
+            ],
+            [
+              1010,
+              1430
+            ]
+          ],
+          "tone": "error",
+          "label": "Captcha failed",
+          "labelAt": [
+            1010,
+            1364
+          ]
+        },
+        {
+          "from": "email-verify",
+          "to": "email-verify-error",
+          "points": [
+            [
+              1430,
+              592
+            ],
+            [
+              1430,
+              1384
+            ],
+            [
+              1260,
+              1384
+            ],
+            [
+              1260,
+              1430
+            ]
+          ],
+          "tone": "error",
+          "label": "Poll failed",
+          "labelAt": [
+            1300,
+            1364
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waitlist-branch",
+      "from": "waitlist-card",
+      "title": "Waitlist referrals & errors",
+      "action": "Waitlist states",
+      "bounds": {
+        "x": 1510,
+        "y": 1340,
+        "width": 1060,
+        "height": 630
+      },
+      "nodes": [
+        {
+          "id": "open-reg-error",
+          "kind": "screen",
+          "title": "Open reg failed",
+          "state": "Returns to Welcome + toast",
+          "screen": "open-reg-error",
+          "x": 1550,
+          "y": 1430,
+          "width": 200
+        },
+        {
+          "id": "waitlist-referral",
+          "kind": "screen",
+          "title": "Invite your people",
+          "state": "Move up your waitlist",
+          "screen": "waitlist-referral",
+          "x": 1800,
+          "y": 1430,
+          "width": 200
+        },
+        {
+          "id": "waitlist-load-error",
+          "kind": "screen",
+          "title": "Waitlist load failed",
+          "state": "Retry, invite code, sign out",
+          "screen": "waitlist-load-error",
+          "x": 2050,
+          "y": 1430,
+          "width": 200
+        },
+        {
+          "id": "waitlist-invite-error",
+          "kind": "screen",
+          "title": "Invalid invite code",
+          "state": "Error toast · Keeps input",
+          "screen": "waitlist-invite-error",
+          "x": 2300,
+          "y": 1430,
+          "width": 200
+        }
+      ],
+      "edges": [
+        {
+          "from": "admission-gate",
+          "to": "open-reg-error",
+          "points": [
+            [
+              1760,
+              404
+            ],
+            [
+              1760,
+              1384
+            ],
+            [
+              1650,
+              1384
+            ],
+            [
+              1650,
+              1430
+            ]
+          ],
+          "tone": "error",
+          "label": "Auto-admit failed",
+          "labelAt": [
+            1650,
+            1364
+          ]
+        },
+        {
+          "from": "waitlist-card",
+          "to": "waitlist-referral",
+          "points": [
+            [
+              2100,
+              640
+            ],
+            [
+              2100,
+              1384
+            ],
+            [
+              1900,
+              1384
+            ],
+            [
+              1900,
+              1430
+            ]
+          ],
+          "label": "Move up waitlist",
+          "labelAt": [
+            1900,
+            1364
+          ]
+        },
+        {
+          "from": "waitlist-card",
+          "to": "waitlist-load-error",
+          "points": [
+            [
+              2100,
+              640
+            ],
+            [
+              2100,
+              1384
+            ],
+            [
+              2150,
+              1384
+            ],
+            [
+              2150,
+              1430
+            ]
+          ],
+          "tone": "error",
+          "label": "Read failed",
+          "labelAt": [
+            2170,
+            1364
+          ]
+        },
+        {
+          "from": "invite-code",
+          "to": "waitlist-invite-error",
+          "points": [
+            [
+              2450,
+              592
+            ],
+            [
+              2450,
+              1384
+            ],
+            [
+              2400,
+              1384
+            ],
+            [
+              2400,
+              1430
+            ]
+          ],
+          "tone": "error",
+          "label": "Invalid code",
+          "labelAt": [
+            2400,
+            1364
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onboarding-branch",
+      "from": "onboarding-workspace",
+      "title": "Connectors, errors & billing",
+      "action": "Setup states",
+      "bounds": {
+        "x": 2930,
+        "y": 1340,
+        "width": 1060,
+        "height": 630
+      },
+      "nodes": [
+        {
+          "id": "connector-sheet",
+          "kind": "screen",
+          "title": "Connector connected",
+          "state": "Optional Vault OAuth sheet",
+          "screen": "connector-sheet",
+          "x": 2970,
+          "y": 1430,
+          "width": 200
+        },
+        {
+          "id": "onboarding-setup-error",
+          "kind": "screen",
+          "title": "Setup failed",
+          "state": "Toast · Preserves draft",
+          "screen": "onboarding-setup-error",
+          "x": 3220,
+          "y": 1430,
+          "width": 200
+        },
+        {
+          "id": "billing-member",
+          "kind": "screen",
+          "title": "Billing (member)",
+          "state": "Prompt to ask admin",
+          "screen": "billing-member",
+          "x": 3470,
+          "y": 1430,
+          "width": 200
+        },
+        {
+          "id": "billing-read-error",
+          "kind": "screen",
+          "title": "Billing check failed",
+          "state": "Unable to verify · Retry",
+          "screen": "billing-read-error",
+          "x": 3720,
+          "y": 1430,
+          "width": 200
+        }
+      ],
+      "edges": [
+        {
+          "from": "onboarding-workspace",
+          "to": "connector-sheet",
+          "points": [
+            [
+              3510,
+              640
+            ],
+            [
+              3510,
+              710
+            ],
+            [
+              3675,
+              710
+            ],
+            [
+              3675,
+              1384
+            ],
+            [
+              3070,
+              1384
+            ],
+            [
+              3070,
+              1430
+            ]
+          ],
+          "label": "Connect tool",
+          "labelAt": [
+            3070,
+            1364
+          ]
+        },
+        {
+          "from": "onboarding-workspace",
+          "to": "onboarding-setup-error",
+          "points": [
+            [
+              3510,
+              640
+            ],
+            [
+              3510,
+              710
+            ],
+            [
+              3675,
+              710
+            ],
+            [
+              3675,
+              1384
+            ],
+            [
+              3320,
+              1384
+            ],
+            [
+              3320,
+              1430
+            ]
+          ],
+          "tone": "error",
+          "label": "Confirm failed",
+          "labelAt": [
+            3320,
+            1364
+          ]
+        },
+        {
+          "from": "billing-activation",
+          "to": "billing-member",
+          "points": [
+            [
+              3840,
+              1295
+            ],
+            [
+              3840,
+              1384
+            ],
+            [
+              3570,
+              1384
+            ],
+            [
+              3570,
+              1430
+            ]
+          ],
+          "label": "Non-admin member",
+          "labelAt": [
+            3570,
+            1364
+          ]
+        },
+        {
+          "from": "billing-activation",
+          "to": "billing-read-error",
+          "points": [
+            [
+              3840,
+              1295
+            ],
+            [
+              3840,
+              1384
+            ],
+            [
+              3820,
+              1384
+            ],
+            [
+              3820,
+              1430
+            ]
+          ],
+          "tone": "error",
+          "label": "Check failed",
+          "labelAt": [
+            3855,
+            1364
+          ]
+        }
+      ]
+    }
+  ],
+  "nodeAliases": {
+    "what": "start",
+    "ios": "welcome",
+    "landing": "welcome",
+    "login": "welcome",
+    "waitlist": "waitlist-card",
+    "invite": "invite-code",
+    "onboarding": "onboarding-interests",
+    "billing": "billing-activation",
+    "chat": "onboarding-chat",
+    "loopie": "onboarding-chat",
+    "use": "exported"
+  }
+}

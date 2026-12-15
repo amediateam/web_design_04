@@ -1,0 +1,1022 @@
+[
+  {
+    "name": "standalone",
+    "line": 4,
+    "init": "options.standalone === true"
+  },
+  {
+    "name": "syncUrl",
+    "line": 5,
+    "init": "options.syncUrl ?? standalone"
+  },
+  {
+    "name": "persistTheme",
+    "line": 6,
+    "init": "options.persistTheme ?? standalone"
+  },
+  {
+    "name": "manageTitle",
+    "line": 7,
+    "init": "options.documentTitle ?? standalone"
+  },
+  {
+    "name": "rootNode",
+    "line": 8,
+    "init": "options.shadowRoot || root.getRootNode?.() || document"
+  },
+  {
+    "name": "isShadow",
+    "line": 9,
+    "init": "typeof ShadowRoot !== 'undefined' && rootNode instanceof ShadowRoot"
+  },
+  {
+    "name": "themeHost",
+    "line": 10,
+    "init": "options.themeHost || (standalone ? document.documentElement : isShadow ? rootNode.host : root)"
+  },
+  {
+    "name": "overlayHost",
+    "line": 11,
+    "init": "options.overlayHost || (standalone ? document.body : isShadow ? rootNode : root)"
+  },
+  {
+    "name": "ac",
+    "line": 13,
+    "init": "new AbortController()"
+  },
+  {
+    "name": "observers",
+    "line": 15,
+    "init": "[]"
+  },
+  {
+    "name": "nodeEls",
+    "line": 16,
+    "init": "new Map()"
+  },
+  {
+    "name": "line",
+    "line": 35,
+    "init": "{fill:'none', stroke:'currentColor', 'stroke-linecap':'round', 'stroke-linejoin':'round'}"
+  },
+  {
+    "name": "ICONS",
+    "line": 36,
+    "init": "{\nminus: [14, [['path', {...line, d:'M3.79167 7H10.2083'}]]],\nplus: [14, [['path', {...line, d:'M3.79167 7H10.2083M7 3.79167V10.2083'}]]],\nexpand: [14, [['path', {...line, d:'M8.60"
+  },
+  {
+    "name": "branches",
+    "line": 55,
+    "init": "data.branches || []"
+  },
+  {
+    "name": "nodes",
+    "line": 56,
+    "init": "[...data.graph.nodes, ...branches.flatMap(branch => branch.nodes)]"
+  },
+  {
+    "name": "ids",
+    "line": 57,
+    "init": "new Set(nodes.map(node => node.id))"
+  },
+  {
+    "name": "branch",
+    "line": 59,
+    "init": null
+  },
+  {
+    "name": "node",
+    "line": 64,
+    "init": null
+  },
+  {
+    "name": "edge",
+    "line": 67,
+    "init": null
+  },
+  {
+    "name": "EASE_OUT",
+    "line": 73,
+    "init": "'cubic-bezier(0.23, 1, 0.32, 1)'"
+  },
+  {
+    "name": "SPRING_SNAPPY",
+    "line": 74,
+    "init": "CSS.supports('animation-timing-function', 'linear(0, 1)')\n? 'linear(0, 0.068 5%, 0.209 10%, 0.365 15%, 0.507 20%, 0.629 25%, 0.725 30%, 0.797 35%, 0.852 40%, 0.925 50%, 0.964 60%, "
+  },
+  {
+    "name": "reducedMotion",
+    "line": 77,
+    "init": "matchMedia('(prefers-reduced-motion: reduce)')"
+  },
+  {
+    "name": "zoomValue",
+    "line": 80,
+    "init": "make('span', {class:'sr-only zoom-value', id:'zoom-value'}, '100%')"
+  },
+  {
+    "name": "zoomOut",
+    "line": 81,
+    "init": "make('button', {class:'zoom-step', type:'button', 'aria-label':'Zoom out', title:'Zoom out', 'aria-describedby':'zoom-value'}, icon('minus'))"
+  },
+  {
+    "name": "zoomIn",
+    "line": 82,
+    "init": "make('button', {class:'zoom-step', type:'button', 'aria-label':'Zoom in', title:'Zoom in', 'aria-describedby':'zoom-value'}, icon('plus'))"
+  },
+  {
+    "name": "fit",
+    "line": 83,
+    "init": "make('button', {class:'fit-control', type:'button', 'aria-label':'Fit to screen', title:'Fit to screen'}, icon('expand'))"
+  },
+  {
+    "name": "viewport",
+    "line": 84,
+    "init": "make('section', {class:'journey-viewport', tabindex:'0', 'aria-label':'User journey canvas. Drag, scroll, or use arrow keys to explore.'})"
+  },
+  {
+    "name": "canvas",
+    "line": 85,
+    "init": "make('div', {class:'journey-canvas'})"
+  },
+  {
+    "name": "announcement",
+    "line": 87,
+    "init": "make('span', {class:'sr-only', 'aria-live':'polite'})"
+  },
+  {
+    "name": "theme",
+    "line": 88,
+    "init": "options.theme === 'dark' ? 'dark' : options.theme === 'light' ? 'light' : 'light'"
+  },
+  {
+    "name": "themeButtons",
+    "line": 93,
+    "init": "[]"
+  },
+  {
+    "name": "imageBindings",
+    "line": 94,
+    "init": "[]"
+  },
+  {
+    "name": "themeSwitchSeq",
+    "line": 220,
+    "init": "0"
+  },
+  {
+    "name": "activeThemeTransition",
+    "line": 221,
+    "init": "null"
+  },
+  {
+    "name": "headerActions",
+    "line": 321,
+    "init": "make('div', {class:'header-actions'})"
+  },
+  {
+    "name": "installButton",
+    "line": 322,
+    "init": "data.install ? (() => {\nconst status = make('span', {class:'header-install-status'}, 'Copy');\nconst swapLabel = text => {\nif (reducedMotion.matches) { status.textContent = text; re"
+  },
+  {
+    "name": "status",
+    "line": 323,
+    "init": "make('span', {class:'header-install-status'}, 'Copy')"
+  },
+  {
+    "name": "button",
+    "line": 330,
+    "init": "make('button', {class:'control header-install', type:'button', 'aria-label':`Copy install command: ${data.install}`, title:data.install, onClick:async () => {\nclearTimeout(button.t"
+  },
+  {
+    "name": "label",
+    "line": 332,
+    "init": "'Copied'"
+  },
+  {
+    "name": "repoLink",
+    "line": 341,
+    "init": "data.repo && /^https:\\/\\/\\S+$/.test(data.repo)\n? make('a', {class:'control header-repo', href:data.repo, target:'_blank', rel:'noopener noreferrer'}, 'GitHub ↗')\n: null"
+  },
+  {
+    "name": "header",
+    "line": 345,
+    "init": "make('header', {class:'journey-header'}, make('div', {class:'journey-title'}, make('h1', {}, data.title), data.subtitle ? make('span', {}, data.subtitle) : null), headerActions)"
+  },
+  {
+    "name": "minimapCanvas",
+    "line": 346,
+    "init": "make('canvas', {'aria-hidden':'true'})"
+  },
+  {
+    "name": "minimap",
+    "line": 347,
+    "init": "make('div', {class:'canvas-minimap is-hidden', role:'region', 'aria-label':'Canvas minimap. Click or drag to navigate.'}, minimapCanvas)"
+  },
+  {
+    "name": "canvasRegion",
+    "line": 348,
+    "init": "make('div', {class:'canvas-region'}, viewport, minimap,\nmake('div', {class:'canvas-controls'},\nmake('div', {class:'zoom-controls', role:'group', 'aria-label':'Canvas zoom'}, zoomOu"
+  },
+  {
+    "name": "existingLoader",
+    "line": 351,
+    "init": "root.querySelector('.journey-loader')"
+  },
+  {
+    "name": "loaderEl",
+    "line": 352,
+    "init": "existingLoader || make('div', {class:'journey-loader', role:'status', 'aria-live':'polite'},\nmake('header', {class:'journey-header'},\nmake('div', {class:'journey-title'},\nmake('p',"
+  },
+  {
+    "name": "loaderProgress",
+    "line": 357,
+    "init": "loaderEl.querySelector('.loader-progress')"
+  },
+  {
+    "name": "initialLoadSettled",
+    "line": 358,
+    "init": "false"
+  },
+  {
+    "name": "initialLoadCapTimer",
+    "line": 359,
+    "init": "0"
+  },
+  {
+    "name": "dialogTitle",
+    "line": 403,
+    "init": "make('h2', {id:'screen-dialog-title', class:'sr-only'})"
+  },
+  {
+    "name": "dialogStatus",
+    "line": 404,
+    "init": "make('p', {class:'sr-only', id:'detail-status'})"
+  },
+  {
+    "name": "detailVeil",
+    "line": 405,
+    "init": "make('div', {class:'detail-veil', 'aria-hidden':'true'})"
+  },
+  {
+    "name": "caption",
+    "line": 406,
+    "init": "make('p', {class:'detail-caption', 'aria-hidden':'true'})"
+  },
+  {
+    "name": "fullImage",
+    "line": 407,
+    "init": "make('img', {draggable:'false'})"
+  },
+  {
+    "name": "imageFrame",
+    "line": 408,
+    "init": "make('div', {class:'dialog-image smooth-corners'}, fullImage)"
+  },
+  {
+    "name": "dialogActions",
+    "line": 409,
+    "init": "make('div', {class:'dialog-actions'})"
+  },
+  {
+    "name": "sequence",
+    "line": 410,
+    "init": "[]"
+  },
+  {
+    "name": "node",
+    "line": 411,
+    "init": null
+  },
+  {
+    "name": "branch",
+    "line": 413,
+    "init": null
+  },
+  {
+    "name": "item",
+    "line": 414,
+    "init": null
+  },
+  {
+    "name": "outlineItems",
+    "line": 416,
+    "init": "new Map(sequence.map(({node, depth}, index) => [node.id, make('li', {class:`outline-entry depth-${depth}`, 'data-index':index},\nmake('button', {class:'outline-item', type:'button',"
+  },
+  {
+    "name": "outlineList",
+    "line": 421,
+    "init": "make('ol', {}, ...outlineItems.values())"
+  },
+  {
+    "name": "outline",
+    "line": 422,
+    "init": "make('nav', {class:'detail-outline', 'aria-label':'Screens'}, outlineList)"
+  },
+  {
+    "name": "previous",
+    "line": 430,
+    "init": "step('Prev', 'arrowLeft', -1)"
+  },
+  {
+    "name": "next",
+    "line": 430,
+    "init": "step('Next', 'arrowRight', 1)"
+  },
+  {
+    "name": "detailStage",
+    "line": 431,
+    "init": "make('div', {class:'detail-stage'}, imageFrame)"
+  },
+  {
+    "name": "bar",
+    "line": 432,
+    "init": "make('div', {class:'detail-bar'}, previous, dialogActions, next)"
+  },
+  {
+    "name": "dialog",
+    "line": 433,
+    "init": "make('dialog', {class:'image-dialog', 'aria-labelledby':'screen-dialog-title', 'aria-describedby':'detail-status'}, detailVeil, dialogTitle, dialogStatus, outline, detailStage, cap"
+  },
+  {
+    "name": "lastDetailRect",
+    "line": 438,
+    "init": "null"
+  },
+  {
+    "name": "detailResizeObs",
+    "line": 445,
+    "init": "new ResizeObserver(updateDetailScale)"
+  },
+  {
+    "name": "MIN_SCALE",
+    "line": 449,
+    "init": "0.05"
+  },
+  {
+    "name": "MAX_SCALE",
+    "line": 450,
+    "init": "4"
+  },
+  {
+    "name": "ZOOM_STEP",
+    "line": 451,
+    "init": "1.25"
+  },
+  {
+    "name": "RUBBER_COEFF",
+    "line": 452,
+    "init": "0.55"
+  },
+  {
+    "name": "DECEL",
+    "line": 453,
+    "init": "0.997"
+  },
+  {
+    "name": "LN_DECEL",
+    "line": 454,
+    "init": "Math.log(DECEL)"
+  },
+  {
+    "name": "BOUND_OMEGA",
+    "line": 455,
+    "init": "0.015"
+  },
+  {
+    "name": "ZOOM_OMEGA",
+    "line": 456,
+    "init": "0.022"
+  },
+  {
+    "name": "PAN_OMEGA",
+    "line": 457,
+    "init": "0.018"
+  },
+  {
+    "name": "WHEEL_FOLLOW_K",
+    "line": 458,
+    "init": "0.032"
+  },
+  {
+    "name": "WHEEL_SETTLE_K",
+    "line": 459,
+    "init": "0.020"
+  },
+  {
+    "name": "WHEEL_RUBBER",
+    "line": 460,
+    "init": "0.45"
+  },
+  {
+    "name": "WHEEL_DECEL",
+    "line": 461,
+    "init": "0.990"
+  },
+  {
+    "name": "LN_WHEEL_DECEL",
+    "line": 462,
+    "init": "Math.log(WHEEL_DECEL)"
+  },
+  {
+    "name": "FLING_MIN_SPEED",
+    "line": 463,
+    "init": "0.08"
+  },
+  {
+    "name": "MAX_FLING_SPEED",
+    "line": 464,
+    "init": "4.5"
+  },
+  {
+    "name": "FLY_RHO",
+    "line": 465,
+    "init": "1.42"
+  },
+  {
+    "name": "view",
+    "line": 466,
+    "init": "data.graph"
+  },
+  {
+    "name": "expanded",
+    "line": 467,
+    "init": "new Set()"
+  },
+  {
+    "name": "returnViews",
+    "line": 468,
+    "init": "new Map()"
+  },
+  {
+    "name": "cam",
+    "line": 469,
+    "init": "{x:0, y:0, scale:1}"
+  },
+  {
+    "name": "fitting",
+    "line": 470,
+    "init": "false"
+  },
+  {
+    "name": "vpWidth",
+    "line": 471,
+    "init": "0"
+  },
+  {
+    "name": "vpHeight",
+    "line": 471,
+    "init": "0"
+  },
+  {
+    "name": "vpLeft",
+    "line": 471,
+    "init": "0"
+  },
+  {
+    "name": "vpTop",
+    "line": 471,
+    "init": "0"
+  },
+  {
+    "name": "lastZoomText",
+    "line": 472,
+    "init": "''"
+  },
+  {
+    "name": "lastZoomOutDisabled",
+    "line": 472,
+    "init": "null"
+  },
+  {
+    "name": "lastZoomInDisabled",
+    "line": 472,
+    "init": "null"
+  },
+  {
+    "name": "branchRegionRects",
+    "line": 473,
+    "init": "new Map()"
+  },
+  {
+    "name": "wheelEntries",
+    "line": 519,
+    "init": "[...outlineItems.values()]"
+  },
+  {
+    "name": "WHEEL_STEP",
+    "line": 520,
+    "init": "28"
+  },
+  {
+    "name": "WHEEL_GAP",
+    "line": 521,
+    "init": "14"
+  },
+  {
+    "name": "wheel",
+    "line": 522,
+    "init": "{\npos: 0,\nvel: 0,\ntarget: 0,\nrawTarget: 0,\nactiveH: 22,\ncurActiveH: 22,\nsyncOnGlide: false,\nsettleK: WHEEL_SETTLE_K,\nmode: 'idle',\nraf: 0,\nlast: 0,\nsnapTimer: 0,\nscrub: null,\nsampl"
+  },
+  {
+    "name": "maxIdx",
+    "line": 682,
+    "init": "maxWheelIndex()"
+  },
+  {
+    "name": "rawPos",
+    "line": 683,
+    "init": "wheel.pos < 0 ? -unrubberBand(-wheel.pos, WHEEL_RUBBER) : wheel.pos > maxIdx ? maxIdx + unrubberBand(wheel.pos - maxIdx, WHEEL_RUBBER) : wheel.pos"
+  },
+  {
+    "name": "s",
+    "line": 688,
+    "init": "wheel.scrub"
+  },
+  {
+    "name": "dy",
+    "line": 698,
+    "init": "event.clientY - s.lastY"
+  },
+  {
+    "name": "maxIdx",
+    "line": 701,
+    "init": "maxWheelIndex()"
+  },
+  {
+    "name": "now",
+    "line": 705,
+    "init": "event.timeStamp || performance.now()"
+  },
+  {
+    "name": "detailFlipActive",
+    "line": 742,
+    "init": "false"
+  },
+  {
+    "name": "activeGhost",
+    "line": 743,
+    "init": "null"
+  },
+  {
+    "name": "minimapCtx",
+    "line": 840,
+    "init": "minimapCanvas.getContext('2d')"
+  },
+  {
+    "name": "minimapUserHidden",
+    "line": 841,
+    "init": "false"
+  },
+  {
+    "name": "minimapScrub",
+    "line": 842,
+    "init": "null"
+  },
+  {
+    "name": "minimapGeom",
+    "line": 843,
+    "init": "{scale:1, ox:0, oy:0, w:160, h:100}"
+  },
+  {
+    "name": "paletteInput",
+    "line": 948,
+    "init": "make('input', {class:'palette-input', type:'text', placeholder:'Jump to screen, branch, or action…', 'aria-label':'Search journey nodes and actions', autocomplete:'off', spellcheck"
+  },
+  {
+    "name": "paletteList",
+    "line": 949,
+    "init": "make('ul', {class:'palette-list', role:'listbox'})"
+  },
+  {
+    "name": "paletteCard",
+    "line": 950,
+    "init": "make('div', {class:'palette-card'},\nmake('div', {class:'palette-input-row'}, paletteInput, make('span', {class:'palette-hint', 'aria-hidden':'true'}, 'ESC')),\npaletteList)"
+  },
+  {
+    "name": "paletteOverlay",
+    "line": 953,
+    "init": "make('div', {class:'palette-backdrop', role:'dialog', 'aria-modal':'true', 'aria-label':'Quick jump palette', hidden:'true'}, paletteCard)"
+  },
+  {
+    "name": "paletteOpen",
+    "line": 955,
+    "init": "false"
+  },
+  {
+    "name": "paletteMatches",
+    "line": 955,
+    "init": "[]"
+  },
+  {
+    "name": "paletteIndex",
+    "line": 955,
+    "init": "0"
+  },
+  {
+    "name": "paletteReturnFocus",
+    "line": 955,
+    "init": "null"
+  },
+  {
+    "name": "MAX_DECODE_CACHE",
+    "line": 1052,
+    "init": "64"
+  },
+  {
+    "name": "decodedCache",
+    "line": 1053,
+    "init": "new Map()"
+  },
+  {
+    "name": "warmTimer",
+    "line": 1054,
+    "init": "0"
+  },
+  {
+    "name": "warmTaskController",
+    "line": 1055,
+    "init": "null"
+  },
+  {
+    "name": "warmRunId",
+    "line": 1056,
+    "init": "0"
+  },
+  {
+    "name": "motion",
+    "line": 1201,
+    "init": "null"
+  },
+  {
+    "name": "rafId",
+    "line": 1202,
+    "init": "0"
+  },
+  {
+    "name": "wheelSettleTimer",
+    "line": 1203,
+    "init": "0"
+  },
+  {
+    "name": "freshlyExpandedBranch",
+    "line": 1473,
+    "init": "null"
+  },
+  {
+    "name": "detail",
+    "line": 1516,
+    "init": "{node:null, trigger:null, view:null}"
+  },
+  {
+    "name": "page",
+    "line": 1517,
+    "init": "Math.random().toString(36).slice(2)"
+  },
+  {
+    "name": "awaitingPop",
+    "line": 1518,
+    "init": "false"
+  },
+  {
+    "name": "queuedOpen",
+    "line": 1518,
+    "init": "null"
+  },
+  {
+    "name": "settleTimer",
+    "line": 1518,
+    "init": null
+  },
+  {
+    "name": "locatedID",
+    "line": 1808,
+    "init": null
+  },
+  {
+    "name": "vpResizeObs",
+    "line": 1837,
+    "init": "new ResizeObserver(() => {\nsyncViewportMetrics();\nif (fitting) fitCanvas({animate:false});\nelse if (!motion && pointers.size === 0) commitCamera(true);\n})"
+  },
+  {
+    "name": "pointers",
+    "line": 1845,
+    "init": "new Map()"
+  },
+  {
+    "name": "drag",
+    "line": 1846,
+    "init": "null"
+  },
+  {
+    "name": "pinch",
+    "line": 1847,
+    "init": "null"
+  },
+  {
+    "name": "samples",
+    "line": 1848,
+    "init": "[]"
+  },
+  {
+    "name": "suppressPanClick",
+    "line": 1849,
+    "init": "false"
+  },
+  {
+    "name": "spaceHeld",
+    "line": 1850,
+    "init": "false"
+  },
+  {
+    "name": "caughtGlide",
+    "line": 1935,
+    "init": "motion?.mode === 'inertia' && (motion.traveled || 0) > 8 && Math.hypot(motion.vx, motion.vy) > 0.15"
+  },
+  {
+    "name": "isMouse",
+    "line": 1939,
+    "init": "event.pointerType === 'mouse'"
+  },
+  {
+    "name": "isMiddle",
+    "line": 1940,
+    "init": "isMouse && event.button === 1"
+  },
+  {
+    "name": "isSpaceDrag",
+    "line": 1941,
+    "init": "isMouse && event.button === 0 && spaceHeld"
+  },
+  {
+    "name": "forcePan",
+    "line": 1942,
+    "init": "isMiddle || isSpaceDrag"
+  },
+  {
+    "name": "control",
+    "line": 1944,
+    "init": "event.target.closest('button, a, input, select, textarea, summary')"
+  },
+  {
+    "name": "id",
+    "line": 1950,
+    "init": null
+  },
+  {
+    "name": "buttonMask",
+    "line": 1960,
+    "init": "isMiddle ? 4 : 1"
+  },
+  {
+    "name": "coalesced",
+    "line": 1969,
+    "init": "event.getCoalescedEvents?.()"
+  },
+  {
+    "name": "list",
+    "line": 1970,
+    "init": "coalesced?.length ? coalesced : [event]"
+  },
+  {
+    "name": "latest",
+    "line": 1971,
+    "init": "list[list.length - 1]"
+  },
+  {
+    "name": "entry",
+    "line": 1972,
+    "init": "pointers.get(event.pointerId)"
+  },
+  {
+    "name": "midX",
+    "line": 1978,
+    "init": "(p1.x + p2.x) / 2"
+  },
+  {
+    "name": "midY",
+    "line": 1979,
+    "init": "(p1.y + p2.y) / 2"
+  },
+  {
+    "name": "dist",
+    "line": 1980,
+    "init": "Math.max(1, Math.hypot(p2.x - p1.x, p2.y - p1.y))"
+  },
+  {
+    "name": "threshold",
+    "line": 1989,
+    "init": "drag.pointerType === 'touch' ? 6 : 4"
+  },
+  {
+    "name": "sample",
+    "line": 1998,
+    "init": null
+  },
+  {
+    "name": "b",
+    "line": 2005,
+    "init": "cameraBounds(cam.scale)"
+  },
+  {
+    "name": "fitted",
+    "line": 2054,
+    "init": "fitMetrics()"
+  },
+  {
+    "name": "targetScale",
+    "line": 2057,
+    "init": "clamp(Math.max(1, fitted.scale * 2), MIN_SCALE, 2)"
+  },
+  {
+    "name": "sx",
+    "line": 2058,
+    "init": "event.clientX - vpLeft"
+  },
+  {
+    "name": "sy",
+    "line": 2059,
+    "init": "event.clientY - vpTop"
+  },
+  {
+    "name": "wx",
+    "line": 2060,
+    "init": "(sx - cam.x) / cam.scale"
+  },
+  {
+    "name": "wy",
+    "line": 2061,
+    "init": "(sy - cam.y) / cam.scale"
+  },
+  {
+    "name": "tracedNodeId",
+    "line": 2067,
+    "init": "null"
+  },
+  {
+    "name": "nodeEl",
+    "line": 2096,
+    "init": "event.target.closest('.journey-node')"
+  },
+  {
+    "name": "img",
+    "line": 2098,
+    "init": "event.target.closest('.screen-button')?.querySelector('img.is-active, img')"
+  },
+  {
+    "name": "target",
+    "line": 2107,
+    "init": "event.composedPath?.()[0] || event.target"
+  },
+  {
+    "name": "mod",
+    "line": 2108,
+    "init": "event.ctrlKey || event.metaKey"
+  },
+  {
+    "name": "idx",
+    "line": 2129,
+    "init": "sequence.findIndex(entry => entry.node.id === detail.node?.id)"
+  },
+  {
+    "name": "wx",
+    "line": 2174,
+    "init": "(vpWidth / 2 - cam.x) / cam.scale"
+  },
+  {
+    "name": "wy",
+    "line": 2175,
+    "init": "(vpHeight / 2 - cam.y) / cam.scale"
+  },
+  {
+    "name": "stepSize",
+    "line": 2182,
+    "init": "event.shiftKey ? 320 : 120"
+  },
+  {
+    "name": "detailZoom",
+    "line": 2194,
+    "init": "1"
+  },
+  {
+    "name": "detailWidth",
+    "line": 2194,
+    "init": "0"
+  },
+  {
+    "name": "detailPan",
+    "line": 2194,
+    "init": "null"
+  },
+  {
+    "name": "detailSwipe",
+    "line": 2235,
+    "init": "null"
+  },
+  {
+    "name": "dy",
+    "line": 2260,
+    "init": "event.clientY - detailSwipe.startY"
+  },
+  {
+    "name": "dx",
+    "line": 2261,
+    "init": "event.clientX - detailSwipe.startX"
+  },
+  {
+    "name": "now",
+    "line": 2268,
+    "init": "event.timeStamp || performance.now()"
+  },
+  {
+    "name": "dt",
+    "line": 2269,
+    "init": "Math.max(1, now - detailSwipe.lastT)"
+  },
+  {
+    "name": "progress",
+    "line": 2273,
+    "init": "clamp(detailSwipe.dy / 260, 0, 1)"
+  },
+  {
+    "name": "sc",
+    "line": 2274,
+    "init": "1 - progress * 0.12"
+  },
+  {
+    "name": "gesture",
+    "line": 2324,
+    "init": "null"
+  },
+  {
+    "name": "target",
+    "line": 2327,
+    "init": "event.composedPath?.()[0] || event.target"
+  },
+  {
+    "name": "insideViewer",
+    "line": 2328,
+    "init": "dialog.open ? dialog.contains(target) : (viewport.contains(target) || root.contains(target))"
+  },
+  {
+    "name": "discrete",
+    "line": 2334,
+    "init": "event.deltaMode !== 0 || (Number.isInteger(event.deltaY) && Math.abs(event.deltaY) >= 50)"
+  },
+  {
+    "name": "factor",
+    "line": 2335,
+    "init": "Math.exp(-clamp(dy, -240, 240) * (discrete ? 0.0025 : 0.008))"
+  },
+  {
+    "name": "overWheel",
+    "line": 2340,
+    "init": "outline.contains(target) || (detailZoom <= 1 && !imageFrame.contains(target))"
+  },
+  {
+    "name": "b",
+    "line": 2354,
+    "init": "cameraBounds(cam.scale)"
+  },
+  {
+    "name": "nextX",
+    "line": 2355,
+    "init": "cam.x - dx"
+  },
+  {
+    "name": "nextY",
+    "line": 2356,
+    "init": "cam.y - dy"
+  },
+  {
+    "name": "type",
+    "line": 2364,
+    "init": null
+  },
+  {
+    "name": "target",
+    "line": 2365,
+    "init": "event.composedPath?.()[0] || event.target"
+  },
+  {
+    "name": "n",
+    "line": 2402,
+    "init": "resolveNode(id)"
+  },
+  {
+    "name": "n",
+    "line": 2403,
+    "init": "resolveNode(id)"
+  },
+  {
+    "name": "b",
+    "line": 2405,
+    "init": "(data.branches || []).find(item => item.id === id)"
+  },
+  {
+    "name": "b",
+    "line": 2406,
+    "init": "(data.branches || []).find(item => item.id === id)"
+  }
+]

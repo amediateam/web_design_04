@@ -1,0 +1,91 @@
+{
+  "path": "/",
+  "query": [
+    {
+      "key": "node",
+      "purpose": "locate graph node"
+    },
+    {
+      "key": "detail",
+      "purpose": "open screen detail"
+    }
+  ],
+  "nodeIds": [
+    "start",
+    "welcome",
+    "auth-method",
+    "email-signin",
+    "email-verify",
+    "admission-gate",
+    "waitlist-card",
+    "invite-code",
+    "onboarding-gate",
+    "onboarding-interests",
+    "onboarding-workspace",
+    "billing-gate",
+    "onboarding-chat",
+    "conversations",
+    "channel-chat",
+    "billing-activation",
+    "exported",
+    "google-inflight",
+    "auth-error",
+    "captcha-error",
+    "email-verify-error",
+    "open-reg-error",
+    "waitlist-referral",
+    "waitlist-load-error",
+    "waitlist-invite-error",
+    "connector-sheet",
+    "onboarding-setup-error",
+    "billing-member",
+    "billing-read-error"
+  ],
+  "aliases": {
+    "what": "start",
+    "ios": "welcome",
+    "landing": "welcome",
+    "login": "welcome",
+    "waitlist": "waitlist-card",
+    "invite": "invite-code",
+    "onboarding": "onboarding-interests",
+    "billing": "billing-activation",
+    "chat": "onboarding-chat",
+    "loopie": "onboarding-chat",
+    "use": "exported"
+  },
+  "history": [
+    {
+      "owner": "openScreen",
+      "line": 1529,
+      "code": "history.pushState({...history.state, journeyDetail:node.id, journeyPage:page}, '', detailURL(node.id))"
+    },
+    {
+      "owner": "finishDetail",
+      "line": 1558,
+      "code": "new URLSearchParams(location.search).has('detail')"
+    },
+    {
+      "owner": "finishDetail",
+      "line": 1561,
+      "code": "history.back()"
+    },
+    {
+      "owner": "finishDetail",
+      "line": 1563,
+      "code": "history.replaceState(history.state, '', detailURL(null))"
+    },
+    {
+      "owner": "switchDetail",
+      "line": 1647,
+      "code": "history.replaceState(state, '', detailURL(target.id))"
+    },
+    {
+      "owner": "applyLocation",
+      "line": 1822,
+      "code": "history.replaceState(history.state, '', detailURL(null))"
+    }
+  ],
+  "status": "STATIC_EVIDENCE",
+  "unobservedPaths": "HOLD"
+}

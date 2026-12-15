@@ -1,0 +1,29 @@
+{
+  "modules": 129,
+  "callSites": 528,
+  "stateCandidates": 204,
+  "eventSites": 47,
+  "screens": 23,
+  "nodes": 29,
+  "edges": 33,
+  "branches": 3,
+  "media": 47,
+  "extracted": [
+    {
+      "name": "stepSpring",
+      "path": "src/features/journey/runtime/spring.js",
+      "line": 554
+    },
+    {
+      "name": "fuzzyScore",
+      "path": "src/features/journey/runtime/search.js",
+      "line": 1067
+    },
+    {
+      "name": "connectorPath",
+      "path": "src/features/journey/runtime/connectors.js",
+      "line": 1807
+    }
+  ],
+  "bytes": 1841522
+}

@@ -1,0 +1,299 @@
+[
+  {
+    "owner": "make",
+    "line": 22,
+    "target": "element",
+    "event": "key.slice(2).toLowerCase()"
+  },
+  {
+    "owner": "themeSwitch",
+    "line": 197,
+    "target": "group",
+    "event": "'pointerenter'",
+    "options": "{passive:true}"
+  },
+  {
+    "owner": "themeSwitch",
+    "line": 198,
+    "target": "group",
+    "event": "'focusin'",
+    "options": "{passive:true}"
+  },
+  {
+    "owner": "trackInitialLoad",
+    "line": 398,
+    "target": "img",
+    "event": "'load'",
+    "options": "{once:true}"
+  },
+  {
+    "owner": "trackInitialLoad",
+    "line": 399,
+    "target": "img",
+    "event": "'error'",
+    "options": "{once:true}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 435,
+    "target": "dialog",
+    "event": "'click'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 448,
+    "target": "fullImage",
+    "event": "'load'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 678,
+    "target": "outline",
+    "event": "'pointerdown'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 687,
+    "target": "outline",
+    "event": "'pointermove'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 739,
+    "target": "outline",
+    "event": "'pointerup'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 740,
+    "target": "outline",
+    "event": "'pointercancel'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 741,
+    "target": "outline",
+    "event": "'lostpointercapture'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 925,
+    "target": "minimap",
+    "event": "'pointerdown'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 933,
+    "target": "minimap",
+    "event": "'pointermove'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 945,
+    "target": "minimap",
+    "event": "'pointerup'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 946,
+    "target": "minimap",
+    "event": "'pointercancel'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 947,
+    "target": "minimap",
+    "event": "'lostpointercapture'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1044,
+    "target": "paletteOverlay",
+    "event": "'click'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1045,
+    "target": "paletteInput",
+    "event": "'input'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1046,
+    "target": "paletteInput",
+    "event": "'keydown'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1571,
+    "target": "dialog",
+    "event": "'close'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1826,
+    "target": "zoomOut",
+    "event": "'click'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1831,
+    "target": "zoomIn",
+    "event": "'click'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1836,
+    "target": "fit",
+    "event": "'click'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1844,
+    "target": "window",
+    "event": "'resize'",
+    "options": "{passive:true, signal}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1931,
+    "target": "viewport",
+    "event": "'pointerdown'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 1963,
+    "target": "viewport",
+    "event": "'pointermove'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2035,
+    "target": "window",
+    "event": "'pointerup'",
+    "options": "{capture:true, signal}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2036,
+    "target": "window",
+    "event": "'pointercancel'",
+    "options": "{capture:true, signal}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2037,
+    "target": "viewport",
+    "event": "'lostpointercapture'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2038,
+    "target": "window",
+    "event": "'blur'",
+    "options": "{signal}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2044,
+    "target": "window",
+    "event": "'pagehide'",
+    "options": "{signal}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2045,
+    "target": "viewport",
+    "event": "'click'",
+    "options": "true"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2050,
+    "target": "viewport",
+    "event": "'dblclick'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2094,
+    "target": "canvas",
+    "event": "'pointerover'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2101,
+    "target": "canvas",
+    "event": "'pointerleave'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2105,
+    "target": "window",
+    "event": "'keydown'",
+    "options": "{signal}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2188,
+    "target": "window",
+    "event": "'keyup'",
+    "options": "{signal}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2231,
+    "target": "imageFrame",
+    "event": "'dblclick'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2236,
+    "target": "imageFrame",
+    "event": "'pointerdown'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2246,
+    "target": "imageFrame",
+    "event": "'pointermove'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2302,
+    "target": "imageFrame",
+    "event": "'pointerup'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2303,
+    "target": "imageFrame",
+    "event": "'pointercancel'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2304,
+    "target": "imageFrame",
+    "event": "'lostpointercapture'"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2325,
+    "target": "window",
+    "event": "'wheel'",
+    "options": "{passive:false, signal}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2364,
+    "target": "window",
+    "event": "type",
+    "options": "{passive:false, signal}"
+  },
+  {
+    "owner": "mountJourney",
+    "line": 2372,
+    "target": "window",
+    "event": "'popstate'",
+    "options": "{signal}"
+  }
+]

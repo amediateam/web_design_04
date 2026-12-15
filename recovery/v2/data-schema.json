@@ -1,0 +1,908 @@
+{
+  "schemaVersion": "number",
+  "id": "string",
+  "title": "string",
+  "subtitle": "string",
+  "install": "string",
+  "repo": "string",
+  "platform": "string",
+  "screens": {
+    "welcome": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "google-inflight": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "email-signin": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "email-verify": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "email-verify-error": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "auth-error": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "captcha-error": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "waitlist-card": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "waitlist-referral": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "waitlist-load-error": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "invite-code": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "waitlist-invite-error": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "open-reg-error": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "onboarding-interests": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "onboarding-workspace": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "connector-sheet": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "onboarding-setup-error": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "billing-activation": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "billing-member": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "billing-read-error": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "onboarding-chat": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "conversations": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    },
+    "channel-chat": {
+      "title": "string",
+      "platform": "string",
+      "historical": "boolean",
+      "versionLabel": "string",
+      "variants": {
+        "light": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        },
+        "dark": {
+          "src": "string",
+          "width": "number",
+          "height": "number",
+          "lqip": "number"
+        }
+      }
+    }
+  },
+  "graph": {
+    "width": "number",
+    "height": "number",
+    "nodes": {
+      "type": "array",
+      "length": 17,
+      "variants": [
+        {
+          "id": "string",
+          "kind": "string",
+          "x": "number",
+          "y": "number",
+          "width": "number",
+          "title": "string",
+          "state": "string"
+        },
+        {
+          "id": "string",
+          "kind": "string",
+          "title": "string",
+          "state": "string",
+          "screen": "string",
+          "x": "number",
+          "y": "number",
+          "width": "number"
+        },
+        {
+          "id": "string",
+          "kind": "string",
+          "title": "string",
+          "x": "number",
+          "y": "number",
+          "width": "number"
+        }
+      ]
+    },
+    "edges": {
+      "type": "array",
+      "length": 21,
+      "variants": [
+        {
+          "from": "string",
+          "to": "string",
+          "points": {
+            "type": "array",
+            "length": 2,
+            "variants": [
+              {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            ]
+          },
+          "label": "string",
+          "labelAt": {
+            "type": "array",
+            "length": 2,
+            "variants": [
+              "number"
+            ]
+          }
+        },
+        {
+          "from": "string",
+          "to": "string",
+          "points": {
+            "type": "array",
+            "length": 2,
+            "variants": [
+              {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "from": "string",
+          "to": "string",
+          "points": {
+            "type": "array",
+            "length": 4,
+            "variants": [
+              {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            ]
+          },
+          "label": "string",
+          "labelAt": {
+            "type": "array",
+            "length": 2,
+            "variants": [
+              "number"
+            ]
+          }
+        },
+        {
+          "from": "string",
+          "to": "string",
+          "points": {
+            "type": "array",
+            "length": 5,
+            "variants": [
+              {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            ]
+          },
+          "label": "string",
+          "labelAt": {
+            "type": "array",
+            "length": 2,
+            "variants": [
+              "number"
+            ]
+          }
+        },
+        {
+          "from": "string",
+          "to": "string",
+          "points": {
+            "type": "array",
+            "length": 3,
+            "variants": [
+              {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            ]
+          },
+          "label": "string",
+          "labelAt": {
+            "type": "array",
+            "length": 2,
+            "variants": [
+              "number"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "branches": {
+    "type": "array",
+    "length": 3,
+    "variants": [
+      {
+        "id": "string",
+        "from": "string",
+        "title": "string",
+        "action": "string",
+        "bounds": {
+          "x": "number",
+          "y": "number",
+          "width": "number",
+          "height": "number"
+        },
+        "nodes": {
+          "type": "array",
+          "length": 4,
+          "variants": [
+            {
+              "id": "string",
+              "kind": "string",
+              "title": "string",
+              "state": "string",
+              "screen": "string",
+              "x": "number",
+              "y": "number",
+              "width": "number"
+            }
+          ]
+        },
+        "edges": {
+          "type": "array",
+          "length": 4,
+          "variants": [
+            {
+              "from": "string",
+              "to": "string",
+              "points": {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "object"
+                ]
+              },
+              "label": "string",
+              "labelAt": {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            },
+            {
+              "from": "string",
+              "to": "string",
+              "points": {
+                "type": "array",
+                "length": 4,
+                "variants": [
+                  "object"
+                ]
+              },
+              "tone": "string",
+              "label": "string",
+              "labelAt": {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "string",
+        "from": "string",
+        "title": "string",
+        "action": "string",
+        "bounds": {
+          "x": "number",
+          "y": "number",
+          "width": "number",
+          "height": "number"
+        },
+        "nodes": {
+          "type": "array",
+          "length": 4,
+          "variants": [
+            {
+              "id": "string",
+              "kind": "string",
+              "title": "string",
+              "state": "string",
+              "screen": "string",
+              "x": "number",
+              "y": "number",
+              "width": "number"
+            }
+          ]
+        },
+        "edges": {
+          "type": "array",
+          "length": 4,
+          "variants": [
+            {
+              "from": "string",
+              "to": "string",
+              "points": {
+                "type": "array",
+                "length": 4,
+                "variants": [
+                  "object"
+                ]
+              },
+              "tone": "string",
+              "label": "string",
+              "labelAt": {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            },
+            {
+              "from": "string",
+              "to": "string",
+              "points": {
+                "type": "array",
+                "length": 4,
+                "variants": [
+                  "object"
+                ]
+              },
+              "label": "string",
+              "labelAt": {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "string",
+        "from": "string",
+        "title": "string",
+        "action": "string",
+        "bounds": {
+          "x": "number",
+          "y": "number",
+          "width": "number",
+          "height": "number"
+        },
+        "nodes": {
+          "type": "array",
+          "length": 4,
+          "variants": [
+            {
+              "id": "string",
+              "kind": "string",
+              "title": "string",
+              "state": "string",
+              "screen": "string",
+              "x": "number",
+              "y": "number",
+              "width": "number"
+            }
+          ]
+        },
+        "edges": {
+          "type": "array",
+          "length": 4,
+          "variants": [
+            {
+              "from": "string",
+              "to": "string",
+              "points": {
+                "type": "array",
+                "length": 6,
+                "variants": [
+                  "object"
+                ]
+              },
+              "label": "string",
+              "labelAt": {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            },
+            {
+              "from": "string",
+              "to": "string",
+              "points": {
+                "type": "array",
+                "length": 6,
+                "variants": [
+                  "object"
+                ]
+              },
+              "tone": "string",
+              "label": "string",
+              "labelAt": {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            },
+            {
+              "from": "string",
+              "to": "string",
+              "points": {
+                "type": "array",
+                "length": 4,
+                "variants": [
+                  "object"
+                ]
+              },
+              "label": "string",
+              "labelAt": {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            },
+            {
+              "from": "string",
+              "to": "string",
+              "points": {
+                "type": "array",
+                "length": 4,
+                "variants": [
+                  "object"
+                ]
+              },
+              "tone": "string",
+              "label": "string",
+              "labelAt": {
+                "type": "array",
+                "length": 2,
+                "variants": [
+                  "number"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "nodeAliases": {
+    "what": "string",
+    "ios": "string",
+    "landing": "string",
+    "login": "string",
+    "waitlist": "string",
+    "invite": "string",
+    "onboarding": "string",
+    "billing": "string",
+    "chat": "string",
+    "loopie": "string",
+    "use": "string"
+  }
+}
